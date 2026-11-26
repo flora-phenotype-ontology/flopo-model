@@ -1,0 +1,4799 @@
+[
+ {
+  "text": "Stems ± erect.",
+  "rows": [
+   {
+    "entity_en": "stem",
+    "quality_en": "± erect",
+    "source_en": "Stems ± erect"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0009047",
+    "pato_id": "PATO_0000622",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Stems ± erect",
+    "source_start": 0,
+    "source_end": 13,
+    "bearer_start": 0,
+    "bearer_end": 5,
+    "modality_start": 6,
+    "modality_end": 7,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Stems",
+    "raw_quality_text": "± erect",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'stem' -> PO_0009047",
+     "quality: quality_en 'erect' is an exact PATO lexicon label/synonym -> PATO_0000622",
+     "quality: '± erect' read as approximately 'erect' ('±' cue)"
+    ],
+    "source_statement_id": "statement-fa70faeec94a2626ffad2a8b",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "approximately",
+    "degree_qualifier": "unmodified",
+    "modality_text": "±",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "stem",
+     "quality_label": "erect",
+     "clause": "Stems ± erect"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0001021",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0009047|PATO_0000622",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_c90194d5883ca540ec1ceff8fbd0389f"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Sepals less than 1 mm long.",
+  "rows": [
+   {
+    "entity_en": "sepal",
+    "quality_en": "length",
+    "source_en": "Sepals less than 1 mm long",
+    "value_high": 1,
+    "unit": "mm"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0009031",
+    "pato_id": "PATO_0000122",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Sepals less than 1 mm long",
+    "source_start": 0,
+    "source_end": 26,
+    "bearer_start": 0,
+    "bearer_end": 6,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": 1.0,
+    "value_low_inclusive": true,
+    "value_high_inclusive": false,
+    "unit": "mm",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Sepals",
+    "raw_quality_text": "length",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'sepal' -> PO_0009031",
+     "quality: exact PATO lexicon label/synonym 'length' -> PATO_0000122"
+    ],
+    "source_statement_id": "statement-54ce5f727a51a7027cb32465",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "sepal",
+     "quality_label": "length",
+     "clause": "Sepals less than 1 mm long"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0003464",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0009031|PATO_0000122",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_8f6cafc8897a6b2dd1d140b639209797"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Sepals rarely less than 7 mm long.",
+  "rows": [
+   {
+    "entity_en": "sepal",
+    "quality_en": "length",
+    "source_en": "Sepals rarely less than 7 mm long",
+    "value_high": 7,
+    "unit": "mm"
+   }
+  ],
+  "assertions": [],
+  "dispositions": [
+   {
+    "reason": "upper_bound_cue_not_supported",
+    "status": "unresolved"
+   }
+  ]
+ },
+ {
+  "text": "Leaves 3-5-foliolate.",
+  "rows": [
+   {
+    "entity_en": "leaf",
+    "quality_en": "3-5-foliolate",
+    "source_en": "Leaves 3-5-foliolate"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0020049",
+    "pato_id": "PATO_0000070",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Leaves 3-5-foliolate",
+    "source_start": 0,
+    "source_end": 20,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": 3.0,
+    "value_high": 5.0,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "count",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "amount",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'leaflet' -> PO_0020049",
+     "quality: exact PATO lexicon label/synonym 'amount' -> PATO_0000070",
+     "count: leaflet part_of some leaf; bearer: exact PO label/EXACT synonym 'leaf' -> PO_0025034"
+    ],
+    "source_statement_id": "statement-3cde7b877e738a6751604ef7",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "bearer_container": "PO_0025034",
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "leaflet",
+     "quality_label": "amount",
+     "clause": "Leaves 3-5-foliolate"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0008342",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0020049|PATO_0000070",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_ef92cf2d2fa4e7e9382c9b5392b01c31"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Basal leaves glabrous.",
+  "rows": [
+   {
+    "entity_en": "leaf",
+    "quality_en": "glabrous",
+    "source_en": "leaves glabrous",
+    "stage": "basal"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0025034",
+    "pato_id": "PATO_0000453",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "leaves glabrous",
+    "source_start": 6,
+    "source_end": 21,
+    "bearer_start": 6,
+    "bearer_end": 12,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "leaves",
+    "raw_quality_text": "glabrous",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [
+     "FLOPO_0991002"
+    ],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'leaf' -> PO_0025034",
+     "quality: exact PATO lexicon label/synonym 'glabrous' -> PATO_0000453",
+     "context: 'Basal' -> bearer_quality FLOPO_0991002 (basal; config/flora_context_words.tsv)"
+    ],
+    "source_statement_id": "statement-2eb82814c7d6ef93207b45e2",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "leaf",
+     "quality_label": "glabrous",
+     "clause": "leaves glabrous"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0000192",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0025034|PATO_0000453",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_7502de0d49cd00f62cd0a948ae3777ee"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Leaves (2-)3-8(-11) cm long.",
+  "rows": [
+   {
+    "entity_en": "leaf",
+    "quality_en": "length",
+    "source_en": "(2-)3-8(-11) cm long",
+    "value_low": 8,
+    "value_high": 11,
+    "unit": "cm"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0025034",
+    "pato_id": "PATO_0000122",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "(2-)3-8(-11) cm long",
+    "source_start": 7,
+    "source_end": 27,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": 3.0,
+    "value_high": 8.0,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "cm",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "length",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'leaf' -> PO_0025034",
+     "quality: exact PATO lexicon label/synonym 'length' -> PATO_0000122",
+     "value: usual range and extremes read from '(2-)3-8(-11)' (extremes in parentheses)",
+     "value: single printed value normalized to low=high"
+    ],
+    "source_statement_id": "statement-9c8653c781ba9e0119a9d0de",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "value_min_extreme": 2.0,
+    "value_max_extreme": 11.0,
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "leaf",
+     "quality_label": "length",
+     "clause": "(2-)3-8(-11) cm long"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0001133",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0025034|PATO_0000122",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_8e6d0438217487a348aa60677be6f2d8"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Leaves black when dry.",
+  "rows": [
+   {
+    "entity_en": "leaf",
+    "quality_en": "black",
+    "source_en": "Leaves black",
+    "stage": "when dry"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0025034",
+    "pato_id": "PATO_0000014",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Leaves black",
+    "source_start": 0,
+    "source_end": 12,
+    "bearer_start": 0,
+    "bearer_end": 6,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Leaves",
+    "raw_quality_text": "black",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'leaf' -> PO_0025034",
+     "quality: colour 'black' -> FLOPO_0988011 (EXACT; exact word; flopo2.ingest.colour_words)",
+     "context: 'when dry' -> specimen_condition dried (dried specimen; config/flora_context_words.tsv)"
+    ],
+    "source_statement_id": "statement-4aecf9d7551ea9749e93419c",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [
+     "FLOPO_0988011"
+    ],
+    "specimen_condition": {
+     "condition": "dried",
+     "condition_text": "when dry",
+     "start": 13,
+     "end": 21
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "leaf",
+     "quality_label": "black",
+     "clause": "Leaves black"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0008891",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0025034|FLOPO_0988011",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    }
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Flowers white or pink.",
+  "rows": [
+   {
+    "entity_en": "flower",
+    "quality_en": "white",
+    "source_en": "Flowers white or pink",
+    "alternatives": [
+     "pink"
+    ]
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0009046",
+    "pato_id": "PATO_0000014",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Flowers white or pink",
+    "source_start": 0,
+    "source_end": 21,
+    "bearer_start": 0,
+    "bearer_end": 7,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Flowers",
+    "raw_quality_text": "white",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "one_of",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'flower' -> PO_0009046",
+     "quality: colour 'white' -> FLOPO_0988009 (EXACT; exact word; flopo2.ingest.colour_words)",
+     "disjunction: FLOPO_0988009 or FLOPO_0988000 -> has_quality some (union of the values)"
+    ],
+    "source_statement_id": "statement-1159df9f4e996495d46c60e0",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [
+     "FLOPO_0988009",
+     "FLOPO_0988000"
+    ],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "flower",
+     "quality_label": "white",
+     "clause": "Flowers white or pink"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "",
+     "flopo_status": "annotation_extension_only",
+     "flopo_signature": "EQV|PO_0009046|ONE_OF|FLOPO_0988000&FLOPO_0988009",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_939ec5b3f792df9999971aa902f8488d"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Stem simple or branched.",
+  "rows": [
+   {
+    "entity_en": "stem",
+    "quality_en": "simple",
+    "source_en": "Stem simple or branched",
+    "alternatives": [
+     "branched"
+    ]
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0009047",
+    "pato_id": "PATO_0000001",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Stem simple or branched",
+    "source_start": 0,
+    "source_end": 23,
+    "bearer_start": 0,
+    "bearer_end": 4,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Stem",
+    "raw_quality_text": "simple",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "one_of",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'stem' -> PO_0009047",
+     "quality: exact PATO lexicon label/synonym 'simple' -> PATO_0001503",
+     "disjunction: PATO_0001503 or PATO_0000402 -> has_quality some (union of the values)"
+    ],
+    "source_statement_id": "statement-cac85f9597fa04bbbfbe5f0f",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [
+     "PATO_0001503",
+     "PATO_0000402"
+    ],
+    "value_operands": [
+     {
+      "operand_index": 0,
+      "value": "PATO_0001503",
+      "text": "simple",
+      "start": 5,
+      "end": 11,
+      "degree_qualifier": "unmodified",
+      "value_qualifier": "exact",
+      "frequency_qualifier": "unspecified"
+     },
+     {
+      "operand_index": 1,
+      "value": "PATO_0000402",
+      "text": "branched",
+      "start": 15,
+      "end": 23,
+      "degree_qualifier": "unmodified",
+      "value_qualifier": "exact",
+      "frequency_qualifier": "unspecified"
+     }
+    ],
+    "value_union_scope": "across_attributes",
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "stem",
+     "quality_label": "simple",
+     "clause": "Stem simple or branched"
+    },
+    "gate": {
+     "status": "blocked",
+     "reasons": [
+      "po_pato_blocklisted"
+     ],
+     "po_pato_status": "blocked",
+     "flopo_iri": "",
+     "flopo_status": "annotation_extension_only",
+     "flopo_signature": "EQV|PO_0009047|ONE_OF|PATO_0000402&PATO_0001503",
+     "review_priority": 100,
+     "confidence": 0.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_afb3be9dfe540509682db3ec732ee450"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "po_pato_blocklisted",
+    "status": "blocked"
+   }
+  ]
+ },
+ {
+  "text": "Stem simple or yellow.",
+  "rows": [
+   {
+    "entity_en": "stem",
+    "quality_en": "simple",
+    "source_en": "Stem simple or yellow",
+    "alternatives": [
+     "yellow"
+    ]
+   }
+  ],
+  "assertions": [],
+  "dispositions": [
+   {
+    "reason": "alternatives_across_attributes_unreviewed:FLOPO_0988004|PATO_0001503",
+    "status": "unresolved"
+   }
+  ]
+ },
+ {
+  "text": "Fruit curved or rarely straight.",
+  "rows": [
+   {
+    "entity_en": "fruit",
+    "quality_en": "curved",
+    "source_en": "Fruit curved or rarely straight",
+    "alternatives": [
+     "straight"
+    ],
+    "frequency": "rarely"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0009001",
+    "pato_id": "PATO_0000052",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Fruit curved or rarely straight",
+    "source_start": 0,
+    "source_end": 31,
+    "bearer_start": 0,
+    "bearer_end": 5,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Fruit",
+    "raw_quality_text": "curved",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "one_of",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'fruit' -> PO_0009001",
+     "quality: exact PATO lexicon label/synonym 'curved' -> PATO_0000406",
+     "disjunction: PATO_0000406 or PATO_0002180 -> has_quality some (union of the values)"
+    ],
+    "source_statement_id": "statement-a5a953c4146212baf0f8bd87",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [
+     "PATO_0000406",
+     "PATO_0002180"
+    ],
+    "value_operands": [
+     {
+      "operand_index": 0,
+      "value": "PATO_0000406",
+      "text": "curved",
+      "start": 6,
+      "end": 12,
+      "degree_qualifier": "unmodified",
+      "value_qualifier": "exact",
+      "frequency_qualifier": "unspecified"
+     },
+     {
+      "operand_index": 1,
+      "value": "PATO_0002180",
+      "text": "rarely straight",
+      "start": 16,
+      "end": 31,
+      "degree_qualifier": "unmodified",
+      "value_qualifier": "exact",
+      "frequency_qualifier": "rarely",
+      "qualifier_text": "rarely",
+      "qualifier_start": 16,
+      "qualifier_end": 22
+     }
+    ],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "fruit",
+     "quality_label": "curved",
+     "clause": "Fruit curved or rarely straight"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "",
+     "flopo_status": "annotation_extension_only",
+     "flopo_signature": "EQV|PO_0009001|ONE_OF|PATO_0000406&PATO_0002180",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_a3f37014dae97a883c91058cea98e841"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Stamens adnate to the petals.",
+  "rows": [
+   {
+    "entity_en": "stamen",
+    "quality_en": "adnate to the petals",
+    "source_en": "Stamens adnate to the petals"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0009029",
+    "pato_id": "PATO_0000642",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Stamens adnate to the petals",
+    "source_start": 0,
+    "source_end": 28,
+    "bearer_start": 0,
+    "bearer_end": 7,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Stamens",
+    "raw_quality_text": "adnate to the petals",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'stamen' -> PO_0009029",
+     "relation: 'adnate to' -> PATO_0000642 towards PO_0009032 ('petals')"
+    ],
+    "source_statement_id": "statement-9a9f98dabb44d965669e4a03",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "towards": {
+     "target_term": "PO_0009032",
+     "target_text": "petals",
+     "start": 22,
+     "end": 28,
+     "comparison_text": "adnate to"
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "stamen",
+     "quality_label": "fused with",
+     "clause": "Stamens adnate to the petals"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0008438",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0009029|PATO_0000642",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_e20bb111a9bda2f64be2811dbf56c11e"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Petals as long as the sepals. Filaments 2-3 times as long as the anthers.",
+  "rows": [
+   {
+    "entity_en": "petal",
+    "quality_en": "as long as the sepals",
+    "source_en": "Petals as long as the sepals"
+   },
+   {
+    "entity_en": "filament",
+    "quality_en": "2-3 times as long as the anthers",
+    "source_en": "Filaments 2-3 times as long as the anthers"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0009032",
+    "pato_id": "PATO_0000122",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Petals as long as the sepals",
+    "source_start": 0,
+    "source_end": 28,
+    "bearer_start": 0,
+    "bearer_end": 6,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Petals",
+    "raw_quality_text": "as long as the sepals",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'petal' -> PO_0009032",
+     "relation: 'as long as' -> PATO_0000122 towards PO_0009031 ('sepals')"
+    ],
+    "source_statement_id": "statement-4e32b0c6300d14eef43ae722",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "towards": {
+     "target_term": "PO_0009031",
+     "target_text": "sepals",
+     "start": 22,
+     "end": 28,
+     "comparison_text": "as long as",
+     "ratio_low": 1.0,
+     "ratio_high": 1.0
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "petal",
+     "quality_label": "length",
+     "clause": "Petals as long as the sepals"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0001283",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0009032|PATO_0000122",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_4d3ae3b843576f145f93e6dc4ff52d9a"
+   },
+   {
+    "po_id": "PO_0009067",
+    "pato_id": "PATO_0000573",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Filaments 2-3 times as long as the anthers",
+    "source_start": 30,
+    "source_end": 72,
+    "bearer_start": 30,
+    "bearer_end": 39,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Filaments",
+    "raw_quality_text": "2-3 times as long as the anthers",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=1; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'filament' -> PO_0009067",
+     "relation: '2-3 times as long as' -> PATO_0000573 towards PO_0009066 ('anthers')"
+    ],
+    "source_statement_id": "statement-e9594051b4774eabfa99767f",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "towards": {
+     "target_term": "PO_0009066",
+     "target_text": "anthers",
+     "start": 65,
+     "end": 72,
+     "comparison_text": "2-3 times as long as",
+     "ratio_low": 2.0,
+     "ratio_high": 3.0
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "filament",
+     "quality_label": "increased length",
+     "clause": "Filaments 2-3 times as long as the anthers"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0004287",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0009067|PATO_0000573",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 1
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_d674e81b08921c9180d0cee3a9ce2c3e"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   },
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Leaves 2-3 times as long as wide.",
+  "rows": [
+   {
+    "entity_en": "leaf",
+    "quality_en": "2-3 times as long as wide",
+    "source_en": "Leaves 2-3 times as long as wide"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0025034",
+    "pato_id": "PATO_0001470",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Leaves 2-3 times as long as wide",
+    "source_start": 0,
+    "source_end": 32,
+    "bearer_start": 0,
+    "bearer_end": 6,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": 2.0,
+    "value_high": 3.0,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "ratio",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Leaves",
+    "raw_quality_text": "2-3 times as long as wide",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'leaf' -> PO_0025034",
+     "ratio: '2-3 times as long as wide' -> PATO_0000122 to PATO_0000921"
+    ],
+    "source_statement_id": "statement-ee71b2ca9929d0fc0ffbd0d4",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "ratio_numerator": "PATO_0000122",
+    "ratio_denominator": "PATO_0000921",
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "leaf",
+     "quality_label": "ratio",
+     "clause": "Leaves 2-3 times as long as wide"
+    },
+    "gate": {
+     "status": "review",
+     "reasons": [
+      "pato_attribute_trait_manual_review"
+     ],
+     "po_pato_status": "allowed",
+     "flopo_iri": "",
+     "flopo_status": "new_class_candidate",
+     "flopo_signature": "EQ|PO_0025034|PATO_0001470",
+     "review_priority": 105,
+     "confidence": 0.75,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_8653d4cb9bb8b729afdf49fc18283525"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "pato_attribute_trait_manual_review",
+    "status": "review"
+   }
+  ]
+ },
+ {
+  "text": "Calyx hairy in male flowers.",
+  "rows": [
+   {
+    "entity_en": "calyx",
+    "quality_en": "hairy",
+    "source_en": "Calyx hairy",
+    "stage": "in male flowers"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0009060",
+    "pato_id": "PATO_0000454",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Calyx hairy",
+    "source_start": 0,
+    "source_end": 11,
+    "bearer_start": 0,
+    "bearer_end": 5,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Calyx",
+    "raw_quality_text": "hairy",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'calyx' -> PO_0009060",
+     "quality: exact PATO lexicon label/synonym 'hairy' -> PATO_0000454",
+     "context: 'in male flowers' -> part of PO_0009046 with PATO_0000384"
+    ],
+    "source_statement_id": "statement-5257add6338f6d96925c2f6e",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "bearer_whole": {
+     "whole_term": "PO_0009046",
+     "qualities": [
+      "PATO_0000384"
+     ],
+     "whole_text": "in male flowers",
+     "start": 12,
+     "end": 27
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "calyx",
+     "quality_label": "hairy",
+     "clause": "Calyx hairy"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0000043",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0009060|PATO_0000454",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_8e7125da8dc5ac76d329e77127141ea8"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Inflorescences few-flowered; seeds numerous.",
+  "rows": [
+   {
+    "entity_en": "inflorescence",
+    "quality_en": "few-flowered",
+    "source_en": "Inflorescences few-flowered"
+   },
+   {
+    "entity_en": "seed",
+    "quality_en": "numerous",
+    "source_en": "seeds numerous"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0009046",
+    "pato_id": "PATO_0000467",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Inflorescences few-flowered",
+    "source_start": 0,
+    "source_end": 27,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "present",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'flower' -> PO_0009046",
+     "quality: exact PATO lexicon label/synonym 'present' -> PATO_0000467",
+     "count: flower part_of some inflorescence; bearer: exact PO label/EXACT synonym 'inflorescence' -> PO_0009049",
+     "count: 'few-flowered' states no number: the part is present, amount word 'few' (docs/odp/13-indefinite-count.md)"
+    ],
+    "source_statement_id": "statement-427120122f34b1aca92ad73e",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "bearer_container": "PO_0009049",
+    "count_word": {
+     "amount": "few",
+     "count_text": "few-flowered",
+     "start": 15,
+     "end": 27
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "flower",
+     "quality_label": "present",
+     "clause": "Inflorescences few-flowered"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0005120",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0009046|PATO_0000467",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_bbcb096690c2cb42c06c51e4006d81ba"
+   },
+   {
+    "po_id": "PO_0009010",
+    "pato_id": "PATO_0000467",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "seeds numerous",
+    "source_start": 29,
+    "source_end": 43,
+    "bearer_start": 29,
+    "bearer_end": 34,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "seeds",
+    "raw_quality_text": "present",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=1; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'seed' -> PO_0009010",
+     "quality: exact PATO lexicon label/synonym 'present' -> PATO_0000467",
+     "count: 'numerous' states no number: the part is present, amount word 'many' (docs/odp/13-indefinite-count.md)"
+    ],
+    "source_statement_id": "statement-286334cbd4eb48413214708a",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "count_word": {
+     "amount": "many",
+     "count_text": "numerous",
+     "start": 35,
+     "end": 43
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "seed",
+     "quality_label": "present",
+     "clause": "seeds numerous"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0021442",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0009010|PATO_0000467",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 1
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_55e989fcad68e3a9cbf82d3804b416ce"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   },
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Leaf blade with 3-10 lobes on each side.",
+  "rows": [
+   {
+    "entity_en": "leaf blade",
+    "quality_en": "number of lobes",
+    "value_low": 3,
+    "value_high": 10,
+    "unit": "lobes",
+    "source_en": "with 3-10 lobes on each side"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0025517",
+    "pato_id": "PATO_0000070",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "with 3-10 lobes on each side",
+    "source_start": 11,
+    "source_end": 39,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": 3.0,
+    "value_high": 10.0,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "count",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "amount",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: reviewed rule R2536 'leaf blade lobe' -> PO_0025517 (Exact: leaf blade is a synonym of leaf lamina, and 'leaf lobe' already maps to PO_0025517 in reviewed_local_bearers.tsv. (18 statements in 4 floras; confidence high; batch 0012))",
+     "quality: exact PATO lexicon label/synonym 'amount' -> PATO_0000070",
+     "count: at each place of a kind ('on each side' -> each_side); no phenotype class, the number is not that of the whole organ"
+    ],
+    "source_statement_id": "statement-c1dae63fa4ba6576a17e77af",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "bearer_container": "PO_0020039",
+    "count_position": {
+     "kind": "each_side",
+     "position_text": "on each side",
+     "start": 27,
+     "end": 39
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "leaf lamina lobe",
+     "quality_label": "amount",
+     "clause": "with 3-10 lobes on each side"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0992797",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0025517|PATO_0000070",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    }
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Stems with 4 or 5 leaves.",
+  "rows": [
+   {
+    "entity_en": "stem",
+    "quality_en": "number of leaves",
+    "value_low": 4,
+    "value_high": 5,
+    "unit": "leaves",
+    "source_en": "with 4 or 5 leaves"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0025034",
+    "pato_id": "PATO_0000070",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "with 4 or 5 leaves",
+    "source_start": 6,
+    "source_end": 24,
+    "bearer_start": 18,
+    "bearer_end": 24,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": 4.0,
+    "value_high": 5.0,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "count",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "leaves",
+    "raw_quality_text": "amount",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'leaf' -> PO_0025034",
+     "quality: exact PATO lexicon label/synonym 'amount' -> PATO_0000070",
+     "count: leaf part_of some stem; bearer: exact PO label/EXACT synonym 'stem' -> PO_0009047"
+    ],
+    "source_statement_id": "statement-ba76f8a9938407dd0ced364b",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "bearer_container": "PO_0009047",
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "leaf",
+     "quality_label": "amount",
+     "clause": "with 4 or 5 leaves"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0001057",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0025034|PATO_0000070",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_f92c000bf6d3a7604a7e1b09d2efa8b7"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Stems with 4 or 5 leaves.",
+  "rows": [
+   {
+    "entity_en": "stem",
+    "quality_en": "number of leaves",
+    "value_low": 4,
+    "value_high": 4,
+    "unit": "leaves",
+    "source_en": "with 4 or 5 leaves"
+   }
+  ],
+  "assertions": [],
+  "dispositions": [
+   {
+    "reason": "explicit_disjunction",
+    "status": "unresolved"
+   }
+  ]
+ },
+ {
+  "text": "Stems glabrous or nearly so.",
+  "rows": [
+   {
+    "entity_en": "stem",
+    "quality_en": "glabrous",
+    "source_en": "Stems glabrous or nearly so"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0009047",
+    "pato_id": "PATO_0000453",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Stems glabrous or nearly so",
+    "source_start": 0,
+    "source_end": 27,
+    "bearer_start": 0,
+    "bearer_end": 5,
+    "modality_start": 15,
+    "modality_end": 27,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Stems",
+    "raw_quality_text": "glabrous",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'stem' -> PO_0009047",
+     "quality: exact PATO lexicon label/synonym 'glabrous' -> PATO_0000453",
+     "quality: 'or nearly so' after the value read as approximately"
+    ],
+    "source_statement_id": "statement-11c2e49ba760a6ef36331293",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "approximately",
+    "degree_qualifier": "unmodified",
+    "modality_text": "or nearly so",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "stem",
+     "quality_label": "glabrous",
+     "clause": "Stems glabrous or nearly so"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0000784",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0009047|PATO_0000453",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_eaafa297f4dfdcd760809976ac2bd8dd"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Leaf blades ovate, apex acute. Upper leaves sessile. Leaves pubescent on both surfaces.",
+  "rows": [
+   {
+    "entity_en": "leaf blade",
+    "quality_en": "acute",
+    "source_en": "apex acute",
+    "stage": "apex"
+   },
+   {
+    "entity_en": "leaf",
+    "quality_en": "sessile",
+    "source_en": "Upper leaves sessile",
+    "stage": "upper"
+   },
+   {
+    "entity_en": "leaf",
+    "quality_en": "pubescent",
+    "source_en": "Leaves pubescent on both surfaces",
+    "stage": "on both surfaces"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0025589",
+    "pato_id": "PATO_0000944",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "apex acute",
+    "source_start": 19,
+    "source_end": 29,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "acute",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: reviewed rule C149 'leaf blade' -> PO_0020039 (PO:0020039 leaf lamina (PO:0025060 lamina has exact synonym 'blade'; 212 occurrences across 17 floras))",
+     "quality: reviewed rule V176 'acute' -> acute (sensu botany) (FLOPO:0991095 acute (sensu botany) (transcription phrasing); FLOPO flora value module 2026-11-08)",
+     "scope: 'apex' -> the apex of PO_0020039: PO_0025589",
+     "context: 'apex' -> region apex (apex; config/flora_context_words.tsv)"
+    ],
+    "source_statement_id": "statement-ffb41a524dc159e9bfbeea0f",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [
+     "FLOPO_0991095"
+    ],
+    "bearer_scope": {
+     "outer_bearer": "PO_0020039",
+     "scope_text": "apex",
+     "scope_start": 19,
+     "scope_end": 23,
+     "scope_class": "PO_0025589",
+     "mode": "substituted_bearer"
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "leaf lamina tip",
+     "quality_label": "acute (sensu botany)",
+     "clause": "apex acute"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "",
+     "flopo_status": "new_class_candidate",
+     "flopo_signature": "EQ|PO_0025589|FLOPO_0991095",
+     "review_priority": 50,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_c816a293aa2bb55942cd121c3285c084"
+   },
+   {
+    "po_id": "PO_0025034",
+    "pato_id": "PATO_0001436",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Upper leaves sessile",
+    "source_start": 31,
+    "source_end": 51,
+    "bearer_start": 37,
+    "bearer_end": 43,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "leaves",
+    "raw_quality_text": "sessile",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [
+     "FLOPO_0991376"
+    ],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=1; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'leaf' -> PO_0025034",
+     "quality: reviewed rule Q59 'sessile' -> sessile (sensu botany) (PATO sessile (sensu botany))",
+     "context: 'Upper' -> bearer_quality FLOPO_0991376 (upper; config/flora_context_words.tsv)"
+    ],
+    "source_statement_id": "statement-8505c43e653ae4a59a5a470b",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "leaf",
+     "quality_label": "sessile (sensu botany)",
+     "clause": "Upper leaves sessile"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0989007",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0025034|PATO_0001436",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 1
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_1b993106815252612f729e185f03834e"
+   },
+   {
+    "po_id": "PO_0025034",
+    "pato_id": "PATO_0001320",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Leaves pubescent on both surfaces",
+    "source_start": 53,
+    "source_end": 86,
+    "bearer_start": 53,
+    "bearer_end": 59,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Leaves",
+    "raw_quality_text": "pubescent",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=2; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'leaf' -> PO_0025034",
+     "quality: reviewed rule C121 'pubescent' -> pubescent (botanical pubescence PATO:0001320; the lexicon label 'pubescent' is the puberty quality PATO:0000455)",
+     "context: 'on both surfaces' restricts nothing: the statement holds of the bearer (config/flora_context_words.tsv)"
+    ],
+    "source_statement_id": "statement-2b546fd579d41e82c310cd0e",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "leaf",
+     "quality_label": "pubescent hair",
+     "clause": "Leaves pubescent on both surfaces"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0980554",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0025034|PATO_0001320",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 2
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_431fd22be3a1a6563d5d2cc179adabb8"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   },
+   {
+    "reason": "",
+    "status": "accepted"
+   },
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Bract lobes acute.",
+  "rows": [
+   {
+    "entity_en": "bract lobe",
+    "quality_en": "acute",
+    "source_en": "Bract lobes acute"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0025514",
+    "pato_id": "PATO_0000944",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Bract lobes acute",
+    "source_start": 0,
+    "source_end": 17,
+    "bearer_start": 0,
+    "bearer_end": 11,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Bract lobes",
+    "raw_quality_text": "acute",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: reviewed rule R3665 'bract lobe' -> PO_0025514 (A bract is a phyllome, so a lobe of its lamina is already expressible. No new class is needed. (56 statements in 6 floras; confidence high; batch 0002))",
+     "quality: reviewed rule V176 'acute' -> acute (sensu botany) (FLOPO:0991095 acute (sensu botany) (transcription phrasing); FLOPO flora value module 2026-11-08)",
+     "bearer: 'bract lobe' is part of PO_0009055 (reviewed rule R3665)"
+    ],
+    "source_statement_id": "statement-f402fbf0fb0b7109c148e2ce",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [
+     "FLOPO_0991095"
+    ],
+    "bearer_container": "PO_0009055",
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "phyllome lamina lobe",
+     "quality_label": "acute (sensu botany)",
+     "clause": "Bract lobes acute"
+    },
+    "gate": {
+     "status": "review",
+     "reasons": [
+      "po_pato_novel"
+     ],
+     "po_pato_status": "novel",
+     "flopo_iri": "",
+     "flopo_status": "new_class_candidate",
+     "flopo_signature": "EQ|PO_0025514|FLOPO_0991095",
+     "review_priority": 110,
+     "confidence": 0.75,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_48a2b0b8a3708532d4f76e970aa1107e"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "po_pato_novel",
+    "status": "review"
+   }
+  ]
+ },
+ {
+  "text": "Trees 15 to 30 feet tall; stems (2-)3-6(-7) dm.",
+  "rows": [
+   {
+    "entity_en": "whole plant",
+    "quality_en": "height",
+    "value_low": 15,
+    "value_high": 30,
+    "unit": "ft",
+    "source_en": "Trees 15 to 30 feet tall"
+   },
+   {
+    "entity_en": "stem",
+    "quality_en": "length",
+    "value_low": 3,
+    "value_high": 6,
+    "unit": "dm",
+    "source_en": "stems (2-)3-6(-7) dm"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0000003",
+    "pato_id": "PATO_0000119",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Trees 15 to 30 feet tall",
+    "source_start": 0,
+    "source_end": 24,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": 4.572,
+    "value_high": 9.144,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "m",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "height",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'whole plant' -> PO_0000003",
+     "quality: exact PATO lexicon label/synonym 'height' -> PATO_0000119",
+     "unit: 15-30 ft in the source, converted to 4.572-9.144 m (x 0.3048)",
+     "value: single printed value normalized to low=high"
+    ],
+    "source_statement_id": "statement-85ba835092edab6913310b5b",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "source_unit": "ft",
+    "unit_conversion_factor": 0.3048,
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "whole plant",
+     "quality_label": "height",
+     "clause": "Trees 15 to 30 feet tall"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0980611",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0000003|PATO_0000119",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_217c70f3bf511966f9c55e1ea0bf4324"
+   },
+   {
+    "po_id": "PO_0009047",
+    "pato_id": "PATO_0000122",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "stems (2-)3-6(-7) dm",
+    "source_start": 26,
+    "source_end": 46,
+    "bearer_start": 26,
+    "bearer_end": 31,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": 30.0,
+    "value_high": 60.0,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "cm",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "stems",
+    "raw_quality_text": "length",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=1; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'stem' -> PO_0009047",
+     "quality: exact PATO lexicon label/synonym 'length' -> PATO_0000122",
+     "unit: 3-6 dm in the source, converted to 30-60 cm (x 10)",
+     "value: usual range and extremes read from '(2-)3-6(-7)' (extremes in parentheses)",
+     "value: single printed value normalized to low=high"
+    ],
+    "source_statement_id": "statement-9f6b4cc455d0b2e3a7a51911",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "source_unit": "dm",
+    "unit_conversion_factor": 10.0,
+    "value_min_extreme": 20.0,
+    "value_max_extreme": 70.0,
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "stem",
+     "quality_label": "length",
+     "clause": "stems (2-)3-6(-7) dm"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0000841",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0009047|PATO_0000122",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 1
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_92c295f6fdb98c0efb4dcf816d5191b6"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   },
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Peduncles ebracteate.",
+  "rows": [
+   {
+    "entity_en": "peduncle",
+    "quality_en": "ebracteate",
+    "source_en": "Peduncles ebracteate"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0009055",
+    "pato_id": "PATO_0000467",
+    "negated": true,
+    "negation_scope": "absence",
+    "organ": "description",
+    "source_text": "Peduncles ebracteate",
+    "source_start": 0,
+    "source_end": 20,
+    "bearer_start": 0,
+    "bearer_end": 9,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Peduncles",
+    "raw_quality_text": "ebracteate",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'peduncle' -> PO_0009053",
+     "quality: reviewed rule C206 'ebracteate' -> bract absent (ebracteate = without bracts: complement of has_part some bract (272 statements in 13 floras))",
+     "negation: the reviewed rule states the absence of the part",
+     "negation: absent from PO_0009053, the organ described"
+    ],
+    "source_statement_id": "statement-1d4500380df55ba20e8fb96a",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "bearer_container": "PO_0009053",
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "bract",
+     "quality_label": "present",
+     "clause": "Peduncles ebracteate"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "",
+     "flopo_status": "annotation_extension_only",
+     "flopo_signature": "EQ|PO_0009055|PATO_0000467",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_df3e007a87cc370d16be14eb6c444f5a"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Young branches pubescent.",
+  "rows": [
+   {
+    "entity_en": "branch",
+    "quality_en": "pubescent",
+    "source_en": "branches pubescent",
+    "stage": "when young"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0025073",
+    "pato_id": "PATO_0001320",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "branches pubescent",
+    "source_start": 6,
+    "source_end": 24,
+    "bearer_start": 6,
+    "bearer_end": 14,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "branches",
+    "raw_quality_text": "pubescent",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [
+     "PATO_0000309"
+    ],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'branch' -> PO_0025073",
+     "quality: reviewed rule C121 'pubescent' -> pubescent (botanical pubescence PATO:0001320; the lexicon label 'pubescent' is the puberty quality PATO:0000455)",
+     "context: 'Young' -> bearer_quality PATO_0000309 (young; config/flora_context_words.tsv)"
+    ],
+    "source_statement_id": "statement-e2f38f2119f5a8dc17f3b994",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "branch",
+     "quality_label": "pubescent hair",
+     "clause": "branches pubescent"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0980557",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0025073|PATO_0001320",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_df250f6525f846ae00d2b420a13cc086"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Leaves alternate. Sepals connate. Petals white.",
+  "rows": [
+   {
+    "entity_en": "leaf",
+    "quality_en": "alternate",
+    "source_en": "Leaves alternate"
+   },
+   {
+    "entity_en": "sepal",
+    "quality_en": "connate",
+    "source_en": "Sepals connate"
+   },
+   {
+    "entity_en": "petal",
+    "quality_en": "white",
+    "source_en": "Petals white"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0025034",
+    "pato_id": "PATO_0001932",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Leaves alternate",
+    "source_start": 0,
+    "source_end": 16,
+    "bearer_start": 0,
+    "bearer_end": 6,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Leaves",
+    "raw_quality_text": "alternate",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'leaf' -> PO_0025034",
+     "quality: reviewed rule Q60 'alternate' -> alternate placement (PATO alternate placement)"
+    ],
+    "source_statement_id": "statement-8b651e31f5fa11407e0fe21e",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "leaf",
+     "quality_label": "alternate placement",
+     "clause": "Leaves alternate"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0001032",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0025034|PATO_0001932",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "carrier": {
+     "carrier_term": "PO_0025029",
+     "kind": "arrangement"
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_e5bae14ea99ed9c06d7066b39b1d54e2"
+   },
+   {
+    "po_id": "PO_0009031",
+    "pato_id": "PATO_0000141",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Sepals connate",
+    "source_start": 18,
+    "source_end": 32,
+    "bearer_start": 18,
+    "bearer_end": 24,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Sepals",
+    "raw_quality_text": "connate",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=1; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'sepal' -> PO_0009031",
+     "quality: reviewed rule V142 'connate' -> connate (FLOPO:0991067 connate (label); FLOPO flora value module 2026-10-25)"
+    ],
+    "source_statement_id": "statement-d04318ba6d0e0c5e740cf6b4",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [
+     "FLOPO_0991067"
+    ],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "sepal",
+     "quality_label": "connate",
+     "clause": "Sepals connate"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0993147",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0009031|FLOPO_0991067",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 1
+    },
+    "carrier": {
+     "carrier_term": "PO_0009060",
+     "kind": "set"
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_9ebe57bd1ded5603af95749a9b3dc590"
+   },
+   {
+    "po_id": "PO_0009032",
+    "pato_id": "PATO_0000014",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Petals white",
+    "source_start": 34,
+    "source_end": 46,
+    "bearer_start": 34,
+    "bearer_end": 40,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Petals",
+    "raw_quality_text": "white",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=2; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'petal' -> PO_0009032",
+     "quality: colour 'white' -> FLOPO_0988009 (EXACT; exact word; flopo2.ingest.colour_words)"
+    ],
+    "source_statement_id": "statement-f14e90bed882174b1c54344c",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [
+     "FLOPO_0988009"
+    ],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "petal",
+     "quality_label": "white",
+     "clause": "Petals white"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0008109",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0009032|FLOPO_0988009",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 2
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_a405f461f5bbf6ff0ba11cb9933afd77"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   },
+   {
+    "reason": "",
+    "status": "accepted"
+   },
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Subshrubs to more than 1.5 m high.",
+  "rows": [
+   {
+    "entity_en": "whole plant",
+    "quality_en": "height",
+    "value_high": 1.5,
+    "unit": "m",
+    "source_en": "Subshrubs to more than 1.5 m high"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0000003",
+    "pato_id": "PATO_0000119",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Subshrubs to more than 1.5 m high",
+    "source_start": 0,
+    "source_end": 33,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "height",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'whole plant' -> PO_0000003",
+     "quality: exact PATO lexicon label/synonym 'height' -> PATO_0000119",
+     "value: 'to more than' -> the maximum is at least 1.5 m; no range, no phenotype class",
+     "value: single printed value normalized to low=high"
+    ],
+    "source_statement_id": "statement-d6443d21c612d41d133a0c2b",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "maximum_at_least": {
+     "value": 1.5,
+     "unit": "m",
+     "inclusive": false,
+     "cue_text": "to more than",
+     "start": 10,
+     "end": 22
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "whole plant",
+     "quality_label": "height",
+     "clause": "Subshrubs to more than 1.5 m high"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0980611",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0000003|PATO_0000119",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    }
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Petioles up to 4 cm long or longer.",
+  "rows": [
+   {
+    "entity_en": "petiole",
+    "quality_en": "length",
+    "value_high": 4,
+    "unit": "cm",
+    "source_en": "Petioles up to 4 cm long or longer"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0020038",
+    "pato_id": "PATO_0000122",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Petioles up to 4 cm long or longer",
+    "source_start": 0,
+    "source_end": 34,
+    "bearer_start": 0,
+    "bearer_end": 8,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Petioles",
+    "raw_quality_text": "length",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'petiole' -> PO_0020038",
+     "quality: exact PATO lexicon label/synonym 'length' -> PATO_0000122",
+     "value: 'or longer' -> the maximum is at least 4 cm; no range, no phenotype class",
+     "value: single printed value normalized to low=high"
+    ],
+    "source_statement_id": "statement-c5947f9ba5e12cfaed6fbe8d",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "maximum_at_least": {
+     "value": 4.0,
+     "unit": "cm",
+     "inclusive": true,
+     "cue_text": "or longer",
+     "start": 25,
+     "end": 34
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "petiole",
+     "quality_label": "length",
+     "clause": "Petioles up to 4 cm long or longer"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0001795",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0020038|PATO_0000122",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    }
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Tuber to at least 6 cm diam.",
+  "rows": [
+   {
+    "entity_en": "tuber",
+    "quality_en": "diameter",
+    "value_high": 6,
+    "unit": "cm",
+    "source_en": "Tuber to at least 6 cm diam"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0025522",
+    "pato_id": "PATO_0001334",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Tuber to at least 6 cm diam",
+    "source_start": 0,
+    "source_end": 27,
+    "bearer_start": 0,
+    "bearer_end": 5,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Tuber",
+    "raw_quality_text": "diameter",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'tuber' -> PO_0025522",
+     "quality: exact PATO lexicon label/synonym 'diameter' -> PATO_0001334",
+     "value: 'to at least' -> the maximum is at least 6 cm; no range, no phenotype class",
+     "value: single printed value normalized to low=high"
+    ],
+    "source_statement_id": "statement-5c484d01ef3f5500eebfc55e",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "maximum_at_least": {
+     "value": 6.0,
+     "unit": "cm",
+     "inclusive": true,
+     "cue_text": "to at least",
+     "start": 6,
+     "end": 17
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "tuber",
+     "quality_label": "diameter",
+     "clause": "Tuber to at least 6 cm diam"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0000342",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0025522|PATO_0001334",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    }
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Plants rarely to more than 1 m high.",
+  "rows": [
+   {
+    "entity_en": "whole plant",
+    "quality_en": "height",
+    "value_high": 1,
+    "unit": "m",
+    "source_en": "rarely to more than 1 m high"
+   }
+  ],
+  "assertions": [],
+  "dispositions": [
+   {
+    "reason": "upper_bound_cue_not_supported",
+    "status": "unresolved"
+   }
+  ]
+ },
+ {
+  "text": "Filaments exserted 5.5-6.5 mm.",
+  "rows": [
+   {
+    "entity_en": "filament",
+    "quality_en": "exserted",
+    "value_low": 5.5,
+    "value_high": 6.5,
+    "unit": "mm",
+    "source_en": "exserted 5.5-6.5 mm"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0009067",
+    "pato_id": "PATO_0000623",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "exserted 5.5-6.5 mm",
+    "source_start": 10,
+    "source_end": 29,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "exserted",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'filament' -> PO_0009067",
+     "quality: exact PATO lexicon label/synonym 'exserted' -> PATO_0000623",
+     "value: the extent of PATO_0000623 (how far the part stands out of what encloses it)"
+    ],
+    "source_statement_id": "statement-9434e7f7bd1f4059f444cc76",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "extent": {
+     "quality": "PATO_0000623",
+     "value_low": 5.5,
+     "value_high": 6.5,
+     "unit": "mm"
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "filament",
+     "quality_label": "exserted",
+     "clause": "exserted 5.5-6.5 mm"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0000596",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0009067|PATO_0000623",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_f6208cddb1f4a0989ff6f00e9d8da8be"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Filaments exserted.",
+  "rows": [
+   {
+    "entity_en": "filament",
+    "quality_en": "exserted",
+    "source_en": "Filaments exserted"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0009067",
+    "pato_id": "PATO_0000623",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Filaments exserted",
+    "source_start": 0,
+    "source_end": 18,
+    "bearer_start": 0,
+    "bearer_end": 9,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Filaments",
+    "raw_quality_text": "exserted",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'filament' -> PO_0009067",
+     "quality: exact PATO lexicon label/synonym 'exserted' -> PATO_0000623"
+    ],
+    "source_statement_id": "statement-dd7cff6a00b717c100b75586",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "filament",
+     "quality_label": "exserted",
+     "clause": "Filaments exserted"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0000596",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0009067|PATO_0000623",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_f6208cddb1f4a0989ff6f00e9d8da8be"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Leaves glabrous 3 mm.",
+  "rows": [
+   {
+    "entity_en": "leaf",
+    "quality_en": "glabrous",
+    "value_low": 3,
+    "value_high": 3,
+    "unit": "mm",
+    "source_en": "glabrous 3 mm"
+   }
+  ],
+  "assertions": [],
+  "dispositions": [
+   {
+    "reason": "numeric_quality_not_pato_attribute",
+    "status": "unresolved"
+   }
+  ]
+ },
+ {
+  "text": "Lianas to 12 m.",
+  "rows": [
+   {
+    "entity_en": "whole plant",
+    "quality_en": "liana",
+    "source_en": "Lianas"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0000003",
+    "pato_id": "PATO_0000140",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Lianas",
+    "source_start": 0,
+    "source_end": 6,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "liana",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'whole plant' -> PO_0000003",
+     "quality: reviewed rule Q14 'liana' -> lianescent (Growth-form noun (pattern 21, 2026-11-23): the plant has the habit lianescent; before, held for FLOPO_0900035, which has no definition by part and quality. FLOPO growth form; exact synonym 'liana')"
+    ],
+    "source_statement_id": "statement-e3b5fd471a6efab33e9180af",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [
+     "FLOPO_0991412"
+    ],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "whole plant",
+     "quality_label": "lianescent",
+     "clause": "Lianas"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "",
+     "flopo_status": "new_class_candidate",
+     "flopo_signature": "EQ|PO_0000003|FLOPO_0991412",
+     "review_priority": 50,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_b80cf30d2abae2fd7fbbb82f8c09f999"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Deciduous twining shrubs.",
+  "rows": [
+   {
+    "entity_en": "whole plant",
+    "quality_en": "twining",
+    "source_en": "twining"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0000003",
+    "pato_id": "PATO_0000140",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "twining",
+    "source_start": 10,
+    "source_end": 17,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "twining",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'whole plant' -> PO_0000003",
+     "quality: reviewed rule V872 'twining' -> twining (FLOPO:0991411 twining (label); FLOPO flora value module 2026-11-23)"
+    ],
+    "source_statement_id": "statement-44bb6ca2483477c26e9331ca",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [
+     "FLOPO_0991411"
+    ],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "whole plant",
+     "quality_label": "twining",
+     "clause": "twining"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "",
+     "flopo_status": "new_class_candidate",
+     "flopo_signature": "EQ|PO_0000003|FLOPO_0991411",
+     "review_priority": 50,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_9a49b70c18ab2d7f9fc1532a741b1dcc"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Vines woody.",
+  "rows": [
+   {
+    "entity_en": "whole plant",
+    "quality_en": "vine",
+    "source_en": "Vines"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0000003",
+    "pato_id": "PATO_0000140",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Vines",
+    "source_start": 0,
+    "source_end": 5,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "vine",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'whole plant' -> PO_0000003",
+     "quality: reviewed rule Q13 'vine' -> climbing (Growth-form noun (pattern 21, 2026-11-23): the plant has the habit climbing; before, held for FLOPO_0985032, which has no definition by part and quality. FLOPO_0985032 whole plant vine phenotype: climber is broader than woody liana (curator decision FLOPO-CAND:climber/liana 2026-09-18); primitive class, stays held; was: FLOPO growth form; PO NARROW syn)"
+    ],
+    "source_statement_id": "statement-f610993e07edc0c44c454528",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [
+     "FLOPO_0991108"
+    ],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "whole plant",
+     "quality_label": "climbing",
+     "clause": "Vines"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "",
+     "flopo_status": "new_class_candidate",
+     "flopo_signature": "EQ|PO_0000003|FLOPO_0991108",
+     "review_priority": 50,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_4ab51bed05b8adab23122f2e9344e98c"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Stems creeping, rooting at the nodes.",
+  "rows": [
+   {
+    "entity_en": "stem",
+    "quality_en": "rooting at the nodes",
+    "source_en": "rooting at the nodes"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0000042",
+    "pato_id": "PATO_0000467",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "rooting at the nodes",
+    "source_start": 16,
+    "source_end": 36,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "rooting at the nodes",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'stem' -> PO_0009047",
+     "quality: reviewed rule R5944 'rooting at the nodes' -> shoot-borne root present (This follows the earlier rule for 'rooting'. 'At the lower nodes' is the position of the roots on the stem (pattern 18) and 'often' or 'sometimes' are frequencies kept in RDF. (13 statements in 2 floras; confidence high; batch 0014))",
+     "presence: PO_0000042 at PO_0020141 (reviewed rule R5944)"
+    ],
+    "source_statement_id": "statement-9fff1645567b00a0820ce4b2",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "bearer_container": "PO_0020141",
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "shoot-borne root",
+     "quality_label": "present",
+     "clause": "rooting at the nodes"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "",
+     "flopo_status": "new_class_candidate",
+     "flopo_signature": "EQ|PO_0000042|PATO_0000467",
+     "review_priority": 50,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_1d45ea8499d526e74885d01f1e62e79d"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Plants with or without stolons.",
+  "rows": [
+   {
+    "entity_en": "stolon",
+    "quality_en": "present",
+    "source_en": "with or without stolons"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0003024",
+    "pato_id": "PATO_0000467",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "with or without stolons",
+    "source_start": 7,
+    "source_end": 30,
+    "bearer_start": 23,
+    "bearer_end": 30,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "stolons",
+    "raw_quality_text": "present",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'stolon' -> PO_0003024",
+     "quality: exact PATO lexicon label/synonym 'present' -> PATO_0000467",
+     "presence: 'with or without' -> present in some plants of the taxon only; no phenotype class"
+    ],
+    "source_statement_id": "statement-544936063c0eaafb1279a7b9",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "presence_variable": {
+     "cue_text": "with or without",
+     "start": 7,
+     "end": 22
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "stolon",
+     "quality_label": "present",
+     "clause": "with or without stolons"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0993591",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0003024|PATO_0000467",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    }
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Pedicels absent or to 0.5 mm.",
+  "rows": [
+   {
+    "entity_en": "pedicel",
+    "quality_en": "absent",
+    "source_en": "Pedicels absent or to 0.5 mm"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0030112",
+    "pato_id": "PATO_0000467",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Pedicels absent or to 0.5 mm",
+    "source_start": 0,
+    "source_end": 28,
+    "bearer_start": 0,
+    "bearer_end": 8,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "Pedicels",
+    "raw_quality_text": "absent",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'pedicel' -> PO_0030112",
+     "quality: exact PATO lexicon label/synonym 'absent' -> PATO_0000462",
+     "presence: 'absent or' -> present in some plants of the taxon only; no phenotype class"
+    ],
+    "source_statement_id": "statement-98da8ed1b9bfc264d6b0669e",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "presence_variable": {
+     "cue_text": "absent or",
+     "start": 9,
+     "end": 18
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "pedicel",
+     "quality_label": "present",
+     "clause": "Pedicels absent or to 0.5 mm"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "",
+     "flopo_status": "new_class_candidate",
+     "flopo_signature": "EQ|PO_0030112|PATO_0000467",
+     "review_priority": 50,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    }
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Pedicels nodding after anthesis.",
+  "rows": [
+   {
+    "entity_en": "pedicel",
+    "quality_en": "nodding",
+    "stage": "after anthesis",
+    "source_en": "nodding after anthesis"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0030112",
+    "pato_id": "PATO_0002165",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "nodding after anthesis",
+    "source_start": 9,
+    "source_end": 31,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "nodding",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [
+     {
+      "stage_term": "PO_0007616",
+      "temporal_relation": "present_after",
+      "stage_text": "after anthesis",
+      "start": 17,
+      "end": 31
+     }
+    ],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'pedicel' -> PO_0030112",
+     "quality: reviewed rule C083 'nodding' -> drooping (nodding = bent or hanging downwards (PATO drooping))",
+     "context: 'after anthesis' -> stage PO_0007616 (flowering stage; config/flora_context_words.tsv)"
+    ],
+    "source_statement_id": "statement-3bbe76820f9c68da27624efb",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "pedicel",
+     "quality_label": "drooping",
+     "clause": "nodding after anthesis"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "",
+     "flopo_status": "annotation_extension_only",
+     "flopo_signature": "EQ|PO_0030112|PATO_0002165",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_ff7412d76c8555dc0961ced1ad971e1c"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Pedicels nodding at anthesis.",
+  "rows": [
+   {
+    "entity_en": "pedicel",
+    "quality_en": "nodding",
+    "stage": "at anthesis",
+    "source_en": "nodding at anthesis"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0030112",
+    "pato_id": "PATO_0002165",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "nodding at anthesis",
+    "source_start": 9,
+    "source_end": 28,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "nodding",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [
+     {
+      "stage_term": "PO_0007616",
+      "temporal_relation": "present_during",
+      "stage_text": "at anthesis",
+      "start": 17,
+      "end": 28
+     }
+    ],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'pedicel' -> PO_0030112",
+     "quality: reviewed rule C083 'nodding' -> drooping (nodding = bent or hanging downwards (PATO drooping))",
+     "context: 'at anthesis' -> stage PO_0007616 (flowering stage; config/flora_context_words.tsv)"
+    ],
+    "source_statement_id": "statement-eb6cc7164634b8c842a518ae",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "pedicel",
+     "quality_label": "drooping",
+     "clause": "nodding at anthesis"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "",
+     "flopo_status": "annotation_extension_only",
+     "flopo_signature": "EQ|PO_0030112|PATO_0002165",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_923d86676540aa8956b2ad6f2f7c20e4"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Leaves withered before flowering.",
+  "rows": [
+   {
+    "entity_en": "leaf",
+    "quality_en": "withered",
+    "stage": "before flowering",
+    "source_en": "withered before flowering"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0025034",
+    "pato_id": "PATO_0002460",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "withered before flowering",
+    "source_start": 7,
+    "source_end": 32,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "withered",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [
+     {
+      "stage_term": "PO_0007616",
+      "temporal_relation": "present_before",
+      "stage_text": "before flowering",
+      "start": 16,
+      "end": 32
+     }
+    ],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'leaf' -> PO_0025034",
+     "quality: reviewed rule R0030 'withered' -> shriveled (PATO shriveled means smaller and contracted, especially from loss of moisture, which is what 'withered' means. 'Withered at anthesis' is handled by the stage pattern. Withered but persistent parts are FLOPO marcescent (FLOPO:0991181) only when the source says they persist. (209 statements in 15 floras; confidence medium; batch 0002))",
+     "context: 'before flowering' -> stage PO_0007616 (flowering stage; config/flora_context_words.tsv)"
+    ],
+    "source_statement_id": "statement-13ddaa69fde02f4674ef6242",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "leaf",
+     "quality_label": "shriveled",
+     "clause": "withered before flowering"
+    },
+    "gate": {
+     "status": "blocked",
+     "reasons": [
+      "po_pato_blocklisted"
+     ],
+     "po_pato_status": "blocked",
+     "flopo_iri": "",
+     "flopo_status": "annotation_extension_only",
+     "flopo_signature": "EQ|PO_0025034|PATO_0002460",
+     "review_priority": 100,
+     "confidence": 0.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_74d73ff89eae5c005f25298c9bf368eb"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "po_pato_blocklisted",
+    "status": "blocked"
+   }
+  ]
+ },
+ {
+  "text": "Leaf blades paler beneath.",
+  "rows": [
+   {
+    "entity_en": "leaf blade",
+    "quality_en": "paler",
+    "source_en": "paler beneath"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0000049",
+    "pato_id": "PATO_0000328",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "paler beneath",
+    "source_start": 12,
+    "source_end": 25,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "paler",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: reviewed rule C149 'leaf blade' -> PO_0020039 (PO:0020039 leaf lamina (PO:0025060 lamina has exact synonym 'blade'; 212 occurrences across 17 floras))",
+     "quality: reviewed rule C241 'paler' -> comparison or relation stated without its second term (comparative colour without the part it is compared with (935 statements in 26 floras))",
+     "relation: 'paler' 'beneath' -> PATO_0000328 of the abaxial side (PO_0000049) towards the adaxial side (PO_0000050)"
+    ],
+    "source_statement_id": "statement-23ec86f7b37797f39f3d97b2",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "towards": {
+     "target_term": "PO_0000050",
+     "target_text": "beneath",
+     "start": 18,
+     "end": 25,
+     "comparison_text": "paler",
+     "implied": true
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "leaf lamina abaxial epidermis",
+     "quality_label": "low saturation",
+     "clause": "paler beneath"
+    },
+    "gate": {
+     "status": "review",
+     "reasons": [
+      "po_pato_novel"
+     ],
+     "po_pato_status": "novel",
+     "flopo_iri": "",
+     "flopo_status": "new_class_candidate",
+     "flopo_signature": "EQ|PO_0000049|PATO_0000328",
+     "review_priority": 110,
+     "confidence": 0.75,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_64b8195ffc74661d7b7136454fd326f6"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "po_pato_novel",
+    "status": "review"
+   }
+  ]
+ },
+ {
+  "text": "Anthers 6, the inner smaller.",
+  "rows": [
+   {
+    "entity_en": "anther",
+    "quality_en": "smaller",
+    "source_en": "the inner smaller"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0009066",
+    "pato_id": "PATO_0000587",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "the inner smaller",
+    "source_start": 11,
+    "source_end": 28,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "smaller",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [
+     "FLOPO_0991378"
+    ],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "proposed",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'anther' -> PO_0009066",
+     "quality: reviewed rule C243 'smaller' -> comparison or relation stated without its second term (comparative size without the part it is compared with (585 statements in 22 floras))",
+     "relation: 'smaller' with 'inner' -> PATO_0000587, the part at FLOPO_0991378 towards the same part at FLOPO_0991379"
+    ],
+    "source_statement_id": "statement-f72410cbd0c23748452e9fe0",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "towards": {
+     "target_text": "inner",
+     "start": 15,
+     "end": 20,
+     "comparison_text": "smaller",
+     "implied": true,
+     "target_term": "PO_0009066",
+     "counterpart_position": "FLOPO_0991379"
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "anther",
+     "quality_label": "decreased size",
+     "clause": "the inner smaller"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0993838",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0009066|PATO_0000587",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_9764dc67fcf1a385a62703ec0d7278f0"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Leaf blade not paler beneath.",
+  "rows": [
+   {
+    "entity_en": "leaf blade",
+    "quality_en": "paler",
+    "source_en": "not paler beneath"
+   }
+  ],
+  "assertions": [],
+  "dispositions": [
+   {
+    "reason": "no_ontology_term:comparison or relation stated without its second term",
+    "status": "unresolved"
+   }
+  ]
+ },
+ {
+  "text": "Anthers smaller.",
+  "rows": [
+   {
+    "entity_en": "anther",
+    "quality_en": "smaller",
+    "source_en": "Anthers smaller"
+   }
+  ],
+  "assertions": [],
+  "dispositions": [
+   {
+    "reason": "no_ontology_term:comparison or relation stated without its second term",
+    "status": "unresolved"
+   }
+  ]
+ },
+ {
+  "text": "Sori with 8 or more sporangia.",
+  "rows": [
+   {
+    "entity_en": "sporangium",
+    "quality_en": "number",
+    "value_low": 8,
+    "value_high": 8,
+    "unit": "count",
+    "source_en": "Sori with 8 or more sporangia"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0025094",
+    "pato_id": "PATO_0000070",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Sori with 8 or more sporangia",
+    "source_start": 0,
+    "source_end": 29,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": 8.0,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "count",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "amount",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'sporangium' -> PO_0025094",
+     "quality: exact PATO lexicon label/synonym 'amount' -> PATO_0000070"
+    ],
+    "source_statement_id": "statement-68fec08e9aafff5a4ab6a43d",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "sporangium",
+     "quality_label": "amount",
+     "clause": "Sori with 8 or more sporangia"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0023161",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0025094|PATO_0000070",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    },
+    "phenotype_class_iri": "http://phenomebrowser.net/flopo/annotation-class/FAC_024983c274ebd275ad2463473d147926"
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ },
+ {
+  "text": "Trees to 25 m or more.",
+  "rows": [
+   {
+    "entity_en": "whole plant",
+    "quality_en": "height",
+    "value_high": 25,
+    "unit": "m",
+    "source_en": "Trees to 25 m or more"
+   }
+  ],
+  "assertions": [
+   {
+    "po_id": "PO_0000003",
+    "pato_id": "PATO_0000119",
+    "negated": false,
+    "negation_scope": "",
+    "organ": "description",
+    "source_text": "Trees to 25 m or more",
+    "source_start": 0,
+    "source_end": 21,
+    "bearer_start": null,
+    "bearer_end": null,
+    "modality_start": null,
+    "modality_end": null,
+    "extractor": "claude_opus_transcription",
+    "value_low": null,
+    "value_high": null,
+    "value_low_inclusive": true,
+    "value_high_inclusive": true,
+    "unit": "",
+    "value_text": "",
+    "trait": "",
+    "modifier": "",
+    "cardinality": "",
+    "confidence": null,
+    "raw_entity_text": "",
+    "raw_quality_text": "height",
+    "entity_mention_id": "",
+    "quality_mention_ids": [],
+    "value_operator": "atomic",
+    "bearer_context_qualities": [],
+    "developmental_stage_contexts": [],
+    "developmental_stage_operator": "atomic",
+    "normalization_status": "auto",
+    "mapping_provenance": [
+     "source: test pdf_page=0 phenotype_row=0; transcription claude_opus_transcription",
+     "anchor: source_en_exact",
+     "bearer: exact PO label/EXACT synonym 'whole plant' -> PO_0000003",
+     "quality: exact PATO lexicon label/synonym 'height' -> PATO_0000119",
+     "value: 'or more' -> the maximum is at least 25 m; no range, no phenotype class",
+     "value: single printed value normalized to low=high"
+    ],
+    "source_statement_id": "statement-bd40ebef90e97f890ebffb88",
+    "frequency_qualifier": "unspecified",
+    "epistemic_modality": "asserted",
+    "value_qualifier": "exact",
+    "degree_qualifier": "unmodified",
+    "modality_text": "",
+    "season_contexts": [],
+    "season_operator": "atomic",
+    "value_terms": [],
+    "maximum_at_least": {
+     "value": 25.0,
+     "unit": "m",
+     "inclusive": true,
+     "cue_text": "or more",
+     "start": 14,
+     "end": 21
+    },
+    "composition": {
+     "status": "accept",
+     "confidence": 1.0,
+     "reasons": [],
+     "entity_label": "whole plant",
+     "quality_label": "height",
+     "clause": "Trees to 25 m or more"
+    },
+    "gate": {
+     "status": "accepted",
+     "reasons": [],
+     "po_pato_status": "allowed",
+     "flopo_iri": "http://purl.obolibrary.org/obo/FLOPO_0980611",
+     "flopo_status": "existing",
+     "flopo_signature": "EQ|PO_0000003|PATO_0000119",
+     "review_priority": 0,
+     "confidence": 1.0,
+     "verifier_status": "",
+     "verifier_reasons": [],
+     "floratraiter_status": "",
+     "floratraiter_reasons": [],
+     "assertion_index": 0
+    }
+   }
+  ],
+  "dispositions": [
+   {
+    "reason": "",
+    "status": "accepted"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1163 @@
+format-version: 1.2
+data-version: releases/2026-10-01/pato.obo
+subsetdef: attribute_slim "Attribute slim"
+subsetdef: value_slim "Value slim"
+ontology: pato
+remark: A small subset of the Phenotype And Trait Ontology (PATO) for the examples and tests of flopo-model; not the full ontology.
+property_value: http://purl.org/dc/terms/license http://creativecommons.org/licenses/by/4.0/
+
+[Term]
+id: PATO:0000001
+name: characteristic
+def: "The properties, attributes, or modifiers used to describe an entity or process or some aspect of an entity or process." []
+synonym: "quality" EXACT []
+
+[Term]
+id: PATO:0000011
+name: age
+def: "A time quality inhering in a bearer by virtue of how long the bearer has existed." []
+subset: attribute_slim
+subset: scalar_slim
+is_a: PATO:0000165 ! time
+
+[Term]
+id: PATO:0000014
+name: color
+def: "A composite chromatic quality composed of hue, saturation and intensity parts." []
+subset: attribute_slim
+synonym: "colour" EXACT []
+synonym: "relative color" EXACT []
+is_a: PATO:0000051 ! morphology
+is_a: PATO:0001300 ! optical quality
+
+[Term]
+id: PATO:0000016
+name: color brightness
+def: "A scalar optical property that is the intensity, value or amount of perceived light." []
+subset: attribute_slim
+synonym: "color intensity" EXACT []
+synonym: "color lightness" EXACT []
+synonym: "color value" EXACT []
+is_a: PATO:0001300 ! optical quality
+
+[Term]
+id: PATO:0000017
+name: color saturation
+def: "A scalar chromatic property that is the degree of purity of perceived light." []
+subset: attribute_slim
+is_a: PATO:0001301 ! chromatic property
+
+[Term]
+id: PATO:0000040
+name: distance
+def: "A quality that is the extent of space between two entities." []
+subset: attribute_slim
+subset: relational_slim
+subset: scalar_slim
+is_a: PATO:0001241 ! physical object characteristic
+
+[Term]
+id: PATO:0000047
+name: biological sex
+def: "An organismal quality inhering in a bearer by virtue of the bearer's ability to undergo sexual reproduction in order to differentiate the individuals or types involved." []
+subset: attribute_slim
+is_a: PATO:0001995 ! organismal quality
+
+[Term]
+id: PATO:0000050
+name: life span
+def: "A time quality inhering in a bearer by virtue of the bearer's expected maximum age." []
+subset: attribute_slim
+is_a: PATO:0000165 ! time
+
+[Term]
+id: PATO:0000051
+name: morphology
+def: "A characterisitic of a single physical entity inhering in the bearer by virtue of the bearer's size or shape or structure." []
+subset: attribute_slim
+is_a: PATO:0001241 ! physical object characteristic
+
+[Term]
+id: PATO:0000052
+name: shape
+def: "A morphological quality inhering in a bearer by virtue of the bearer's ratios of distances between its features (points, edges, surfaces and also holes etc)." []
+subset: attribute_slim
+synonym: "relational shape quality" EXACT []
+is_a: PATO:0000051 ! morphology
+
+[Term]
+id: PATO:0000058
+name: odor
+def: "A physical quality inhering in a bearer by virtue of the bearer's molecules being are aerially dispersed and perceived by an odorant receptor." []
+subset: attribute_slim
+is_a: PATO:0001241 ! physical object characteristic
+
+[Term]
+id: PATO:0000060
+name: spatial pattern
+def: "A spatial quality inhering in a bearer by virtue of the bearer's exhibiting repetition of placement of its parts." []
+subset: attribute_slim
+subset: hpo_slim
+synonym: "distribution" EXACT []
+synonym: "pattern" RELATED []
+is_a: PATO:0000051 ! morphology
+
+[Term]
+id: PATO:0000066
+name: pilosity
+def: "A texture quality inhering in a bearer by virtue of the bearer's having hair or bristles." []
+subset: attribute_slim
+subset: scalar_slim
+is_a: PATO:0000150 ! texture
+
+[Term]
+id: PATO:0000070
+name: amount
+def: "The number of entities of this type that are part of the whole organism." []
+subset: attribute_slim
+synonym: "count in organism" RELATED []
+synonym: "number" RELATED []
+synonym: "presence" RELATED []
+synonym: "presence or absence in organism" EXACT []
+synonym: "quantitative" EXACT []
+is_a: PATO:0001241 ! physical object characteristic
+
+[Term]
+id: PATO:0000117
+name: size
+def: "A morphology quality inhering in a bearer by virtue of the bearer's physical magnitude." []
+subset: attribute_slim
+subset: scalar_slim
+is_a: PATO:0000051 ! morphology
+
+[Term]
+id: PATO:0000119
+name: height
+def: "A 1-D extent quality inhering in a bearer by virtue of the bearer's vertical dimension of extension." []
+subset: attribute_slim
+subset: scalar_slim
+is_a: PATO:0001708 ! 1-D extent
+
+[Term]
+id: PATO:0000122
+name: length
+def: "A 1-D extent quality which is equal to the distance between two points." []
+subset: attribute_slim
+subset: mpath_slim
+subset: scalar_slim
+is_a: PATO:0001708 ! 1-D extent
+
+[Term]
+id: PATO:0000140
+name: position
+def: "A spatial quality inhering in a bearer by virtue of the bearer's spatial location relative to other objects in the vicinity." []
+subset: attribute_slim
+synonym: "location" EXACT []
+synonym: "placement" EXACT []
+synonym: "relational spatial quality" EXACT []
+is_a: PATO:0001241 ! physical object characteristic
+
+[Term]
+id: PATO:0000141
+name: structure
+def: "A morphology quality inhering in a bearer by virtue of the bearer's relative position, shape, arrangements and connectivity of an organism's various parts; the pattern underlying its form." []
+subset: attribute_slim
+synonym: "conformation" BROAD []
+synonym: "relational structural quality" EXACT []
+is_a: PATO:0000051 ! morphology
+
+[Term]
+id: PATO:0000150
+name: texture
+def: "A morphologic quality inhering in a bearer by virtue of the bearer's relative size, organization and distribution of its surface elements or the representation or invention of the appearance of its surface; visual and tactile surface characteristics." []
+subset: attribute_slim
+is_a: PATO:0000051 ! morphology
+
+[Term]
+id: PATO:0000165
+name: time
+def: "A quality in which events occur in sequence." []
+subset: attribute_slim
+subset: scalar_slim
+is_a: PATO:0001241 ! physical object characteristic
+
+[Term]
+id: PATO:0000261
+name: maturity
+def: "A quality of a single physical entity which is held by a bearer when the latter exhibits a state of growth, differentiation, or development." []
+subset: attribute_slim
+is_a: PATO:0001995 ! organismal quality
+
+[Term]
+id: PATO:0000309
+name: young
+def: "An age which is relatively low." []
+subset: value_slim
+is_a: PATO:0000011 ! age
+
+[Term]
+id: PATO:0000318
+name: blue
+def: "A color hue with low wavelength of that portion of the visible spectrum lying between green and indigo, evoked in the human observer by radiant energy with wavelengths of approximately 420 to 490 nanometers." []
+subset: mpath_slim
+subset: value_slim
+synonym: "bluish" RELATED []
+is_a: PATO:0000014 ! color
+
+[Term]
+id: PATO:0000320
+name: green
+def: "A color hue with medium-low wavelength of that portion of the visible spectrum lying between yellow and blue, evoked in the human observer by radiant energy with wavelengths of approximately 490 to 570 nanometers." []
+subset: mpath_slim
+subset: value_slim
+synonym: "greenish" RELATED []
+is_a: PATO:0000014 ! color
+
+[Term]
+id: PATO:0000322
+name: red
+def: "A color hue with high wavelength of the long-wave end of the visible spectrum, evoked in the human observer by radiant energy with wavelengths of approximately 630 to 750 nanometers." []
+subset: mpath_slim
+subset: value_slim
+synonym: "reddish" RELATED []
+is_a: PATO:0000014 ! color
+
+[Term]
+id: PATO:0000323
+name: white
+def: "An achromatic color of maximum brightness; the color of objects that reflect nearly all light of all visible wavelengths." []
+subset: mpath_slim
+subset: value_slim
+synonym: "whitish" RELATED []
+is_a: PATO:0000014 ! color
+
+[Term]
+id: PATO:0000327
+name: low brightness
+def: "A color brightness which is relatively low." []
+subset: value_slim
+synonym: "dark" EXACT []
+is_a: PATO:0000016 ! color brightness
+
+[Term]
+id: PATO:0000328
+name: low saturation
+def: "A color saturation which is of low purity." []
+subset: value_slim
+synonym: "dull" RELATED []
+synonym: "pale" EXACT []
+is_a: PATO:0000017 ! color saturation
+
+[Term]
+id: PATO:0000374
+name: increased distance
+def: "A distance which is greater relative to the normal or average." []
+subset: relational_slim
+subset: value_slim
+synonym: "long distance" RELATED []
+is_a: PATO:0000040 ! distance
+is_a: PATO:0002305 ! increased object quality
+
+[Term]
+id: PATO:0000375
+name: decreased distance
+def: "A distance which is lesser relative to the normal or average." []
+subset: relational_slim
+subset: value_slim
+synonym: "short distance" RELATED []
+is_a: PATO:0000040 ! distance
+is_a: PATO:0002303 ! decreased object quality
+
+[Term]
+id: PATO:0000384
+name: male
+def: "A biological sex quality inhering in an individual or a population whose sex organs contain only male gametes." []
+subset: mpath_slim
+subset: value_slim
+is_a: PATO:0001894 ! phenotypic sex
+
+[Term]
+id: PATO:0000389
+name: acute
+def: "A quality of a process inhering in a bearer by virtue of the bearer's having a sudden onset, sharp rise, and short course." []
+subset: hpo_slim
+subset: mpath_slim
+subset: value_slim
+is_a: PATO:0001309 ! duration
+
+[Term]
+id: PATO:0000402
+name: branched
+def: "A branchiness quality inhering in a bearer by virtue of the bearer's having branches." []
+subset: cell_quality
+subset: mpath_slim
+subset: value_slim
+synonym: "ramified" EXACT []
+synonym: "ramiform" EXACT []
+is_a: PATO:0002009 ! branchiness
+
+[Term]
+id: PATO:0000403
+name: cleft
+def: "A concave quality inhering in a bearer by virtue of the bearer's resembling a groove or fissure." []
+subset: cell_quality
+subset: mpath_slim
+subset: value_slim
+is_a: PATO:0001857 ! concave
+
+[Term]
+id: PATO:0000406
+name: curved
+def: "A curvature quality inhering in a bearer by virtue of the bearer's having or being marked by a curve or smoothly rounded bend." []
+subset: cell_quality
+subset: value_slim
+synonym: "bowing" NARROW []
+synonym: "curled" RELATED []
+is_a: PATO:0001591 ! curvature
+
+[Term]
+id: PATO:0000411
+name: circular
+def: "A shape quality inhering in a bearer by virtue of the bearer's being such that every part of the surface or the circumference is equidistant from the center." []
+subset: cell_quality
+subset: mpath_slim
+subset: value_slim
+synonym: "round" RELATED []
+synonym: "rounded" RELATED []
+is_a: PATO:0000947 ! elliptic
+
+[Term]
+id: PATO:0000440
+name: regular spatial pattern
+def: "A pattern quality inhering in a bearer by virtue of the bearer's having a repeatable or predictable placement." []
+subset: mpath_slim
+subset: relational_slim
+subset: value_slim
+is_a: PATO:0000060 ! spatial pattern
+
+[Term]
+id: PATO:0000453
+name: glabrous
+def: "A pilosity quality inhering in a bearer by virtue of the bearer's lack of hairs or bristles." []
+subset: mpath_slim
+subset: value_slim
+synonym: "hairless" RELATED []
+is_a: PATO:0000066 ! pilosity
+
+[Term]
+id: PATO:0000454
+name: hairy
+def: "A pilosity quality inhering in a bearer by virtue of the bearer's being covered with hair or hairlike projections." []
+subset: mpath_slim
+subset: value_slim
+is_a: PATO:0000066 ! pilosity
+
+[Term]
+id: PATO:0000455
+name: pubescent
+def: "A maturity quality inhering in a bearer by virtue of the bearer's having arrived at the onset of puberty (the age at which sex glands become functional) but not yet fully mature." []
+subset: value_slim
+is_a: PATO:0000261 ! maturity
+
+[Term]
+id: PATO:0000462
+name: absent
+def: "A quality denoting the lack of an entity." []
+subset: absent_slim
+subset: mpath_slim
+subset: value_slim
+synonym: "absence" EXACT []
+synonym: "absent from organism" EXACT []
+is_a: PATO:0000070 ! amount
+
+[Term]
+id: PATO:0000467
+name: present
+def: "A quality inhering in a bearer by virtue of the bearer's existence." []
+subset: absent_slim
+subset: value_slim
+synonym: "present in organism" RELATED []
+is_a: PATO:0000070 ! amount
+
+[Term]
+id: PATO:0000470
+name: increased amount
+def: "An amount which is relatively high." []
+subset: value_slim
+synonym: "accessory" RELATED []
+synonym: "increased" RELATED []
+synonym: "increased number" EXACT []
+synonym: "present in greater numbers in organism" EXACT []
+synonym: "supernumerary" EXACT []
+is_a: PATO:0000467 ! present
+is_a: PATO:0002305 ! increased object quality
+
+[Term]
+id: PATO:0000569
+name: decreased height
+def: "A height which is relatively low." []
+subset: value_slim
+synonym: "short" RELATED []
+is_a: PATO:0000119 ! height
+is_a: PATO:0000587 ! decreased size
+
+[Term]
+id: PATO:0000570
+name: increased height
+def: "A height which is relatively high." []
+subset: value_slim
+synonym: "tall" RELATED []
+is_a: PATO:0000119 ! height
+is_a: PATO:0000586 ! increased size
+
+[Term]
+id: PATO:0000573
+name: increased length
+def: "A length quality which is relatively large." []
+subset: value_slim
+synonym: "long" EXACT []
+is_a: PATO:0000122 ! length
+is_a: PATO:0000586 ! increased size
+
+[Term]
+id: PATO:0000574
+name: decreased length
+def: "A length quality which is relatively small." []
+subset: value_slim
+synonym: "short" EXACT []
+synonym: "shortened" RELATED []
+synonym: "stubby" RELATED []
+is_a: PATO:0000122 ! length
+is_a: PATO:0000587 ! decreased size
+
+[Term]
+id: PATO:0000586
+name: increased size
+def: "A size quality which is relatively high." []
+subset: value_slim
+synonym: "big" RELATED []
+synonym: "enlarged" RELATED []
+synonym: "expanded" RELATED []
+synonym: "great" RELATED []
+synonym: "large" RELATED []
+is_a: PATO:0000117 ! size
+is_a: PATO:0002305 ! increased object quality
+
+[Term]
+id: PATO:0000587
+name: decreased size
+def: "A size quality which is relatively low." []
+subset: value_slim
+synonym: "hypoplasia" NARROW []
+synonym: "reduced" RELATED []
+synonym: "small" RELATED []
+synonym: "tiny" RELATED []
+synonym: "underdeveloped" NARROW []
+is_a: PATO:0000117 ! size
+is_a: PATO:0002303 ! decreased object quality
+
+[Term]
+id: PATO:0000591
+name: increased thickness
+def: "A thickness which is relatively high." []
+subset: mpath_slim
+subset: value_slim
+synonym: "high thickness" EXACT []
+synonym: "stout" EXACT []
+synonym: "thick" RELATED []
+synonym: "thickened" EXACT []
+is_a: PATO:0000586 ! increased size
+is_a: PATO:0000915 ! thickness
+
+[Term]
+id: PATO:0000592
+name: decreased thickness
+def: "A thickness which is relatively low." []
+subset: mpath_slim
+subset: value_slim
+synonym: "low thickness" EXACT []
+synonym: "slender" RELATED []
+synonym: "thin" RELATED []
+is_a: PATO:0000587 ! decreased size
+is_a: PATO:0000915 ! thickness
+
+[Term]
+id: PATO:0000599
+name: decreased width
+def: "A width which is relatively small." []
+subset: value_slim
+synonym: "narrow" RELATED []
+is_a: PATO:0000587 ! decreased size
+is_a: PATO:0000921 ! width
+
+[Term]
+id: PATO:0000600
+name: increased width
+def: "A width which is relatively large." []
+subset: value_slim
+synonym: "broad" RELATED []
+synonym: "wide" RELATED []
+synonym: "wide/broad" RELATED []
+is_a: PATO:0000586 ! increased size
+is_a: PATO:0000921 ! width
+
+[Term]
+id: PATO:0000604
+name: obsolete orientation value
+is_obsolete: true
+
+[Term]
+id: PATO:0000619
+name: crowded
+def: "A positional quality inhering in a bearer by virtue of the bearer's being overfilled." []
+subset: value_slim
+is_a: PATO:0000140 ! position
+
+[Term]
+id: PATO:0000622
+name: erect
+def: "A positional quality inhering in a bearer by virtue of the bearer's being upright in position or posture." []
+subset: value_slim
+synonym: "upright" EXACT []
+is_a: PATO:0000140 ! position
+
+[Term]
+id: PATO:0000623
+name: exserted
+def: "A quality inhering in a bearer by virtue of the bearer's protruding or projecting from the body." []
+subset: value_slim
+synonym: "prolapse" RELATED []
+synonym: "prolapsed" RELATED []
+is_a: PATO:0001598 ! protruding
+
+[Term]
+id: PATO:0000624
+name: inserted into
+def: "A spatial quality inhering in a bearer by virtue of the bearer's becoming joined together with an additional entity." []
+subset: relational_slim
+subset: value_slim
+synonym: "inserted" EXACT []
+synonym: "introduced into" RELATED []
+is_a: PATO:0000140 ! position
+
+[Term]
+id: PATO:0000642
+name: fused with
+def: "A structural quality inhering in a bearer by virtue of the bearer's being merged with another entity." []
+subset: mpath_slim
+subset: relational_slim
+subset: value_slim
+synonym: "coalesced" RELATED []
+synonym: "fused" EXACT []
+synonym: "fused to" EXACT []
+synonym: "joined with" RELATED []
+synonym: "merged with" RELATED []
+is_a: PATO:0000141 ! structure
+
+[Term]
+id: PATO:0000665
+name: high brightness
+def: "A color brightness which is relatively high." []
+subset: value_slim
+synonym: "light" EXACT []
+is_a: PATO:0000016 ! color brightness
+
+[Term]
+id: PATO:0000915
+name: thickness
+def: "A 1-D extent quality which is equal to the dimension through an object as opposed to its length or width." []
+subset: attribute_slim
+subset: scalar_slim
+is_a: PATO:0001708 ! 1-D extent
+
+[Term]
+id: PATO:0000921
+name: width
+def: "A 1-D extent quality which is equal to the distance from one side of an object to another side which is opposite." []
+subset: attribute_slim
+subset: scalar_slim
+synonym: "breadth" RELATED []
+is_a: PATO:0001708 ! 1-D extent
+
+[Term]
+id: PATO:0000944
+name: sharpness
+def: "A shape quality inhering in a bearer by virtue of the bearer's having a sharp or tapered end or point." []
+subset: attribute_slim
+subset: cell_quality
+synonym: "apiculate" EXACT []
+is_a: PATO:0000052 ! shape
+
+[Term]
+id: PATO:0000947
+name: elliptic
+def: "A spheroid quality inhering in a bearer by virtue of the bearer's being oval with two axes of symmetry, as produced by a conical section." []
+subset: cell_quality
+subset: mpath_slim
+subset: value_slim
+synonym: "ellipse-shaped" EXACT []
+synonym: "ellipsoid" EXACT []
+synonym: "elliptical" EXACT []
+synonym: "oval" RELATED []
+synonym: "ovoid" RELATED []
+is_a: PATO:0002318 ! superelliptic
+
+[Term]
+id: PATO:0001018
+name: obsolete physical quality
+def: "OBSOLETE. A quality of a physical entity that exists through action of continuants at the physical level of organisation in relation to other entities." []
+synonym: "physical quality" EXACT []
+synonym: "relational physical quality" EXACT []
+is_obsolete: true
+
+[Term]
+id: PATO:0001236
+name: process characteristic
+def: "A characteristic which inheres in a process." []
+synonym: "process quality" EXACT []
+synonym: "quality of a process" EXACT []
+synonym: "quality of occurrent" EXACT []
+synonym: "quality of process" EXACT []
+synonym: "relational quality of occurrent" EXACT []
+is_a: PATO:0000001 ! characteristic
+
+[Term]
+id: PATO:0001241
+name: physical object characteristic
+def: "A characteristic which inheres in a continuant." []
+synonym: "monadic quality of a continuant" EXACT []
+synonym: "monadic quality of an object" NARROW []
+synonym: "monadic quality of continuant" NARROW []
+synonym: "multiply inhering quality of a physical entity" EXACT []
+synonym: "physical object quality" EXACT []
+synonym: "quality of a continuant" EXACT []
+synonym: "quality of a single physical entity" EXACT []
+synonym: "quality of an object" EXACT []
+synonym: "quality of continuant" EXACT []
+is_a: PATO:0000001 ! characteristic
+
+[Term]
+id: PATO:0001300
+name: optical quality
+def: "An EM radiation quality in which the EM radiation is within the fiat range of the spectrum visible deemed to be light." []
+subset: attribute_slim
+is_a: PATO:0070060 ! quality of interaction of a substance with electromagnetic radiation
+
+[Term]
+id: PATO:0001301
+name: chromatic property
+def: "An optical quality that is the mixture, purity or pattern of wavelengths of light perceived by the observer." []
+subset: attribute_slim
+is_a: PATO:0001300 ! optical quality
+
+[Term]
+id: PATO:0001309
+name: duration
+def: "A process quality inhering in a bearer by virtue of the bearer's magnitude of the temporal extent between the starting and ending point." []
+subset: attribute_slim
+subset: hpo_slim
+synonym: "period" EXACT []
+synonym: "time" RELATED []
+is_a: PATO:0002062 ! physical quality of a process
+
+[Term]
+id: PATO:0001320
+name: pubescent hair
+def: "A pilosity quality of being covered with short hairs or soft down." []
+subset: value_slim
+synonym: "downy" RELATED []
+synonym: "pubescent" RELATED []
+is_a: PATO:0000454 ! hairy
+
+[Term]
+id: PATO:0001334
+name: diameter
+def: "A length quality which is equal to the length of any straight line segment that passes through the center of a circle and whose endpoints are on the circular boundary." []
+subset: attribute_slim
+subset: mpath_slim
+subset: scalar_slim
+is_a: PATO:0001708 ! 1-D extent
+
+[Term]
+id: PATO:0001419
+name: sharp
+def: "A shape quality inhering in a bearer by virtue of the bearer's terminating in a point or edge." []
+subset: cell_quality
+subset: value_slim
+is_a: PATO:0000944 ! sharpness
+
+[Term]
+id: PATO:0001435
+name: attachment quality
+def: "A structural quality inhering in a bearer by virtue of the bearer's having connection or association with another entity." []
+subset: attribute_slim
+subset: relational_slim
+is_a: PATO:0000141 ! structure
+
+[Term]
+id: PATO:0001436
+name: sessile (sensu botany)
+def: "An attachment quality inhering in a bearer by virtue of the bearer's lacking a stalk and being attached directly by its base, as in flowers or leaves that grow directly from the stem." []
+subset: relational_slim
+subset: value_slim
+synonym: "sessile" RELATED []
+is_a: PATO:0001435 ! attachment quality
+
+[Term]
+id: PATO:0001470
+name: ratio
+def: "A quality inhering in a bearer by virtue of the bearer's magnitude in proportion to the magnitude of another entity." []
+subset: attribute_slim
+subset: relational_slim
+synonym: "proportion" EXACT []
+synonym: "proportionality" EXACT []
+synonym: "proportionality to" EXACT []
+synonym: "quotient" EXACT []
+synonym: "rate" RELATED []
+is_a: PATO:0001241 ! physical object characteristic
+
+[Term]
+id: PATO:0001500
+name: tapered
+def: "A shape quality inhering in a bearer by virtue of the bearer's being gradually narrower or thinner toward one end." []
+subset: cell_quality
+subset: value_slim
+synonym: "taper" EXACT []
+is_a: PATO:0001419 ! sharp
+
+[Term]
+id: PATO:0001502
+name: complexity
+def: "A monadic quality of continuant inhering in a bearer by virtue of the bearer's being intricate and compounded." []
+subset: attribute_slim
+is_a: PATO:0000141 ! structure
+
+[Term]
+id: PATO:0001503
+name: simple
+def: "A complexity quality in a bearer by virtue of the bearer's having few parts or being complicated or compound." []
+subset: mpath_slim
+subset: value_slim
+is_a: PATO:0001502 ! complexity
+
+[Term]
+id: PATO:0001591
+name: curvature
+def: "A surface shape quality inhering in a bearer by virtue of the bearer's exhibiting a degree of bending." []
+subset: attribute_slim
+is_a: PATO:0000052 ! shape
+
+[Term]
+id: PATO:0001598
+name: protruding
+def: "A quality inhering in a bearer by virtue of the bearer's extending out above or beyond a surface or boundary." []
+subset: value_slim
+synonym: "protruding" EXACT []
+synonym: "relational protruding quality" EXACT []
+is_a: PATO:0001241 ! physical object characteristic
+
+[Term]
+id: PATO:0001708
+name: 1-D extent
+def: "A size quality inhering in an bearer by virtue of the bearer's extension in one dimension." []
+subset: attribute_slim
+synonym: "1-D size" EXACT []
+is_a: PATO:0000117 ! size
+
+[Term]
+id: PATO:0001714
+name: increased diameter
+def: "A diameter which is relatively large." []
+subset: value_slim
+is_a: PATO:0000586 ! increased size
+is_a: PATO:0001334 ! diameter
+
+[Term]
+id: PATO:0001715
+name: decreased diameter
+def: "A diameter which is relatively small." []
+subset: value_slim
+is_a: PATO:0000587 ! decreased size
+is_a: PATO:0001334 ! diameter
+
+[Term]
+id: PATO:0001729
+name: shedability
+def: "An organismal quality inhering in a bearer by virtue of the bearer's disposition to lose an entity by natural process." []
+subset: attribute_slim
+subset: disposition_slim
+subset: relational_slim
+is_a: PATO:0001995 ! organismal quality
+
+[Term]
+id: PATO:0001786
+name: split
+def: "A shape quality inhering in a bearer by virtue of the bearer's being divided or broken up into parts or divisions." []
+subset: mpath_slim
+subset: value_slim
+synonym: "clefted" EXACT []
+synonym: "divided" RELATED []
+synonym: "forked" RELATED []
+synonym: "septate" NARROW []
+synonym: "subdivided" RELATED []
+is_a: PATO:0000052 ! shape
+
+[Term]
+id: PATO:0001857
+name: concave
+def: "A shape quality in a bearer by virtue of the bearer's curving inward." []
+subset: cell_quality
+subset: value_slim
+is_a: PATO:0002005 ! concavity
+
+[Term]
+id: PATO:0001865
+name: spheroid
+def: "A convex 3-D shape quality inhering in a bearer by virtue of the bearer's having a quadric surface in three dimensions obtained by rotating an ellipse about one of its principal axes. Includes spheres and oblate/prolate spheroids." []
+subset: cell_quality
+subset: mpath_slim
+subset: value_slim
+synonym: "sphericality" RELATED []
+is_a: PATO:0002007 ! convex 3-D shape
+
+[Term]
+id: PATO:0001866
+name: prolate
+def: "A spheroid quality inhering in a bearer by virtue of the bearer's exhibiting a polar diameter longer than its equatorial diameter." []
+subset: cell_quality
+subset: value_slim
+synonym: "prolate spheroid" RELATED []
+is_a: PATO:0001865 ! spheroid
+
+[Term]
+id: PATO:0001872
+name: cuboid
+def: "A convex 3-D shape quality inhering in a bearer by virtue of the bearer's resemblance to a cube (a 3-D shape with a square cross section)." []
+subset: cell_quality
+subset: value_slim
+synonym: "block-like" RELATED []
+synonym: "cuboidal" EXACT []
+is_a: PATO:0002007 ! convex 3-D shape
+
+[Term]
+id: PATO:0001873
+name: cylindrical
+def: "A convex 3-D shape quality inhering in a bearer by virtue of the bearer's exhibiting a consistently-sized round cross section." []
+subset: cell_quality
+subset: value_slim
+synonym: "rod-like" EXACT []
+synonym: "rod-shaped" EXACT []
+synonym: "tubulate" NARROW []
+is_a: PATO:0002007 ! convex 3-D shape
+
+[Term]
+id: PATO:0001877
+name: lanceolate
+def: "A shape quality inhering in a bearer by virtue of the bearer's being shaped like a lance-head, considerably longer than wide, tapering towards the tip from below the middle; attached at the broad end." []
+subset: cell_quality
+subset: value_slim
+synonym: "spear-shaped" EXACT []
+is_a: PATO:0001419 ! sharp
+
+[Term]
+id: PATO:0001880
+name: caudate
+def: "A quality inhering in a bearer by virtue of the bearer's having a tail or tail-like projection." []
+subset: value_slim
+synonym: "caudal" EXACT []
+synonym: "tailed" RELATED []
+is_a: PATO:0000623 ! exserted
+
+[Term]
+id: PATO:0001891
+name: ovate
+def: "A spheroid quality inhering in a bearer by virtue of the bearer's exhibiting a continuous convex surface with an axis of symmetry and one axis longer than the other; egg-shaped." []
+subset: cell_quality
+subset: mpath_slim
+subset: value_slim
+synonym: "eccentric" RELATED []
+synonym: "egg-shaped" EXACT []
+synonym: "oval" EXACT []
+synonym: "ovoid" EXACT []
+is_a: PATO:0001865 ! spheroid
+
+[Term]
+id: PATO:0001894
+name: phenotypic sex
+def: "An organismal quality inhering in a bearer by virtue of the bearer's physical expression of sexual characteristics." []
+subset: attribute_slim
+is_a: PATO:0000047 ! biological sex
+
+[Term]
+id: PATO:0001932
+name: alternate placement
+def: "A pattern quality inhering in a bearer by virtue of the bearer's being placed alternately one above the other." []
+subset: value_slim
+is_a: PATO:0000440 ! regular spatial pattern
+
+[Term]
+id: PATO:0001933
+name: opposite
+def: "A positional quality inhering in a bearer by virtue of the bearer's being positioned on opposite sides on the same plane." []
+subset: relational_slim
+subset: value_slim
+is_a: PATO:0000140 ! position
+
+[Term]
+id: PATO:0001935
+name: obtuse
+def: "A shape quality inhering in a bearer by virtue of the bearer's being roundish, a little inclining to be oblong." []
+subset: value_slim
+synonym: "roundish" EXACT []
+is_a: PATO:0000411 ! circular
+
+[Term]
+id: PATO:0001941
+name: yellow green
+def: "A color whose Munsell coordinates fall within the continuous ISCC-NBS yellow-green sector represented by color-name blocks 115 through 122; moderate yellow green (block 120, centroid 5.0GY 6.0/5.2) is a central prototype." []
+subset: mpath_slim
+subset: value_slim
+is_a: PATO:0000320 ! green
+
+[Term]
+id: PATO:0001951
+name: whorled
+def: "A spatial pattern inhering in a bearer by virtue of the bearer's being in opposition round a common axis." []
+subset: value_slim
+is_a: PATO:0000060 ! spatial pattern
+
+[Term]
+id: PATO:0001952
+name: distichous
+def: "A spatial quality inhering in a bearer by virtue of the bearer's being arranged in two opposite rows (and hence in the same plane)." []
+subset: value_slim
+is_a: PATO:0000140 ! position
+
+[Term]
+id: PATO:0001953
+name: decussate
+def: "A pattern quality inhering in a bearer by virtue of the bearer's consisting of paired parts that alternately cross each other." []
+subset: value_slim
+synonym: "crosscutting" EXACT []
+synonym: "intercrossing" EXACT []
+synonym: "intersecting" EXACT []
+is_a: PATO:0000440 ! regular spatial pattern
+
+[Term]
+id: PATO:0001973
+name: cuspidate
+def: "A shape quality inhering in a bearer by virtue of the bearer's being tapering gradually into a rigid point." []
+subset: value_slim
+is_a: PATO:0001500 ! tapered
+
+[Term]
+id: PATO:0001978
+name: cut
+def: "A shape quality inhering in a bearer by virtue of the bearer's being regularly divided by deep incisions." []
+subset: value_slim
+synonym: "incised" EXACT []
+is_a: PATO:0000052 ! shape
+
+[Term]
+id: PATO:0001979
+name: lobed
+def: "A shape quality inhering in a bearer by virtue of the bearer's being partly divided into a determinate number of regions." []
+subset: mpath_slim
+subset: value_slim
+is_a: PATO:0000052 ! shape
+
+[Term]
+id: PATO:0001982
+name: attenuate
+def: "A shape quality inhering in a bearer by virtue of the bearer's gradually tapering to a slender point." []
+subset: value_slim
+is_a: PATO:0001500 ! tapered
+
+[Term]
+id: PATO:0001984
+name: decurrent
+def: "A shape quality inhering in a bearer by virtue of the bearer's being prolonged below the point of insertion." []
+subset: value_slim
+is_a: PATO:0000052 ! shape
+
+[Term]
+id: PATO:0001995
+name: organismal quality
+def: "A quality that inheres in an entire organism or part of an organism." []
+is_a: PATO:0001241 ! physical object characteristic
+
+[Term]
+id: PATO:0001997
+name: decreased amount
+def: "An amount which is relatively low." []
+subset: value_slim
+synonym: "decreased" RELATED []
+synonym: "decreased number" EXACT []
+synonym: "present in fewer numbers in organism" EXACT []
+synonym: "reduced" RELATED []
+synonym: "subnumerary" RELATED []
+is_a: PATO:0000467 ! present
+is_a: PATO:0002303 ! decreased object quality
+
+[Term]
+id: PATO:0002005
+name: concavity
+def: "Surface shape that refers to the inward or outward curvature of the surface." []
+subset: attribute_slim
+is_a: PATO:0000052 ! shape
+
+[Term]
+id: PATO:0002006
+name: 2-D shape
+def: "A shape that inheres in a 2 dimensional entity, such as a cross section or projection of a 3 dimensional entity." []
+subset: attribute_slim
+synonym: "2-D projection" RELATED []
+synonym: "cross-sectional" RELATED []
+is_a: PATO:0000052 ! shape
+
+[Term]
+id: PATO:0002007
+name: convex 3-D shape
+def: "A complete three dimensional shape in which for every line connecting pair of points on the object is within the object. Or: a shape lacking cavities. Contrast: concave." []
+subset: attribute_slim
+is_a: PATO:0002266 ! 3-D shape
+
+[Term]
+id: PATO:0002009
+name: branchiness
+def: "A shape quality inhering in a bearer by virtue of the degree to which there are subdivisions or offshoots in a bearer entity." []
+subset: attribute_slim
+subset: cell_quality
+is_a: PATO:0000052 ! shape
+
+[Term]
+id: PATO:0002062
+name: physical quality of a process
+subset: attribute_slim
+is_a: PATO:0001236 ! process characteristic
+
+[Term]
+id: PATO:0002065
+name: star shaped
+def: "A shape quality inhering in a bearer by virtue of the bearer's being arranged like rays or radii; radiating from a common center." []
+subset: cell_quality
+subset: mpath_slim
+subset: value_slim
+synonym: "stellate" EXACT []
+is_a: PATO:0000052 ! shape
+
+[Term]
+id: PATO:0002146
+name: virulence
+def: "A quality inhering in a bearer by virtue of the severity of infectious disease caused by the bearer in a target organism." []
+subset: attribute_slim
+subset: scalar_slim
+is_a: PATO:0001995 ! organismal quality
+
+[Term]
+id: PATO:0002147
+name: reduced virulence
+def: "A virulence that is relatively low." []
+subset: value_slim
+synonym: "attenuated" EXACT []
+is_a: PATO:0002146 ! virulence
+is_a: PATO:0002303 ! decreased object quality
+
+[Term]
+id: PATO:0002165
+name: drooping
+def: "A shape quality inhering in a bearer by virtue of the bearer's bending or hanging downwards." []
+subset: value_slim
+synonym: "sagging" EXACT []
+is_a: PATO:0000052 ! shape
+
+[Term]
+id: PATO:0002180
+name: straight
+def: "A shape quality inhering in a bearer by virtue of the bearer's being free of curves, bends, or angles." []
+subset: value_slim
+is_a: PATO:0000052 ! shape
+
+[Term]
+id: PATO:0002182
+name: molecular quality
+def: "A quality which inheres in a molecular entity, a single molecule, atom, ion, radical etc." []
+synonym: "relational molecular quality" EXACT []
+is_a: PATO:0001241 ! physical object characteristic
+
+[Term]
+id: PATO:0002190
+name: aromaticity
+def: "A molecular quality that inheres in a molecular entity by virtue of the presence of a conjugated ring of unsaturated bonds, lone pairs, or empty orbitals that exhibit a stabilization stronger than would be expected by the stabilization of conjugation alone." []
+subset: attribute_slim
+subset: scalar_slim
+is_a: PATO:0002182 ! molecular quality
+
+[Term]
+id: PATO:0002198
+name: quality of a substance
+def: "A quality inhering in a bearer by virtue of its constitution." []
+subset: attribute_slim
+is_a: PATO:0001241 ! physical object characteristic
+
+[Term]
+id: PATO:0002228
+name: acuminate
+def: "A tapered shape quality inhering in a bearer by virtue of the bearer's tapering gradually to a sharp point." []
+subset: value_slim
+is_a: PATO:0001500 ! tapered
+
+[Term]
+id: PATO:0002266
+name: 3-D shape
+def: "A shape that inheres in a 3 dimensional entity." []
+is_a: PATO:0000052 ! shape
+
+[Term]
+id: PATO:0002303
+name: decreased object quality
+def: "A quality of an object that has a value that is decreased compared to normal or average." []
+is_a: PATO:0001241 ! physical object characteristic
+
+[Term]
+id: PATO:0002305
+name: increased object quality
+def: "A quality of an object that has a value that is increased compared to normal or average." []
+is_a: PATO:0001241 ! physical object characteristic
+
+[Term]
+id: PATO:0002318
+name: superelliptic
+def: "A shape constituting a transition between a rectangle and a circle; a closed curve, of which the circle and ellipse are special cases, whose parametric equation is x = a.cos2/rt, y = b.cos2/rt" []
+synonym: "Lamé curve" EXACT []
+is_a: PATO:0002006 ! 2-D shape
+
+[Term]
+id: PATO:0002352
+name: herbaceous
+def: "A quality inhering in a bearer by virtue of the bearer's upper parts die back to the rootstock at the end of the growing season." []
+subset: scalar_slim
+is_a: PATO:0001729 ! shedability
+
+[Term]
+id: PATO:0002460
+name: shriveled
+def: "A structural quality inhering in a bearer by virtue of the bearer being smaller and contracted, especially due to loss of moisture." []
+subset: value_slim
+is_a: PATO:0000141 ! structure
+
+[Term]
+id: PATO:0002476
+name: terminal
+def: "A position quality inhering in a bearer by virtue of the bearer's forming the end of another entity." []
+subset: relational_slim
+subset: value_slim
+is_a: PATO:0000140 ! position
+
+[Term]
+id: PATO:0070060
+name: quality of interaction of a substance with electromagnetic radiation
+def: "A quality of a substance on which or through which electromagnetic radiation impinges or traverses with respect to radiation. This substance quality changes the quality of the incident radiation with respect to any of: intensity, direction, scatter and wavelength." []
+subset: attribute_slim
+is_a: PATO:0002198 ! quality of a substance
+

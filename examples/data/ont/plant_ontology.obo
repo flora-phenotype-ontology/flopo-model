@@ -1,0 +1,2315 @@
+format-version: 1.2
+
+subsetdef: attribute_slim "Attribute slim"
+subsetdef: value_slim "Value slim"
+ontology: po
+remark: A small subset of the Plant Ontology (PO) for the examples and tests of flopo-model; not the full ontology.
+property_value: http://purl.org/dc/terms/license http://creativecommons.org/licenses/by/4.0/
+
+[Term]
+id: PO:0000003
+name: whole plant
+namespace: plant_anatomy
+def: "A plant structure (PO:0005679) which is a whole organism." []
+subset: reference
+subset: TraitNet
+synonym: "bush (narrow)" NARROW []
+synonym: "clonal colony (related)" RELATED []
+synonym: "colony (related)" RELATED []
+synonym: "frutex (narrow)" NARROW []
+synonym: "frutices (narrow, plural)" NARROW OMO:0003004 []
+synonym: "gametophyte (narrow)" NARROW []
+synonym: "genet (broad)" BROAD []
+synonym: "herb (narrow)" NARROW []
+synonym: "liana (narrow)" NARROW []
+synonym: "planta entera (Spanish, exact)" EXACT Spanish []
+synonym: "prothalli (narrow, plural)" NARROW OMO:0003004 []
+synonym: "prothallium (narrow)" NARROW []
+synonym: "prothallus (narrow)" NARROW []
+synonym: "ramet (broad)" BROAD []
+synonym: "shrub (narrow)" NARROW []
+synonym: "sporophyte (narrow)" NARROW []
+synonym: "suffrutex (narrow)" NARROW []
+synonym: "suffrutices (narrow, plural)" NARROW OMO:0003004 []
+synonym: "tree (narrow)" NARROW []
+synonym: "vine (narrow)" NARROW []
+synonym: "woody clump (narrow)" NARROW []
+synonym: "植物体全体 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009011 ! plant structure
+
+[Term]
+id: PO:0000034
+name: vascular system
+namespace: plant_anatomy
+def: "A maximal portion of vascular tissue (PO:0009015) in a whole plant (PO:0000003), collective plant structure (PO:0025497), multi-tissue plant structure (PO:0025496), or cardinal part of multi-tissue plant structure (PO:0025498)." []
+subset: TraitNet
+synonym: "sistema vascular (Spanish, exact)" EXACT Spanish []
+synonym: "vasculature (exact)" EXACT []
+synonym: "維管束系 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009015 ! portion of vascular tissue
+relationship: part_of PO:0000003 ! whole plant
+
+[Term]
+id: PO:0000036
+name: leaf vascular system
+namespace: plant_anatomy
+def: "A phyllome vascular system (PO:0025206) that includes the totality of the portions of vascular tissue in their specific arrangement in a vascular leaf (PO:0009025)." []
+subset: Maize
+synonym: "leaf venation (related)" RELATED []
+synonym: "sistema vascular de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "葉維管系 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025206 ! phyllome vascular system
+relationship: part_of PO:0009025 ! vascular leaf
+
+[Term]
+id: PO:0000042
+name: shoot-borne root
+namespace: plant_anatomy
+def: "A root (PO:0009005) that develops from shoot axis (PO:0025029) tissue." []
+subset: reference
+subset: TraitNet
+synonym: "adventitious root (broad)" BROAD []
+synonym: "aerial root (narrow)" NARROW []
+synonym: "climbing root (broad)" BROAD []
+synonym: "epiblasto (epiblastema) que se origina en la ra&#237z (Spanish, exact)" EXACT Spanish []
+synonym: "stilt root (narrow)" NARROW []
+synonym: "シュート細胞由来の根  (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009005 ! root
+
+[Term]
+id: PO:0000047
+name: leaf lamina epidermis
+namespace: plant_anatomy
+def: "A portion of leaf epidermis (PO:0006016) that is part of a leaf lamina (PO:0020039)." []
+synonym: "epidermis de la l&#225mina de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "葉身表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006016 ! leaf epidermis
+relationship: part_of PO:0020039 ! leaf lamina
+
+[Term]
+id: PO:0000048
+name: leaf lamina vascular system
+namespace: plant_anatomy
+def: "A vascular system (PO:0000034) that includes the totality of the portions of vascular tissue in their specific arrangement in a leaf lamina (PO:0020039)." []
+synonym: "sistema vascular de la l&#225mina de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "葉身維管系 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0000034 ! vascular system
+relationship: part_of PO:0000036 ! leaf vascular system
+relationship: part_of PO:0020039 ! leaf lamina
+
+[Term]
+id: PO:0000049
+name: leaf lamina abaxial epidermis
+namespace: plant_anatomy
+def: "A portion of leaf lamina epidermis (PO:0000047) that covers the abaxial/lower surface of a leaf lamina (PO:0020039)." []
+synonym: "epidermis abaxial de la l&#225mina de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "葉身背軸側表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0000047 ! leaf lamina epidermis
+is_a: PO:0006019 ! leaf abaxial epidermis
+
+[Term]
+id: PO:0000050
+name: leaf lamina adaxial epidermis
+namespace: plant_anatomy
+def: "A portion of leaf lamina epidermis (PO:0000047) that covers the adaxial/upper surface of a leaf lamina (PO:0020039)." []
+synonym: "epidermis adaxial de la l&#225mina de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "葉身向軸側表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0000047 ! leaf lamina epidermis
+is_a: PO:0006018 ! leaf adaxial epidermis
+
+[Term]
+id: PO:0000051
+name: petiole epidermis
+namespace: plant_anatomy
+def: "A portion of leaf epidermis (PO:0006016) that is part of a petiole (PO:0020038)." []
+synonym: "epidermis del pec&#237olo (Spanish, exact)" EXACT Spanish []
+synonym: "葉柄表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006016 ! leaf epidermis
+relationship: part_of PO:0020038 ! petiole
+
+[Term]
+id: PO:0000055
+name: bud
+namespace: plant_anatomy
+def: "An undeveloped shoot system (PO:0009006)." []
+subset: TraitNet
+synonym: "adventitious bud (narrow)" NARROW []
+synonym: "yema (Spanish, exact)" EXACT Spanish []
+synonym: "芽 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009006 ! shoot system
+
+[Term]
+id: PO:0000056
+name: flower bud
+namespace: plant_anatomy
+def: "A bud that develops into a flower." []
+subset: TraitNet
+synonym: "floral bud (exact)" EXACT []
+synonym: "yema floral (Spanish, exact)" EXACT Spanish []
+synonym: "花芽 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025084 ! reproductive bud
+
+[Term]
+id: PO:0000282
+name: trichome
+namespace: plant_anatomy
+def: "A unicellular or multicellular plant structure (PO:0009011) that forms a non-sclerified outgrowth from the epidermis (PO:0005679)." []
+subset: TraitNet
+synonym: "barb trichome (broad)" BROAD []
+synonym: "bristle (broad)" BROAD []
+synonym: "capilli (narrow, plural)" NARROW OMO:0003004 []
+synonym: "capillus (narrow)" NARROW []
+synonym: "cilia (narrow, plural)" NARROW OMO:0003004 []
+synonym: "cilium (narrow)" NARROW []
+synonym: "glochid (narrow)" NARROW []
+synonym: "glochidia (narrow, plural)" NARROW OMO:0003004 []
+synonym: "glochidium (narrow)" NARROW []
+synonym: "hair (narrow)" NARROW []
+synonym: "lepides (narrow, plural)" NARROW OMO:0003004 []
+synonym: "lepis (narrow)" NARROW []
+synonym: "non-secretory trichome (narrow)" NARROW []
+synonym: "scale (narrow)" NARROW []
+synonym: "seta (related)" RELATED []
+synonym: "setae (related)" RELATED []
+synonym: "squama (narrow)" NARROW []
+synonym: "squamae (narrow, plural)" NARROW OMO:0003004 []
+synonym: "squamella (narrow)" NARROW []
+synonym: "squamellae (narrow, plural)" NARROW OMO:0003004 []
+synonym: "squamule (narrow)" NARROW []
+synonym: "tricoma (Spanish, exact)" EXACT Spanish []
+synonym: "毛茸、糸状体、毛 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009011 ! plant structure
+relationship: part_of PO:0005679 ! plant epidermis
+
+[Term]
+id: PO:0003024
+name: stolon
+namespace: plant_anatomy
+def: "A branch (PO:0025073) that is prostrate or trailing, and produces  adventitious nodal roots (PO:0003005) and sometimes erect shoots." []
+subset: reference
+subset: TraitNet
+synonym: "estol&#243n (Spanish, exact)" EXACT Spanish []
+synonym: "runner (related)" RELATED []
+synonym: "ストロン、ほふく茎 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025073 ! branch
+
+[Term]
+id: PO:0004518
+name: bark
+namespace: plant_anatomy
+def: "A portion of plant tissue (PO:0009007) outside the vascular cambium (PO:0005598) or the xylem (PO:0005352); in older trees may be divided into dead outer bark and living inner bark, which consists of secondary phloem (PO:0005043)." []
+subset: TraitNet
+synonym: "corteza (Spanish, exact)" EXACT Spanish []
+synonym: "portion of bark tissue (exact)" EXACT []
+synonym: "樹皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009007 ! portion of plant tissue
+
+[Term]
+id: PO:0005004
+name: shoot axis node
+namespace: plant_anatomy
+def: "A cardinal organ part (PO:0025001) of a shoot axis (PO:0025029) where a bud (PO:0000055) may form and develop into a branch (PO:0025073), leaf (PO:0025034), flower (PO:0004541), inflorescence (PO:0009049) or nodal root (PO:0003005)." []
+subset: reference
+subset: TraitNet
+synonym: "nodo del epiblasto (epiblastema) (Spanish, exact)" EXACT Spanish []
+synonym: "シュート 節 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025001 ! cardinal organ part
+relationship: part_of PO:0025029 ! shoot axis
+
+[Term]
+id: PO:0005005
+name: shoot axis internode
+namespace: plant_anatomy
+def: "A cardinal organ part (PO:0025001) of a shoot axis (PO:0025029) that is between two shoot axis nodes (PO:0005004)." []
+subset: Potato
+subset: reference
+subset: TraitNet
+synonym: "internodo del epiblasto (epiblastema) (Spanish, exact)" EXACT Spanish []
+synonym: "シュート節間 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025001 ! cardinal organ part
+relationship: part_of PO:0025029 ! shoot axis
+
+[Term]
+id: PO:0005020
+name: vascular bundle
+namespace: plant_anatomy
+def: "A portion of vascular tissue (PO:0009015) that is a unit strand of the vascular system (PO:0000034) and has as part xylem (PO:0005352) or phloem (PO:0005417)." []
+subset: Maize
+subset: TraitNet
+synonym: "haz vascular (Spanish, exact)" EXACT Spanish []
+synonym: "vein (exact)" EXACT []
+synonym: "維管束 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009015 ! portion of vascular tissue
+
+[Term]
+id: PO:0005021
+name: sepal margin
+namespace: plant_anatomy
+def: "A phyllome margin (PO:0025018) which is part of a sepal (PO:0009031)." []
+synonym: "margen del s&#233palo (Spanish, exact)" EXACT Spanish []
+synonym: "がく片縁 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025018 ! phyllome margin
+relationship: part_of PO:0009031 ! sepal
+
+[Term]
+id: PO:0005031
+name: microsporangiate strobilus
+namespace: plant_anatomy
+def: "A strobilus (PO:0025083) that bears only pollen (PO:0025281)." []
+synonym: "male cone (related)" RELATED []
+synonym: "microstrobili (related, plural)" RELATED OMO:0003004 []
+synonym: "microstrobilus (related)" RELATED []
+synonym: "pollen cone (related)" RELATED []
+is_a: PO:0025083 ! strobilus
+
+[Term]
+id: PO:0005032
+name: megasporangiate strobilus
+namespace: plant_anatomy
+def: "A strobilus (PO:0025083) that bears only plant ovules (PO:0020003)." []
+synonym: "female cone (related)" RELATED []
+synonym: "hop cone  (related)" RELATED []
+synonym: "macrostrobili (related, plural)" RELATED OMO:0003004 []
+synonym: "macrostrobilus (related)" RELATED []
+synonym: "megastrobili  (related, plural)" RELATED OMO:0003004 []
+synonym: "megastrobilus (related)" RELATED []
+synonym: "ovulate cone (related)" RELATED []
+is_a: PO:0025083 ! strobilus
+
+[Term]
+id: PO:0005679
+name: plant epidermis
+namespace: plant_anatomy
+def: "A portion of plant tissue (PO:0009007) composed of plant epidermal cells (PO:0004013) that develops from the protoderm (PO:0006210) and covers the surface of a plant structure (PO:0009011)." []
+subset: TraitNet
+synonym: "dermal tissue (exact)" EXACT []
+synonym: "epidermal layer (exact)" EXACT []
+synonym: "epidermides (exact, plural)" EXACT OMO:0003004 []
+synonym: "epidermis (Spanish, exact)" EXACT Spanish []
+synonym: "epidermises (exact, plural)" EXACT OMO:0003004 []
+synonym: "multiseriate epidermis (related)" RELATED []
+synonym: "portion of epidermal tissue (exact)" EXACT []
+synonym: "表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009007 ! portion of plant tissue
+
+[Term]
+id: PO:0006001
+name: phyllome
+namespace: plant_anatomy
+def: "A lateral plant organ (PO:0009008) produced by a shoot apical meristem (PO:0020148)." []
+subset: reference
+subset: TraitNet
+synonym: "filoma (Spanish, exact)" EXACT Spanish []
+synonym: "フィロム、葉(的）器官 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009008 ! plant organ
+relationship: part_of PO:0009006 ! shoot system
+
+[Term]
+id: PO:0006016
+name: leaf epidermis
+namespace: plant_anatomy
+def: "A portion of phyllome epidermis (PO:0025157) that is part of a leaf (PO:0025034)." []
+synonym: "epidermis de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "foliage leaf epidermis (exact)" EXACT []
+synonym: "phyllid epidermis (exact)" EXACT []
+synonym: "葉表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025157 ! phyllome epidermis
+relationship: part_of PO:0025034 ! leaf
+
+[Term]
+id: PO:0006018
+name: leaf adaxial epidermis
+namespace: plant_anatomy
+def: "A portion of leaf epidermis (PO:0006016) that covers the adaxial/upper surface of a leaf (PO:0025034)." []
+synonym: "epidermis adaxial de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "upper epidermis (related)" RELATED []
+synonym: "葉向軸側表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006016 ! leaf epidermis
+
+[Term]
+id: PO:0006019
+name: leaf abaxial epidermis
+namespace: plant_anatomy
+def: "A portion of leaf epidermis (PO:0006016) that covers the abaxial/lower surface of a leaf (PO:0025034)." []
+synonym: "epidermis abaxial de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "lower epidermis (related)" RELATED []
+synonym: "葉背軸側表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006016 ! leaf epidermis
+
+[Term]
+id: PO:0006034
+name: leaflet margin
+namespace: plant_anatomy
+def: "A cardinal organ part (PO:0025001) that is the edge of a leaflet (PO:0020049) and the area immediately internally adjacent to it." []
+synonym: "margen del fol&#237olo (Spanish, exact)" EXACT Spanish []
+synonym: "小葉縁 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025001 ! cardinal organ part
+relationship: part_of PO:0020049 ! leaflet
+
+[Term]
+id: PO:0006035
+name: shoot system epidermis
+namespace: plant_anatomy
+def: "A portion of plant epidermis (PO:0005679) that is part of a shoot system (PO:0009006) and arises from the meristem L1 layer (PO:0009020)." []
+synonym: "epidermis del epiblasto (epiblastema) (Spanish, exact)" EXACT Spanish []
+synonym: "シュート表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0005679 ! plant epidermis
+relationship: part_of PO:0009006 ! shoot system
+
+[Term]
+id: PO:0006040
+name: sepal epidermis
+namespace: plant_anatomy
+def: "A portion of phyllome epidermis (PO:0025157) that is part of a sepal (PO:0009031)." []
+synonym: "epidermis del s&#233palo (Spanish, exact)" EXACT Spanish []
+synonym: "がく片表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025157 ! phyllome epidermis
+relationship: part_of PO:0009031 ! sepal
+
+[Term]
+id: PO:0006041
+name: petal epidermis
+namespace: plant_anatomy
+def: "A portion of phyllome epidermis (PO:0025157) that is part of a petal (PO:0009032)." []
+synonym: "epidermis del p&#233talo (Spanish, exact)" EXACT Spanish []
+synonym: "花弁表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025157 ! phyllome epidermis
+relationship: part_of PO:0009032 ! petal
+
+[Term]
+id: PO:0006052
+name: petal abaxial epidermis
+namespace: plant_anatomy
+def: "A portion of petal epidermis (PO:0006041) that covers the abaxial/lower surface of a petal (PO:0009032)." []
+synonym: "epidermis abaxial del p&#233talo (Spanish, exact)" EXACT Spanish []
+synonym: "花弁背軸側 表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006041 ! petal epidermis
+
+[Term]
+id: PO:0006053
+name: petal adaxial epidermis
+namespace: plant_anatomy
+def: "A portion of petal epidermis (PO:0006041) that covers the adaxial/upper surface of a petal (PO:0009032)." []
+synonym: "epidermis adaxial del p&#233talo (Spanish, exact)" EXACT Spanish []
+synonym: "花弁向軸側 表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006041 ! petal epidermis
+
+[Term]
+id: PO:0006054
+name: sepal abaxial epidermis
+namespace: plant_anatomy
+def: "A portion of sepal epidermis (PO:0006040) that covers the abaxial/lower surface of a sepal (PO:0009031)." []
+synonym: "epidermis abaxial del s&#233palo (Spanish, exact)" EXACT Spanish []
+synonym: "がく片背軸側 表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006040 ! sepal epidermis
+
+[Term]
+id: PO:0006055
+name: sepal adaxial epidermis
+namespace: plant_anatomy
+def: "A portion of sepal epidermis (PO:0006040) that covers the adaxial/upper surface of a sepal (PO:0009031)." []
+synonym: "epidermis adaxial del s&#233palo (Spanish, exact)" EXACT Spanish []
+synonym: "がく片向軸側 表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006040 ! sepal epidermis
+
+[Term]
+id: PO:0006056
+name: cotyledon epidermis
+namespace: plant_anatomy
+def: "A portion of leaf epidermis (PO:0006016) that is part of a cotyledon (PO:0020030)." []
+synonym: "epidermis del cotiled&#243n (Spanish, exact)" EXACT Spanish []
+synonym: "子葉 表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006016 ! leaf epidermis
+relationship: part_of PO:0020030 ! cotyledon
+
+[Term]
+id: PO:0006057
+name: cotyledon abaxial epidermis
+namespace: plant_anatomy
+def: "A portion of leaf epidermis (PO:0006016) which is the abaxial/lower epidermis of the cotyledon (PO:0020030)." []
+synonym: "epidermis abaxial de cotiled&#243n (Spanish, exact)" EXACT Spanish []
+synonym: "子葉 背軸側 表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006056 ! cotyledon epidermis
+
+[Term]
+id: PO:0006058
+name: cotyledon adaxial epidermis
+namespace: plant_anatomy
+def: "A portion of leaf epidermis (PO:0006016) which is the adaxial/upper epidermis of the cotyledon (PO:0020030)." []
+synonym: "epidermis adaxial de cotiled&#243n (Spanish, exact)" EXACT Spanish []
+synonym: "子葉 向軸側 表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006056 ! cotyledon epidermis
+
+[Term]
+id: PO:0006342
+name: infructescence
+namespace: plant_anatomy
+def: "A reproductive shoot system (PO:0025082) that develops from an inflorescence (PO:0009049) and has as parts each infructescence axis (PO:0025242) and all of the fruits (PO:0009001) borne by those axes." []
+subset: Angiosperm
+subset: Musa
+synonym: "banana bunch (narrow)" NARROW []
+synonym: "fruit bunch (related)" RELATED []
+synonym: "infructescencia (Spanish, exact)" EXACT Spanish []
+synonym: "果序 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025082 ! reproductive shoot system
+
+[Term]
+id: PO:0007016
+name: whole plant flowering stage
+namespace: plant_structure_development_stage
+def: "A sporophyte reproductive stage (PO:0007130) during which a flower (PO:0009046) on a whole plant (PO:0000003) is open." []
+subset: Angiosperm
+subset: Arabidopsis
+subset: Citrus
+subset: Maize
+subset: Musa
+subset: Poaceae
+subset: Potato
+subset: Rice
+subset: Tomato
+synonym: "07-anthesis in barley (related)" RELATED []
+synonym: "07-anthesis in oat (related)" RELATED []
+synonym: "07-anthesis in wheat (related)" RELATED []
+synonym: "09-flowering in sorghum (related)" RELATED []
+synonym: "4 flowering in Solanaceae (related)" RELATED []
+synonym: "5 flowering in maize (related)" RELATED []
+synonym: "5.01-anthesis in maize  (related)" RELATED []
+synonym: "5.02-silking in maize (related)" RELATED []
+synonym: "5.1 anthesis in maize (related)" RELATED []
+synonym: "5.2 silking in maize (related)" RELATED []
+synonym: "6 Flowering in soybean (related)" RELATED []
+synonym: "6.1-flowering stage in rice (related)" RELATED []
+synonym: "anthesis in maize (related)" RELATED []
+synonym: "anthesis stage (related)" RELATED []
+synonym: "BBCH principal growth stage 6 (related)" RELATED []
+synonym: "flowering in maize (related)" RELATED []
+synonym: "pollen shed in maize (related)" RELATED []
+synonym: "R1 in maize (related)" RELATED []
+synonym: "rice growth stage-6.1 (related)" RELATED []
+synonym: "silk emergence in maize (related)" RELATED []
+synonym: "sorghum growth stage 8 (related)" RELATED []
+synonym: "VT in maize (related)" RELATED []
+is_a: PO:0007130 ! sporophyte reproductive stage
+
+[Term]
+id: PO:0007033
+name: whole plant development stage
+namespace: plant_structure_development_stage
+def: "A plant structure development stage (PO:0009012) that has as primary participant a whole plant (PO:0000003)." []
+subset: TraitNet
+synonym: "cereal plant growth stage ontology (GRO:0007199) (related)" RELATED []
+synonym: "maize growth stage (GRO:0007002) (related)" RELATED []
+synonym: "plant growth stages in Arabidopsis (TAIR:0000021) (related)" RELATED []
+synonym: "rice growth stage (GRO:0007040) (related)" RELATED []
+synonym: "Solanaceae whole plant growth stages (SGN:0000001) (related)" RELATED []
+synonym: "sorghum growth stage (GRO:0007124) (related)" RELATED []
+synonym: "wheat, barley and oat growth stage (GRO:0007156) (related)" RELATED []
+is_a: PO:0009012 ! plant structure development stage
+
+[Term]
+id: PO:0007130
+name: sporophyte reproductive stage
+namespace: plant_structure_development_stage
+def: "A sporophyte development stage that occurs during the interval between the initiation of a sporangium and the onset of senescence." []
+synonym: "B reproductive growth in Solanaceae (related)" RELATED []
+synonym: "B-reproductive stage in rice (related)" RELATED []
+synonym: "reproductive in Arabidopsis (related)" RELATED []
+synonym: "sporophyte reproductively competent stage (exact)" EXACT []
+synonym: "sporophytic reproductive stage (exact)" EXACT []
+is_a: PO:0028002 ! sporophyte development stage
+
+[Term]
+id: PO:0007615
+name: flower development stage
+namespace: plant_structure_development_stage
+def: "A reproductive shoot system development stage (PO:0025530) that occurs in an individual flower (PO:000904) during the interval between the onset of a flower meristem transition stage (PO:0025588) and the end of a flowering stage (PO:0007616)." []
+subset: Angiosperm
+synonym: "flower development in Arabidopsis (related)" RELATED []
+is_a: PO:0025530 ! reproductive shoot system development stage
+
+[Term]
+id: PO:0007616
+name: flowering stage
+namespace: plant_structure_development_stage
+def: "A flower development stage (PO:0007615) that begins when pollen (PO:0025281) is released by anther dehiscence (GO:0009901) and/or the stigma (PO:0009073) is receptive and ends with the process of pollination (GO:0009856) and/or floral organ senescence (GO:0080187)." []
+subset: Angiosperm
+subset: Arabidopsis
+subset: Citrus
+subset: Gymnosperms
+subset: Maize
+subset: Musa
+subset: Poaceae
+subset: Potato
+subset: Rice
+subset: Tomato
+synonym: "anthesis stage (narrow)" NARROW []
+synonym: "post anthesis stage (narrow)" NARROW []
+synonym: "stage 13 flower in Arabidopsis  (related)" RELATED []
+synonym: "stage 14 flower in Arabidopsis (related)" RELATED []
+synonym: "stage 15 flower in Arabidopsis (related)" RELATED []
+synonym: "stage 16 flower in Arabidopsis (related)" RELATED []
+synonym: "stage 17 flower in Arabidopsis (related)" RELATED []
+is_a: PO:0007615 ! flower development stage
+
+[Term]
+id: PO:0008019
+name: leaf lamina base
+namespace: plant_anatomy
+def: "The region of the leaf lamina proximal to the stem and usually connected to it by means of a petiole." []
+synonym: "base de la l&#225mina de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "葉身基部 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025001 ! cardinal organ part
+relationship: part_of PO:0020039 ! leaf lamina
+
+[Term]
+id: PO:0008027
+name: petiole adaxial epidermis
+namespace: plant_anatomy
+def: "A portion of petiole epidermis (PO:0000051) that covers the adaxial/upper surface of a petiole (PO:0020038)." []
+synonym: "epidermis adaxial del pec&#237olo (Spanish, exact)" EXACT Spanish []
+synonym: "葉柄向軸側 表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0000051 ! petiole epidermis
+
+[Term]
+id: PO:0008029
+name: petiole abaxial epidermis
+namespace: plant_anatomy
+def: "A portion of petiole epidermis (PO:0000051) that covers the abaxial/lower surface of a petiole (PO:0020038)." []
+synonym: "epidermis abaxial del pec&#237olo (Spanish, exact)" EXACT Spanish []
+synonym: "葉柄背軸側 表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0000051 ! petiole epidermis
+
+[Term]
+id: PO:0008037
+name: seedling
+namespace: plant_anatomy
+def: "A whole plant (PO:0000003) in the seedling development stage (PO:0007131)." []
+synonym: "v&#225stago (Spanish, exact)" EXACT Spanish []
+synonym: "芽生え、実生 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0000003 ! whole plant
+
+[Term]
+id: PO:0008039
+name: stem base
+namespace: plant_anatomy
+def: "The basal part of stem." []
+synonym: "base del tallo (Spanish, exact)" EXACT Spanish []
+synonym: "gametophore stem base (exact)" EXACT []
+synonym: "茎基部 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025001 ! cardinal organ part
+relationship: part_of PO:0009047 ! stem
+
+[Term]
+id: PO:0009001
+name: fruit
+namespace: plant_anatomy
+def: "A multi-tissue plant structure (PO:0025496) that develops from a gynoecium (PO:0009062), or a single carpel (PO:0009030), and at maturity may have as parts one or more seeds (PO:0009010)." []
+subset: Angiosperm
+subset: Arabidopsis
+subset: Maize
+subset: Poaceae
+subset: Rice
+subset: TraitNet
+synonym: "aggregate fruit  (broad)" BROAD []
+synonym: "coenocarp (narrow)" NARROW []
+synonym: "compound fruit  (broad)" BROAD []
+synonym: "dehiscent fruit  (broad)" BROAD []
+synonym: "diaspore  (broad)" BROAD []
+synonym: "frucht (exact, German)" EXACT German []
+synonym: "fruto (exact, Spanish)" EXACT Spanish []
+synonym: "indehiscent fruit  (broad)" BROAD []
+synonym: "multiple fruit  (broad)" BROAD []
+synonym: "propagule  (broad)" BROAD []
+synonym: "syncarp (narrow)" NARROW []
+synonym: "果実 (exact, Japanese)" EXACT Japanese []
+is_a: PO:0025496 ! multi-tissue plant structure
+
+[Term]
+id: PO:0009005
+name: root
+namespace: plant_anatomy
+def: "A plant axis (PO:0025004) that lacks shoot axis nodes (PO:0005004) and usually grows indeterminately." []
+subset: Angiosperm
+subset: Gymnosperms
+subset: Maize
+subset: Musa
+subset: Potato
+subset: reference
+subset: Rice
+subset: Tomato
+subset: TraitNet
+synonym: "aerial root (narrow)" NARROW []
+synonym: "climbing root (narrow)" NARROW []
+synonym: "ra&#237z (Spanish, exact)" EXACT Spanish []
+synonym: "radices (exact, plural)" EXACT OMO:0003004 []
+synonym: "radix (exact)" EXACT []
+synonym: "根 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025004 ! plant axis
+relationship: part_of PO:0025025 ! root system
+
+[Term]
+id: PO:0009006
+name: shoot system
+namespace: plant_anatomy
+def: "A collective plant organ structure (PO:0025007) that produces shoot-borne portions of meristem tissue (PO:0009013) and the plant structures (PO:0009011) that arise from them." []
+subset: reference
+subset: TraitNet
+synonym: "Poaceae crown (related)" RELATED []
+synonym: "shoot (related)" RELATED []
+synonym: "sistema de epiblasto (epiblastema) (Spanish, exact)" EXACT Spanish []
+synonym: "thalli (related, plural)" RELATED OMO:0003004 []
+synonym: "thallus (related)" RELATED []
+synonym: "tree crown (narrow)" NARROW []
+synonym: "シュート系、苗条系 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025007 ! collective plant organ structure
+
+[Term]
+id: PO:0009007
+name: portion of plant tissue
+namespace: plant_anatomy
+def: "A plant structure (PO:0009011) that consists predominantly of similarly specialized plant cells (PO:0009002) of one or more types." []
+subset: reference
+subset: TraitNet
+synonym: "plant tissue (related)" RELATED []
+synonym: "porci&#243n de un tejido vegetal (Spanish, exact)" EXACT Spanish []
+synonym: "portion of tissue (broad)" BROAD []
+synonym: "tissue (broad)" BROAD []
+synonym: "植物組織の一部 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009011 ! plant structure
+
+[Term]
+id: PO:0009008
+name: plant organ
+namespace: plant_anatomy
+def: "A multi-tissue plant structure (PO:0025496) that is a functional unit, is a proper part of a whole plant (PO:0000003), and includes portions of plant tissue (PO:0009007) of at least two different types that derive from a common developmental path." []
+subset: TraitNet
+synonym: "&#243rgano vegetal (Spanish, exact)" EXACT Spanish []
+synonym: "compound plant organ (related)" RELATED []
+synonym: "organ (broad)" BROAD []
+synonym: "simple plant organ (related)" RELATED []
+synonym: "植物 器官 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025496 ! multi-tissue plant structure
+
+[Term]
+id: PO:0009010
+name: seed
+namespace: plant_anatomy
+def: "A multi-tissue plant structure (PO:0025496) that develops from a plant ovule (PO:0020003) and has as parts a plant embryo (PO:0009009) enclosed in a seed coat (PO:0009088)." []
+subset: Angiosperm
+subset: Arabidopsis
+subset: Citrus
+subset: Gymnosperms
+subset: Maize
+subset: Poaceae
+subset: Rice
+subset: Tomato
+subset: TraitNet
+synonym: "diaspore (broad)" BROAD []
+synonym: "pyrene (narrow)" NARROW []
+synonym: "semilla (Spanish, exact)" EXACT Spanish []
+synonym: "種子 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025496 ! multi-tissue plant structure
+
+[Term]
+id: PO:0009011
+name: plant structure
+namespace: plant_anatomy
+def: "A plant anatomical entity (PO:0025131) that is, or was, part of a plant, or was derived from a part of a plant." []
+subset: TraitNet
+synonym: "estructura vegetal (Spanish, exact)" EXACT Spanish []
+synonym: "植物 構造 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025131 ! plant anatomical entity
+
+[Term]
+id: PO:0009012
+name: plant structure development stage
+namespace: plant_structure_development_stage
+def: "A stage in the life of a plant structure (PO:0009011) during which the plant structure undergoes developmental processes." []
+subset: TraitNet
+synonym: "Arabidopsis growth (related)" RELATED []
+synonym: "etapa de desarrollo de estructura vegetal (Spanish, exact)" EXACT Spanish []
+synonym: "plant growth and development stage (exact)" EXACT []
+is_a: BFO:0000015 ! process
+
+[Term]
+id: PO:0009015
+name: portion of vascular tissue
+namespace: plant_anatomy
+def: "A portion of plant tissue (PO:0009007) that has as part one or more tracheary elements (PO:0000290) or sieve elements (PO:0025406)." []
+subset: TraitNet
+synonym: "porci&#243n de tejido vascular (Spanish, exact)" EXACT Spanish []
+synonym: "vascular system (related)" RELATED []
+synonym: "vascular tissue (exact)" EXACT []
+synonym: "維管束細胞の一部 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009007 ! portion of plant tissue
+
+[Term]
+id: PO:0009025
+name: vascular leaf
+namespace: plant_anatomy
+def: "A leaf (PO:0025034) in a vascular plant." []
+subset: Angiosperm
+subset: Arabidopsis
+subset: Citrus
+subset: Gymnosperms
+subset: Maize
+subset: Musa
+subset: Potato
+subset: Pteridophytes
+subset: reference
+subset: Rice
+subset: Tomato
+subset: TraitNet
+synonym: "ascidia (narrow)" NARROW []
+synonym: "ascidium (narrow)" NARROW []
+synonym: "crozier (related)" RELATED []
+synonym: "fiddlehead (narrow)" NARROW []
+synonym: "foliage leaf (exact)" EXACT []
+synonym: "frond (narrow)" NARROW []
+synonym: "hoja vascular (Spanish, exact)" EXACT Spanish []
+synonym: "leaf, vascular (exact)" EXACT []
+synonym: "macrophyll (related)" RELATED []
+synonym: "megaphyll (related)" RELATED []
+synonym: "needle-like leaf (narrow)" NARROW []
+synonym: "pitcher (narrow)" NARROW []
+synonym: "pitcher blade (narrow)" NARROW []
+synonym: "pitcher-blade (narrow)" NARROW []
+synonym: "scale-like leaf (narrow)" NARROW []
+synonym: "sterile frond (narrow)" NARROW []
+synonym: "trophophyll (narrow)" NARROW []
+synonym: "vascular leaves (exact, plural)" EXACT OMO:0003004 []
+synonym: "維管束のある葉, または維管束植物の葉 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025034 ! leaf
+
+[Term]
+id: PO:0009026
+name: sporophyll
+namespace: plant_anatomy
+def: "A leaf-like organ on which one or more sporangia are borne." []
+subset: reference
+subset: TraitNet
+synonym: "esporofilo (Spanish, exact)" EXACT Spanish []
+synonym: "spore leaf (exact)" EXACT []
+synonym: "胞子葉 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006001 ! phyllome
+
+[Term]
+id: PO:0009027
+name: megasporophyll
+namespace: plant_anatomy
+def: "A structure upon which (or in the axil of which) one or more megasporangia are borne; in flowering plants, a carpel." []
+subset: TraitNet
+synonym: "cone scale (narrow)" NARROW []
+synonym: "macrosporophyll (related)" RELATED []
+synonym: "megasporofilo (Spanish, exact)" EXACT Spanish []
+synonym: "ovuliferous scale (narrow)" NARROW []
+synonym: "大胞子葉 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009026 ! sporophyll
+
+[Term]
+id: PO:0009028
+name: microsporophyll
+namespace: plant_anatomy
+def: "A structure on which one or more microsporangia are borne; in flowering plants, the stamen." []
+subset: TraitNet
+synonym: "microsporofilo (Spanish, exact)" EXACT Spanish []
+synonym: "小胞子葉 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009026 ! sporophyll
+
+[Term]
+id: PO:0009029
+name: stamen
+namespace: plant_anatomy
+def: "A microsporophyll bearing one or more microsporangia." []
+subset: reference
+subset: TraitNet
+synonym: "estambre (Spanish, exact)" EXACT Spanish []
+synonym: "Poaceae stamen (narrow)" NARROW []
+synonym: "Zea stamen (narrow)" NARROW []
+synonym: "雄蕊 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009028 ! microsporophyll
+relationship: part_of PO:0009061 ! androecium
+
+[Term]
+id: PO:0009030
+name: carpel
+namespace: plant_anatomy
+def: "A megasporophyll, almost always at the center of a flower, its margins more or less fused together or with other carpels to enclose the ovule(s)." []
+subset: reference
+subset: TraitNet
+synonym: "carpelo (Spanish, exact)" EXACT Spanish []
+synonym: "pistil (broad)" BROAD []
+synonym: "Poaceae carpel (narrow)" NARROW []
+synonym: "Zea carpel (narrow)" NARROW []
+synonym: "心皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009027 ! megasporophyll
+relationship: part_of PO:0009062 ! gynoecium
+
+[Term]
+id: PO:0009031
+name: sepal
+namespace: plant_anatomy
+def: "A phyllome (PO:0006001) that is usually green, and is part of the calyx (PO:0009060)." []
+subset: reference
+subset: TraitNet
+synonym: "s&#233palo (Spanish, exact)" EXACT Spanish []
+synonym: "がく片 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006001 ! phyllome
+relationship: part_of PO:0009060 ! calyx
+
+[Term]
+id: PO:0009032
+name: petal
+namespace: plant_anatomy
+def: "A phyllome (PO:0006001) that is part of the corolla (PO:0009059), and is usually colored (not green)." []
+subset: Angiosperm
+subset: reference
+subset: TraitNet
+synonym: "p&#233talo (Spanish, exact)" EXACT Spanish []
+synonym: "花弁 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006001 ! phyllome
+relationship: part_of PO:0009059 ! corolla
+
+[Term]
+id: PO:0009033
+name: tepal
+namespace: plant_anatomy
+def: "A phyllome (PO:0006001) that is part of a perianth (PO:0009058) where it is not possible to distinguish between the petals (PO:0009032) and sepals (PO:0009031)." []
+subset: reference
+subset: TraitNet
+synonym: "t&#233palo (Spanish, exact)" EXACT Spanish []
+synonym: "花被片 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006001 ! phyllome
+relationship: part_of PO:0025021 ! collective tepal structure
+
+[Term]
+id: PO:0009042
+name: prophyll
+namespace: plant_anatomy
+def: "A phyllome that is the first organ or one of the first two organs formed at the base of an axillary shoot, often smaller and/or in a distinctively different position from leaves formed subsequently." []
+subset: reference
+synonym: "profilo (Spanish, exact)" EXACT Spanish []
+synonym: "prophylla (exact, plural)" EXACT OMO:0003004 []
+synonym: "prophylls (exact, plural)" EXACT OMO:0003004 []
+synonym: "prophyllum (exact)" EXACT []
+synonym: "前葉、前出葉   (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006001 ! phyllome
+
+[Term]
+id: PO:0009043
+name: bracteole
+namespace: plant_anatomy
+def: "A prophyll (PO:0009042) which is borne singly or in pairs on a pedicel (PO:0030112)." []
+synonym: "bracteola (Spanish, exact)" EXACT Spanish []
+synonym: "bractlet (exact)" EXACT []
+synonym: "小苞 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009042 ! prophyll
+relationship: part_of PO:0030112 ! pedicel
+
+[Term]
+id: PO:0009045
+name: involucral bract
+namespace: plant_anatomy
+def: "An inflorescence bract (PO:0009054) of an involucre (PO:0009100)." []
+subset: reference
+synonym: "br&#225ctea involucral (Spanish, exact)" EXACT Spanish []
+synonym: "perigynia (narrow, plural)" NARROW OMO:0003004 []
+synonym: "perigynium (narrow)" NARROW []
+synonym: "phyllary (related)" RELATED []
+synonym: "総苞片 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009054 ! inflorescence bract
+relationship: part_of PO:0009100 ! involucre
+
+[Term]
+id: PO:0009046
+name: flower
+namespace: plant_anatomy
+def: "A determinate reproductive shoot system (PO:0025082) that has as part at least one carpel (PO:0009030) or at least one stamen (PO:0009029) and does not contain any other determinate shoot system (PO:0009006) as a part." []
+subset: Angiosperm
+subset: reference
+subset: TraitNet
+synonym: "Asteraceae floret (narrow)" NARROW []
+synonym: "basal flower (narrow)" NARROW []
+synonym: "double flower (narrow)" NARROW []
+synonym: "flor (Spanish, exact)" EXACT Spanish []
+synonym: "floret (related)" RELATED []
+synonym: "hermaphrodite flower (narrow)" NARROW []
+synonym: "monoclinous flower (narrow)" NARROW []
+synonym: "perfect flower (narrow)" NARROW []
+synonym: "花 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025082 ! reproductive shoot system
+
+[Term]
+id: PO:0009047
+name: stem
+namespace: plant_anatomy
+def: "A shoot axis (PO:0025029) that is the primary axis of a plant." []
+subset: reference
+subset: TraitNet
+synonym: "bole (narrow)" NARROW []
+synonym: "ca&#241a (Spanish, exact)" EXACT Spanish []
+synonym: "cane (narrow)" NARROW []
+synonym: "caudex (narrow)" NARROW []
+synonym: "caudices (narrow, plural)" NARROW OMO:0003004 []
+synonym: "core (narrow)" NARROW []
+synonym: "culm (exact)" EXACT []
+synonym: "eje primario (Spanish, exact)" EXACT Spanish []
+synonym: "primary axis (exact)" EXACT []
+synonym: "primary stem (exact)" EXACT []
+synonym: "primocane (narrow)" NARROW []
+synonym: "scape (narrow)" NARROW []
+synonym: "stalk (narrow)" NARROW []
+synonym: "tallo (Spanish, exact)" EXACT Spanish []
+synonym: "tronco (Spanish, exact)" EXACT Spanish []
+synonym: "trunk (narrow)" NARROW []
+synonym: "茎 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025029 ! shoot axis
+
+[Term]
+id: PO:0009049
+name: inflorescence
+namespace: plant_anatomy
+def: "A reproductive shoot system (PO:0025082) that has as parts all of the shoot axes (PO:0025029) and flowers (PO:0009046; must have two or more) distal to the most distal leaf (PO:0009025)." []
+subset: Angiosperm
+subset: reference
+subset: TraitNet
+synonym: "inflorescencia (Spanish, exact)" EXACT Spanish []
+synonym: "Triticeae spike (narrow)" NARROW []
+synonym: "花序 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025082 ! reproductive shoot system
+
+[Term]
+id: PO:0009051
+name: spikelet
+namespace: plant_anatomy
+def: "A reproductive shoot system (PO:0025082) that is the ultimate and congested, higher order inflorescence axis (PO:0009081) of the grasses." []
+subset: Poaceae
+subset: reference
+synonym: "espiguilla (Spanish, exact)" EXACT Spanish []
+synonym: "小穂 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025082 ! reproductive shoot system
+relationship: part_of PO:0009049 ! inflorescence
+
+[Term]
+id: PO:0009052
+name: inflorescence flower pedicel
+namespace: plant_anatomy
+def: "A flower pedicel (PO:0030113) that bears a flower (PO:0009046) in an inflorescence (PO:0009049)." []
+subset: Angiosperm
+subset: reference
+subset: Tomato
+synonym: "pedicelo (Spanish, broad)" BROAD []
+synonym: "小花柄 (Japanese, related)" RELATED []
+is_a: PO:0030113 ! flower pedicel
+relationship: part_of PO:0009049 ! inflorescence
+
+[Term]
+id: PO:0009053
+name: peduncle
+namespace: plant_anatomy
+def: "A shoot axis that extends from the last foliage leaf on a stem or branch until the next distal node." []
+subset: Angiosperm
+subset: Musa
+subset: reference
+synonym: "inflorescence stem  (related)" RELATED []
+synonym: "ped&#250nculo (Spanish, exact)" EXACT Spanish []
+synonym: "花梗（総梗） (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025029 ! shoot axis
+relationship: part_of PO:0025104 ! first order inflorescence axis
+
+[Term]
+id: PO:0009054
+name: inflorescence bract
+namespace: plant_anatomy
+def: "A bract (PO:0009055) subtending a branch of the inflorescence (PO:0009049) or borne on the inflorescence axis (PO:0020122) below any branch (PO:0025073) or flower (PO:0009046)." []
+subset: reference
+subset: TraitNet
+synonym: "br&#225ctea de la inflorescencia (Spanish, exact)" EXACT Spanish []
+synonym: "corn husk (related)" RELATED []
+synonym: "husk (related)" RELATED []
+synonym: "husk leaf (related)" RELATED []
+synonym: "inflorescence bract of ear (narrow)" NARROW []
+synonym: "pale (broad)" BROAD []
+synonym: "palea (broad)" BROAD []
+synonym: "paleae (broad, plural)" BROAD OMO:0003004 []
+synonym: "paleas (broad, plural)" BROAD OMO:0003004 []
+synonym: "palet  (broad)" BROAD []
+synonym: "spathe (narrow)" NARROW []
+synonym: "squamella (narrow)" NARROW []
+synonym: "squamellae (narrow, plural)" NARROW OMO:0003004 []
+synonym: "squamule (narrow)" NARROW []
+synonym: "花序苞 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009055 ! bract
+relationship: part_of PO:0009049 ! inflorescence
+
+[Term]
+id: PO:0009055
+name: bract
+namespace: plant_anatomy
+def: "A phyllome that subtends a reproductive structure." []
+subset: reference
+subset: TraitNet
+synonym: "br&#225ctea (Spanish, exact)" EXACT Spanish []
+synonym: "bracteole (related)" RELATED []
+synonym: "bractlet (related)" RELATED []
+synonym: "hypsophyll (related)" RELATED []
+synonym: "scale (narrow)" NARROW []
+synonym: "苞葉 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006001 ! phyllome
+
+[Term]
+id: PO:0009058
+name: perianth
+namespace: plant_anatomy
+def: "A collective phyllome structure (PO:0025023) that includes as parts the corolla (PO:0009059) and/or the calyx (PO:0009060); or one or more tepals (PO:0009033)." []
+subset: reference
+subset: TraitNet
+synonym: "adnate perianth  (narrow)" NARROW []
+synonym: "calyptra perianth (narrow)" NARROW []
+synonym: "connate perianth  (related)" RELATED []
+synonym: "perianto (Spanish, exact)" EXACT Spanish []
+synonym: "花蓋、花被 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025023 ! collective phyllome structure
+relationship: part_of PO:0009046 ! flower
+
+[Term]
+id: PO:0009059
+name: corolla
+namespace: plant_anatomy
+def: "A collective phyllome structure (PO:0025023) that is composed of one or more petals (PO:0009032), comprising the inner whorl of non-reproductive floral organs (PO:0025395) and surrounds the androecium (PO:0009061) and the gynoecium (PO:0009062)." []
+subset: reference
+subset: TraitNet
+synonym: "corola (Spanish, exact)" EXACT Spanish []
+synonym: "corollae (exact, plural)" EXACT OMO:0003004 []
+synonym: "corollas (exact, plural)" EXACT OMO:0003004 []
+synonym: "花冠 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025023 ! collective phyllome structure
+relationship: part_of PO:0009058 ! perianth
+
+[Term]
+id: PO:0009060
+name: calyx
+namespace: plant_anatomy
+def: "A collective phyllome structure (PO:0025023) that is composed of one or more sepals (PO:0009031), and comprises the outer whorl of non-reproductive floral organs (PO:0025395)." []
+subset: reference
+subset: TraitNet
+synonym: "c&#225lix (Spanish, exact)" EXACT Spanish []
+synonym: "calyces (exact, plural)" EXACT OMO:0003004 []
+synonym: "がく (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025023 ! collective phyllome structure
+relationship: part_of PO:0009058 ! perianth
+
+[Term]
+id: PO:0009061
+name: androecium
+namespace: plant_anatomy
+def: "A collective phyllome structure (PO:0025023) composed all of the stamens (PO:0009029) in a flower (PO:0009046)." []
+subset: Maize
+subset: Poaceae
+subset: reference
+subset: TraitNet
+synonym: "androecia (exact, plural)" EXACT OMO:0003004 []
+synonym: "androecio (Spanish, exact)" EXACT Spanish []
+synonym: "androecium column (narrow)" NARROW []
+synonym: "androecium of ear floret (narrow)" NARROW []
+synonym: "androecium of lower floret of pedicellate spikelet of ear (narrow)" NARROW []
+synonym: "androecium of lower floret of sessile spikelet of ear (narrow)" NARROW []
+synonym: "androecium of lower floret of sessile spikelet of tassel (narrow)" NARROW []
+synonym: "androecium of tassel floret (exact)" EXACT []
+synonym: "androecium of upper floret of pedicellate spikelet of ear (narrow)" NARROW []
+synonym: "androecium of upper floret of pedicellate spikelet of tassel (exact)" EXACT []
+synonym: "androecium of upper floret of sessile spikelet of ear (narrow)" NARROW []
+synonym: "androecium of upper floret of sessile spikelet of tassel (narrow)" NARROW []
+synonym: "Poaceae androecium (narrow)" NARROW []
+synonym: "Zea androecium (narrow)" NARROW []
+synonym: "雄蕊群 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025023 ! collective phyllome structure
+relationship: part_of PO:0009046 ! flower
+
+[Term]
+id: PO:0009062
+name: gynoecium
+namespace: plant_anatomy
+def: "A collective phyllome structure (PO:0025023) composed all of the carpels (PO:0009030) in a flower (PO:0009046)." []
+subset: reference
+subset: TraitNet
+synonym: "apocarpous gynoecium (narrow)" NARROW []
+synonym: "ginoecio (Spanish, exact)" EXACT Spanish []
+synonym: "gynaecium (exact)" EXACT []
+synonym: "gynoecia (exact, plural)" EXACT OMO:0003004 []
+synonym: "gynoecium of ear floret (narrow)" NARROW []
+synonym: "gynoecium of lower floret of pedicellate spikelet of ear (narrow)" NARROW []
+synonym: "gynoecium of lower floret of pedicellate spikelet of tassel (narrow)" NARROW []
+synonym: "gynoecium of lower floret of sessile spikelet of ear (narrow)" NARROW []
+synonym: "gynoecium of lower floret of sessile spikelet of tassel (narrow)" NARROW []
+synonym: "gynoecium of tassel floret (narrow)" NARROW []
+synonym: "gynoecium of upper floret of pedicellate spikelet of ear (narrow)" NARROW []
+synonym: "gynoecium of upper floret of pedicellate spikelet of tassel (narrow)" NARROW []
+synonym: "gynoecium of upper floret of sessile spikelet of ear (narrow)" NARROW []
+synonym: "gynoecium of upper floret of sessile spikelet of tassel (narrow)" NARROW []
+synonym: "pistil (broad)" BROAD []
+synonym: "Poaceae gynoecium (narrow)" NARROW []
+synonym: "syncarpous gynoecium (narrow)" NARROW []
+synonym: "Zea gynoecium (narrow)" NARROW []
+synonym: "雌蕊群 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025023 ! collective phyllome structure
+relationship: part_of PO:0009046 ! flower
+
+[Term]
+id: PO:0009066
+name: anther
+namespace: plant_anatomy
+def: "A collective plant organ structure (PO:0025007) that is the pollen-bearing part of a stamen (PO:0009029)." []
+subset: reference
+subset: TraitNet
+synonym: "antera (Spanish, exact)" EXACT Spanish []
+synonym: "Poaceae anther (narrow)" NARROW []
+synonym: "Zea anther (narrow)" NARROW []
+synonym: "半葯,花粉のう (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025007 ! collective plant organ structure
+relationship: part_of PO:0009029 ! stamen
+
+[Term]
+id: PO:0009067
+name: filament
+namespace: plant_anatomy
+def: "A stalk  (PO:0025066) that is part of a stamen (PO:0009029)." []
+subset: reference
+subset: TraitNet
+synonym: "filamento (Spanish, exact)" EXACT Spanish []
+synonym: "Poaceae filament (narrow)" NARROW []
+synonym: "Zea filament (narrow)" NARROW []
+synonym: "花糸 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025066 ! stalk
+relationship: part_of PO:0009029 ! stamen
+
+[Term]
+id: PO:0009072
+name: plant ovary
+namespace: plant_anatomy
+def: "A plant structure (PO:0009011) that is the basal portion of a carpel (PO:0009030) or group of fused carpels (gynoecium; PO:0009062) and encloses the plant ovule(s) (PO:0020003)." []
+subset: Angiosperm
+subset: Maize
+subset: reference
+subset: TraitNet
+synonym: "ovario vegetal (Spanish, exact)" EXACT Spanish []
+synonym: "Poaceae ovary (narrow)" NARROW []
+synonym: "Zea ovary (narrow)" NARROW []
+synonym: "子房 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009011 ! plant structure
+relationship: part_of PO:0009030 ! carpel
+relationship: part_of PO:0009062 ! gynoecium
+
+[Term]
+id: PO:0009073
+name: stigma
+namespace: plant_anatomy
+def: "A cardinal organ part (PO:0025001), usually apical, that is part of a carpel (PO:0009030) or group of fused carpels on which the pollen (PO:0025281) germinates." []
+subset: reference
+subset: TraitNet
+synonym: "estigma (Spanish, exact)" EXACT Spanish []
+synonym: "Poaceae stigma (narrow)" NARROW []
+synonym: "stigmas (exact, plural)" EXACT OMO:0003004 []
+synonym: "stigmata (exact, plural)" EXACT OMO:0003004 []
+synonym: "Zea stigma (narrow)" NARROW []
+synonym: "柱頭 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025001 ! cardinal organ part
+relationship: part_of PO:0009030 ! carpel
+
+[Term]
+id: PO:0009074
+name: style
+namespace: plant_anatomy
+def: "A cardinal organ part (PO:0025001) which is an elongated part of a carpel (PO:0009030) or gynoecium (PO:0009062) between the plant ovary (PO:0009072) and the stigma (PO:0009073), and through which the pollen tube (GO:0090406) grows." []
+subset: reference
+subset: TraitNet
+synonym: "estilo (Spanish, exact)" EXACT Spanish []
+synonym: "Poaceae style (narrow)" NARROW []
+synonym: "花柱 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025001 ! cardinal organ part
+relationship: part_of PO:0009030 ! carpel
+
+[Term]
+id: PO:0009100
+name: involucre
+namespace: plant_anatomy
+def: "A collective phyllome structure composed of two or more involucral bracts at the base of a cluster of flowers, as found in Asteraceae or Compositae." []
+synonym: "involucro (Spanish, exact)" EXACT Spanish []
+synonym: "総苞 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025023 ! collective phyllome structure
+relationship: part_of PO:0009049 ! inflorescence
+
+[Term]
+id: PO:0020003
+name: plant ovule
+namespace: plant_anatomy
+def: "A plant organ (PO:0009008) that has as parts a nucellus (PO:0020020) in which a female gametophyte (PO:0025279) is located, one or two integuments (PO:0020021), and a funicle (PO:0020006)." []
+subset: reference
+subset: TraitNet
+synonym: "&#243vulo vegetal (Spanish, exact)" EXACT Spanish []
+synonym: "Poaceae ovule (narrow)" NARROW []
+synonym: "Zea ovule (narrow)" NARROW []
+synonym: "胚珠 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009008 ! plant organ
+
+[Term]
+id: PO:0020021
+name: plant ovule integument
+namespace: plant_anatomy
+def: "A portion of plant tissue (PO:0009007) that covers a plant ovule (PO:0020003), enveloping a nucellus (PO:0020020) and forming a micropyle (PO:0020025) at the apex." []
+subset: reference
+subset: TraitNet
+synonym: "integumento (Spanish, exact)" EXACT Spanish []
+synonym: "Poaceae integument (narrow)" NARROW []
+synonym: "portion of integument tissue (exact)" EXACT []
+synonym: "Zea integument (narrow)" NARROW []
+synonym: "珠皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009007 ! portion of plant tissue
+relationship: part_of PO:0020003 ! plant ovule
+
+[Term]
+id: PO:0020030
+name: cotyledon
+namespace: plant_anatomy
+def: "A vascular leaf (PO:0009025) formed at the first shoot node (PO:0005004) of a plant embryo (PO:0009009) or a seedling (PO:0000003)." []
+subset: reference
+subset: TraitNet
+synonym: "cotiled&#243n (Spanish, exact)" EXACT Spanish []
+synonym: "seed leaf (exact)" EXACT []
+synonym: "子葉 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009025 ! vascular leaf
+
+[Term]
+id: PO:0020038
+name: petiole
+namespace: plant_anatomy
+def: "A stalk (PO:0025066) of a vascular leaf (PO:0009025)." []
+subset: TraitNet
+synonym: "pec&#237olo (Spanish, exact)" EXACT Spanish []
+synonym: "葉柄 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025066 ! stalk
+relationship: part_of PO:0009025 ! vascular leaf
+
+[Term]
+id: PO:0020039
+name: leaf lamina
+namespace: plant_anatomy
+def: "A phyllome lamina (PO:0025396) that is the part of a leaf (PO:0025034) exclusive of the petiole (PO:0020038) or leaf sheath (PO:0020104), if either is present." []
+subset: TraitNet
+synonym: "l&#225mina de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "leaf blade (related)" RELATED []
+synonym: "葉身（葉片） (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025396 ! phyllome lamina
+relationship: part_of PO:0025034 ! leaf
+
+[Term]
+id: PO:0020040
+name: leaf base
+namespace: plant_anatomy
+def: "A phyllome base (PO:0025140) that is part of a leaf (PO:0025034)." []
+synonym: "base de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "leaf sheath base (related)" RELATED []
+synonym: "phyllid base (narrow)" NARROW []
+synonym: "葉脚、葉底、葉身基部 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025140 ! phyllome base
+relationship: part_of PO:0025034 ! leaf
+
+[Term]
+id: PO:0020041
+name: stipule
+namespace: plant_anatomy
+def: "A cardinal organ part that is an appendage at the base of a vascular leaf." []
+subset: TraitNet
+synonym: "est&#237pula (Spanish, exact)" EXACT Spanish []
+synonym: "托葉 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025001 ! cardinal organ part
+relationship: part_of PO:0009025 ! vascular leaf
+
+[Term]
+id: PO:0020043
+name: compound leaf
+namespace: plant_anatomy
+def: "A leaf having two or more distinct leaflets that are evident as such from early in development." []
+synonym: "hoja compuesta (Spanish, exact)" EXACT Spanish []
+synonym: "複葉 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009025 ! vascular leaf
+
+[Term]
+id: PO:0020049
+name: leaflet
+namespace: plant_anatomy
+def: "A cardinal organ part (PO:0025001) that is one of the ultimate segments of a compound leaf (PO:0020043)." []
+subset: TraitNet
+synonym: "fol&#237olo (Spanish, exact)" EXACT Spanish []
+synonym: "pinna (narrow)" NARROW []
+synonym: "pinnae (narrow, plural)" NARROW OMO:0003004 []
+synonym: "pinnule (narrow)" NARROW []
+synonym: "小葉 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025001 ! cardinal organ part
+relationship: part_of PO:0020043 ! compound leaf
+
+[Term]
+id: PO:0020055
+name: leaf rachis
+namespace: plant_anatomy
+def: "A stalk (PO:0025066) that is the main axis of a pinnate or more highly compound leaf, that bears leaflets or divisions of the axis." []
+subset: TraitNet
+synonym: "leaf rhachis (exact)" EXACT []
+synonym: "raquis de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "葉軸  (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025066 ! stalk
+relationship: part_of PO:0020043 ! compound leaf
+
+[Term]
+id: PO:0020063
+name: hilum
+namespace: plant_anatomy
+def: "A cardinal part of multi-tissue plant structure (PO:0025498) that is a scar on a seed (PO:0009010) at the place where it was attached to a funicle (PO:0020006)." []
+synonym: "hila (exact, plural)" EXACT OMO:0003004 []
+synonym: "hilo (Spanish, exact)" EXACT Spanish []
+synonym: "核（デンプン粒）、へそ（種子） (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025498 ! cardinal part of multi-tissue plant structure
+relationship: part_of PO:0009010 ! seed
+
+[Term]
+id: PO:0020075
+name: mericarp
+namespace: plant_anatomy
+def: "A cardinal part of multi-tissue plant structure (PO:0025498) which is one carpellate unit of a schizocarp fruit (PO:0030098) consisting of pericarp (PO:0009084) and one or more seeds (PO:0009010)." []
+synonym: "mericarpo (Spanish, exact)" EXACT Spanish []
+synonym: "分果 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025498 ! cardinal part of multi-tissue plant structure
+relationship: part_of PO:0030098 ! schizocarp fruit
+
+[Term]
+id: PO:0020122
+name: inflorescence axis
+namespace: plant_anatomy
+def: "A shoot axis (PO:0025029) that is part of an inflorescence (PO:0009049)." []
+subset: Angiosperm
+subset: TraitNet
+synonym: "eje de la inflorescencia (Spanish, exact)" EXACT Spanish []
+synonym: "first order inflorescence branch (related)" RELATED []
+synonym: "inflorescence rachis (related)" RELATED []
+synonym: "花序軸 (Japanese, related)" RELATED []
+is_a: PO:0025029 ! shoot axis
+relationship: part_of PO:0009049 ! inflorescence
+
+[Term]
+id: PO:0020128
+name: leaf margin
+namespace: plant_anatomy
+def: "A phyllome margin (PO:0025018) that is part of a leaf (PO:0025034)." []
+subset: TraitNet
+synonym: "margen de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "葉縁 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025018 ! phyllome margin
+relationship: part_of PO:0025034 ! leaf
+
+[Term]
+id: PO:0020137
+name: leaf apex
+namespace: plant_anatomy
+def: "A phyllome apex (PO:0025139) that is part of a leaf (PO:0025034)." []
+synonym: "&#225pice de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "leaf lamina apex (narrow)" NARROW []
+synonym: "phyllid apex (narrow)" NARROW []
+synonym: "葉先 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025139 ! phyllome apex
+relationship: part_of PO:0025034 ! leaf
+
+[Term]
+id: PO:0020138
+name: leaf lamina vein
+namespace: plant_anatomy
+def: "A phyllome lamina vein (PO:0025348) that is part of a leaf lamina vascular system (PO:0000048)." []
+subset: TraitNet
+synonym: "leaf lamina vascular bundle (exact)" EXACT []
+synonym: "vena de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "葉身葉脈 ？   (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025348 ! phyllome lamina vein
+relationship: part_of PO:0000048 ! leaf lamina vascular system
+
+[Term]
+id: PO:0020139
+name: leaf midvein
+namespace: plant_anatomy
+def: "A primary leaf vein (PO:0025413) that is the central vein of a vascular leaf (PO:0009025)." []
+synonym: "mid rib (broad)" BROAD []
+synonym: "mid-rib (broad)" BROAD []
+synonym: "midrib (broad)" BROAD []
+synonym: "vascular leaf costa (related)" RELATED []
+synonym: "vascular leaf costae (related, plural)" RELATED OMO:0003004 []
+synonym: "vascular leaf midvein (exact)" EXACT []
+synonym: "vena media (Spanish, exact)" EXACT Spanish []
+synonym: "葉主脈、中央脈、中脈 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025413 ! primary leaf vein
+
+[Term]
+id: PO:0020140
+name: secondary leaf vein
+namespace: plant_anatomy
+def: "A leaf lamina vein (PO:0020138) arising from a primary leaf vein (PO:0025413)." []
+synonym: "cross-vein (narrow)" NARROW []
+synonym: "veinlet (related)" RELATED []
+synonym: "vena secundaria (Spanish, exact)" EXACT Spanish []
+synonym: "二次葉脈 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0020138 ! leaf lamina vein
+
+[Term]
+id: PO:0020141
+name: stem node
+namespace: plant_anatomy
+def: "A shoot axis node (PO:0005004) that is part of a stem (PO:0009047)." []
+synonym: "nodo del tallo (Spanish, exact)" EXACT Spanish []
+synonym: "茎節 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0005004 ! shoot axis node
+relationship: part_of PO:0009047 ! stem
+
+[Term]
+id: PO:0025001
+name: cardinal organ part
+namespace: plant_anatomy
+def: "A cardinal part of multi-tissue plant structure (PO:0025498) that is a proper part of a plant organ (PO:0009008) and includes portions of plant tissue (PO:0009007) of at least two different types." []
+subset: Arabidopsis
+subset: TraitNet
+synonym: "cardinal part of plant organ (exact)" EXACT []
+synonym: "parte de un &#243rgano cardinal (Spanish, exact)" EXACT Spanish []
+synonym: "基本的な（主要な）器官部 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025498 ! cardinal part of multi-tissue plant structure
+relationship: part_of PO:0009008 ! plant organ
+
+[Term]
+id: PO:0025004
+name: plant axis
+namespace: plant_anatomy
+def: "An axial plant organ (PO:0009008)." []
+subset: TraitNet
+synonym: "eje de la planta (Spanish, exact)" EXACT Spanish []
+synonym: "plant axes (exact, plural)" EXACT OMO:0003004 []
+synonym: "植物軸（軸柱） (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009008 ! plant organ
+
+[Term]
+id: PO:0025005
+name: plant organ margin
+namespace: plant_anatomy
+def: "A cardinal organ part (PO:0025001) that is the edge of a plant organ (PO:0009008) and the area immediately internally adjacent to it." []
+subset: TraitNet
+synonym: "margen de un &#243rgano (Spanish, exact)" EXACT Spanish []
+synonym: "器官縁 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025001 ! cardinal organ part
+relationship: part_of PO:0025513 ! plant organ lamina
+
+[Term]
+id: PO:0025007
+name: collective plant organ structure
+namespace: plant_anatomy
+def: "A collective plant structure (PO:0025497) that is a proper part of a whole plant (PO:0000003), and is composed of two or more adjacent plant organs (PO:0009008) and the associated portions of plant tissue (PO:0009007)." []
+subset: TraitNet
+synonym: "estructura vegetal colectiva de &#243rgano (Spanish, exact)" EXACT Spanish []
+synonym: "集合植物器官構造 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025497 ! collective plant structure
+
+[Term]
+id: PO:0025008
+name: petal margin
+namespace: plant_anatomy
+def: "A phyllome margin (PO:0025018) which is part of a petal (PO:0009032)." []
+synonym: "margen del p&#233talo (Spanish, exact)" EXACT Spanish []
+synonym: "花弁周縁 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025018 ! phyllome margin
+relationship: part_of PO:0009032 ! petal
+
+[Term]
+id: PO:0025009
+name: leaf lamina margin
+namespace: plant_anatomy
+def: "A leaf margin (PO:0020128) that is part of a leaf lamina (PO:0020039)." []
+synonym: "margen de la l&#225mina de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "葉身縁 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0020128 ! leaf margin
+relationship: part_of PO:0020039 ! leaf lamina
+
+[Term]
+id: PO:0025010
+name: petiole margin
+namespace: plant_anatomy
+def: "A cardinal organ part (PO:0025001) that is the edge of a petiole lamina (PO:0025129) and the area immediately internally adjacent to it." []
+subset: Musa
+synonym: "margen del pec&#237olo (Spanish, exact)" EXACT Spanish []
+synonym: "葉柄縁 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025001 ! cardinal organ part
+relationship: part_of PO:0025129 ! petiole lamina
+
+[Term]
+id: PO:0025011
+name: bract margin
+namespace: plant_anatomy
+def: "A phyllome margin (PO:0025018) that is part of a bract (PO:0009055)." []
+synonym: "margen de la br&#225ctea (Spanish, exact)" EXACT Spanish []
+synonym: "苞縁 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025018 ! phyllome margin
+relationship: part_of PO:0009055 ! bract
+
+[Term]
+id: PO:0025012
+name: cotyledon margin
+namespace: plant_anatomy
+def: "A leaf margin (PO:0020128) that is part of a cotyledon (PO:0020030)." []
+synonym: "margen del cotiled&#243n (Spanish, exact)" EXACT Spanish []
+synonym: "子葉縁 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0020128 ! leaf margin
+relationship: part_of PO:0020030 ! cotyledon
+
+[Term]
+id: PO:0025015
+name: tepal margin
+namespace: plant_anatomy
+def: "A phyllome margin (PO:0025018) that is part of a tepal (PO:0009033)." []
+synonym: "margen del t&#233palo (Spanish, exact)" EXACT Spanish []
+synonym: "花被片縁 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025018 ! phyllome margin
+relationship: part_of PO:0009033 ! tepal
+
+[Term]
+id: PO:0025016
+name: sporophyll margin
+namespace: plant_anatomy
+def: "A phyllome margin (PO:0025018) that is part of a sporophyll (PO:0009026)." []
+synonym: "margen del esporofilo (Spanish, exact)" EXACT Spanish []
+synonym: "芽胞葉、実葉、胞子葉　縁 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025018 ! phyllome margin
+relationship: part_of PO:0009026 ! sporophyll
+
+[Term]
+id: PO:0025017
+name: plant spore
+namespace: plant_anatomy
+def: "A whole plant (PO:0000003) that arises through meiosis and is contained in a spore wall." []
+subset: CL
+synonym: "diaspore (broad)" BROAD []
+synonym: "espora (Spanish, exact)" EXACT Spanish []
+synonym: "spore (broad)" BROAD []
+synonym: "植物胞子 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0000003 ! whole plant
+
+[Term]
+id: PO:0025018
+name: phyllome margin
+namespace: plant_anatomy
+def: "A plant organ margin (PO:0025005) that is part of a phyllome lamina (PO:0025396)." []
+subset: TraitNet
+synonym: "margen del filoma (Spanish, exact)" EXACT Spanish []
+synonym: "フィロム縁 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025005 ! plant organ margin
+relationship: part_of PO:0025396 ! phyllome lamina
+
+[Term]
+id: PO:0025019
+name: carpel margin
+namespace: plant_anatomy
+def: "The margin of a carpel." []
+synonym: "margen del carpelo (Spanish, exact)" EXACT Spanish []
+synonym: "心皮縁 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025016 ! sporophyll margin
+relationship: part_of PO:0009030 ! carpel
+
+[Term]
+id: PO:0025020
+name: stamen margin
+namespace: plant_anatomy
+def: "The margin of a stamen." []
+synonym: "margen del estambre (Spanish, exact)" EXACT Spanish []
+synonym: "雄蕊縁 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025016 ! sporophyll margin
+relationship: part_of PO:0009029 ! stamen
+
+[Term]
+id: PO:0025021
+name: collective tepal structure
+namespace: plant_anatomy
+def: "A perianth (PO:0009058) consisting of one or more tepals (PO:0009033)." []
+synonym: "estructura colectiva del t&#233palo (Spanish, exact)" EXACT Spanish []
+synonym: "集合花被片構造 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009058 ! perianth
+
+[Term]
+id: PO:0025023
+name: collective phyllome structure
+namespace: plant_anatomy
+def: "A collective plant organ structure (PO:0025007) that consists of two or more phyllomes (PO:0006001) originating from the same node or from one or more adjacent nodes with compressed shoot internodes (PO:0005005)." []
+subset: TraitNet
+synonym: "cycle (broad)" BROAD []
+synonym: "estructura colectiva del filoma (Spanish, exact)" EXACT Spanish []
+synonym: "floral whorl (narrow)" NARROW []
+synonym: "phyllome whorl (related)" RELATED []
+synonym: "verticil (broad)" BROAD []
+synonym: "whorl (narrow)" NARROW []
+synonym: "葉的器官が集まった構造 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025007 ! collective plant organ structure
+
+[Term]
+id: PO:0025025
+name: root system
+namespace: plant_anatomy
+def: "A collective plant organ structure (PO:0025007) that produces root meristems (PO:0006085), the plant structures (PO:0009011) that arise from them and the parts thereof." []
+subset: TraitNet
+synonym: "root (broad)" BROAD []
+synonym: "sistema de ra&#237z (Spanish, exact)" EXACT Spanish []
+synonym: "根系 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025007 ! collective plant organ structure
+
+[Term]
+id: PO:0025029
+name: shoot axis
+namespace: plant_anatomy
+def: "A plant axis (PO:0025004) that is part of a shoot system (PO:0009006)." []
+subset: Angiosperm
+subset: Arabidopsis
+subset: Maize
+subset: Poaceae
+subset: Rice
+subset: TraitNet
+synonym: "caullome (exact)" EXACT []
+synonym: "eje del epiblasto (epiblastema) (Spanish, exact)" EXACT Spanish []
+synonym: "shoot (related)" RELATED []
+synonym: "シュート軸 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025004 ! plant axis
+relationship: part_of PO:0009006 ! shoot system
+
+[Term]
+id: PO:0025034
+name: leaf
+namespace: plant_anatomy
+def: "A phyllome (PO:0006001) that is not associated with a reproductive structure." []
+subset: TraitNet
+synonym: "hoja (Spanish, exact)" EXACT Spanish []
+synonym: "葉 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006001 ! phyllome
+
+[Term]
+id: PO:0025060
+name: lamina
+namespace: plant_anatomy
+def: "A cardinal part of multi-tissue plant structure (PO:0025498) that is thin and flat." []
+subset: TraitNet
+synonym: "blade (exact)" EXACT []
+synonym: "l&#225mina (Spanish, exact)" EXACT Spanish []
+synonym: "laminae (exact, plural)" EXACT OMO:0003004 []
+synonym: "葉身、葉片 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025498 ! cardinal part of multi-tissue plant structure
+
+[Term]
+id: PO:0025066
+name: stalk
+namespace: plant_anatomy
+def: "A cardinal organ part (PO:0025001) that is elongated and sub-cylindrical to cylindrical and supports another cardinal organ part." []
+subset: TraitNet
+synonym: "stipe (related)" RELATED []
+synonym: "tallo de alto orden (secundario, terciario, etc) (Spanish, exact)" EXACT Spanish []
+synonym: "柄 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025001 ! cardinal organ part
+
+[Term]
+id: PO:0025073
+name: branch
+namespace: plant_anatomy
+def: "A shoot axis (PO:00025029) that develops from an axillary bud meristem (PO:0000232) or from equal divisions of a meristematic apical cell (PO:0030007)." []
+subset: TraitNet
+synonym: "branchlet (narrow)" NARROW []
+synonym: "higher order axis (narrow)" NARROW []
+synonym: "ramificaci&#243n (Spanish, exact)" EXACT Spanish []
+synonym: "secondary axis (narrow)" NARROW []
+synonym: "shoot axis branch (exact)" EXACT []
+synonym: "tertiary axis (narrow)" NARROW []
+synonym: "twig (narrow)" NARROW []
+synonym: "枝 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025029 ! shoot axis
+
+[Term]
+id: PO:0025082
+name: reproductive shoot system
+namespace: plant_anatomy
+def: "A shoot system (PO:0009006) in the sporophytic phase that has as part at least one sporangium (PO:0025094)." []
+subset: TraitNet
+synonym: "sistema de brote reproductivo (Spanish, exact)" EXACT Spanish []
+synonym: "生殖シュート 系、苗条系 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009006 ! shoot system
+
+[Term]
+id: PO:0025083
+name: strobilus
+namespace: plant_anatomy
+def: "A reproductive shoot system (PO:0025082) consisting of a number of sporophylls (PO:0009026) or plant ovule (PO:0020003)-bearing modified leaves (PO:0025034) grouped terminally on a stem (PO:0009047)." []
+subset: TraitNet
+synonym: "compound strobilus (narrow)" NARROW []
+synonym: "cone (related)" RELATED []
+synonym: "cono (Spanish, exact) (related)" RELATED Spanish []
+synonym: "estr&#243bilo (Spanish, exact)" EXACT Spanish []
+synonym: "simple strobilus (narrow)" NARROW []
+synonym: "strobili (exact, plural)" EXACT OMO:0003004 []
+synonym: "胞子嚢穂,　球花 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025082 ! reproductive shoot system
+
+[Term]
+id: PO:0025084
+name: reproductive bud
+namespace: plant_anatomy
+def: "A bud that develops into a reproductive shoot system." []
+subset: TraitNet
+synonym: "yema reproductiva (Spanish, exact)" EXACT Spanish []
+synonym: "生殖芽 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0000055 ! bud
+is_a: PO:0025082 ! reproductive shoot system
+
+[Term]
+id: PO:0025094
+name: sporangium
+namespace: plant_anatomy
+def: "A plant organ (PO:0009008) in which plant spores (PO:0025017) are produced." []
+subset: Bryophytes
+subset: TraitNet
+synonym: "esporangio (Spanish, exact)" EXACT Spanish []
+synonym: "moss capsule (exact)" EXACT []
+synonym: "sporangia (exact, plural)" EXACT OMO:0003004 []
+synonym: "spore capsule (exact)" EXACT []
+synonym: "spore case (exact)" EXACT []
+synonym: "胞子嚢 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009008 ! plant organ
+
+[Term]
+id: PO:0025104
+name: first order inflorescence axis
+namespace: plant_anatomy
+def: "An inflorescence axis (PO:0020122) that is the primary or main axis of an inflorescence (PO:0009049)." []
+subset: Angiosperm
+synonym: "inflorescence rachis (exact)" EXACT []
+synonym: "inflorescence rhachis (exact)" EXACT []
+synonym: "primary inflorescence axis (exact)" EXACT []
+synonym: "primer orden del eje de la inflorescencia (Spanish, exact)" EXACT Spanish []
+synonym: "第一花序軸 (Japanese, exact)" EXACT []
+is_a: PO:0020122 ! inflorescence axis
+
+[Term]
+id: PO:0025129
+name: petiole lamina
+namespace: plant_anatomy
+def: "A lamina (PO:0025060) that is part of a petiole (PO:0020038)." []
+subset: Musa
+synonym: "l&#225mina (ala) del pec&#237olo (Spanish, exact)" EXACT Spanish []
+synonym: "petiole wing (narrow)" NARROW []
+synonym: "葉柄葉身、葉片 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025060 ! lamina
+relationship: part_of PO:0020038 ! petiole
+
+[Term]
+id: PO:0025131
+name: plant anatomical entity
+namespace: plant_anatomy
+def: "An anatomical entity that is or was part of a plant." []
+synonym: "entidad anat&#243mica vegetal (Spanish, exact)" EXACT Spanish []
+synonym: "植物 解剖学（形態）的実体 (Japanese, exact)" EXACT Japanese []
+is_a: BFO:0000040 ! material entity
+
+[Term]
+id: PO:0025139
+name: phyllome apex
+namespace: plant_anatomy
+def: "The apical portion of a phyllome." []
+synonym: "&#225pice del filoma (Spanish, exact)" EXACT Spanish []
+synonym: "フィロム頂端 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025001 ! cardinal organ part
+relationship: part_of PO:0006001 ! phyllome
+
+[Term]
+id: PO:0025140
+name: phyllome base
+namespace: plant_anatomy
+def: "The basal part of a phyllome (PO:0006001), where it attaches to a shoot axis (PO:0025029)." []
+synonym: "base del filoma (Spanish, exact)" EXACT Spanish []
+synonym: "フィロム基部   (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025001 ! cardinal organ part
+relationship: part_of PO:0006001 ! phyllome
+
+[Term]
+id: PO:0025141
+name: phyllome tip
+namespace: plant_anatomy
+def: "The apical most portion of a phyllome apex." []
+synonym: "punta del filoma (Spanish, exact)" EXACT Spanish []
+synonym: "フィロム 先端 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025001 ! cardinal organ part
+relationship: part_of PO:0025139 ! phyllome apex
+
+[Term]
+id: PO:0025142
+name: leaf tip
+namespace: plant_anatomy
+def: "A phyllome tip (PO:0025141) that is part of a leaf apex (PO:0020137)." []
+synonym: "leaf lamina tip (narrow)" NARROW []
+synonym: "punta de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "葉端 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025141 ! phyllome tip
+relationship: part_of PO:0020137 ! leaf apex
+
+[Term]
+id: PO:0025143
+name: tepal apex
+namespace: plant_anatomy
+def: "A phyllome apex PO:0025139) that is part of a tepal (PO:0009033)." []
+subset: Musa
+synonym: "&#225pice del t&#233palo (Spanish, exact)" EXACT Spanish []
+synonym: "compound tepal lobe (narrow)" NARROW []
+synonym: "free tepal apex (narrow)" NARROW []
+synonym: "花被片頂 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025139 ! phyllome apex
+relationship: part_of PO:0009033 ! tepal
+
+[Term]
+id: PO:0025144
+name: petal apex
+namespace: plant_anatomy
+def: "A phyllome apex (PO:0025139) that is part of a petal (PO:0009032)." []
+synonym: "&#225pice del p&#233talo (Spanish, exact)" EXACT Spanish []
+synonym: "花弁頂 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025139 ! phyllome apex
+relationship: part_of PO:0009032 ! petal
+
+[Term]
+id: PO:0025145
+name: sepal apex
+namespace: plant_anatomy
+def: "A phyllome apex that is part of a sepal." []
+synonym: "&#225pice del s&#233palo (Spanish, exact)" EXACT Spanish []
+synonym: "がく片頂端 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025139 ! phyllome apex
+relationship: part_of PO:0009031 ! sepal
+
+[Term]
+id: PO:0025146
+name: petal base
+namespace: plant_anatomy
+def: "A phyllome base (PO:0025140) that is part of a petal (PO:0009032)." []
+synonym: "base del p&#233talo (Spanish, exact)" EXACT Spanish []
+synonym: "花弁基部 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025140 ! phyllome base
+relationship: part_of PO:0009032 ! petal
+
+[Term]
+id: PO:0025147
+name: sepal base
+namespace: plant_anatomy
+def: "A phyllome base that is part of a sepal." []
+synonym: "base del s&#233palo (Spanish, exact)" EXACT Spanish []
+synonym: "がく片基部 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025140 ! phyllome base
+relationship: part_of PO:0009031 ! sepal
+
+[Term]
+id: PO:0025148
+name: tepal base
+namespace: plant_anatomy
+def: "A phyllome base (PO:0025140) that is part of a tepal (PO:0009033)." []
+synonym: "base del t&#233palo (Spanish, exact)" EXACT Spanish []
+synonym: "花被片基部 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025140 ! phyllome base
+relationship: part_of PO:0009033 ! tepal
+
+[Term]
+id: PO:0025154
+name: bract apex
+namespace: plant_anatomy
+def: "A phyllome apex (PO:0025139) that is part of a bract (PO:0009055)." []
+subset: Musa
+synonym: "&#225pice de la br&#225ctea (Spanish, exact)" EXACT Spanish []
+synonym: "苞頂端 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025139 ! phyllome apex
+relationship: part_of PO:0009055 ! bract
+
+[Term]
+id: PO:0025155
+name: bract base
+namespace: plant_anatomy
+def: "A phyllome base (PO:0025140) that is part of a bract (PO:0009055)." []
+subset: Musa
+synonym: "base de la br&#225ctea (Spanish, exact)" EXACT Spanish []
+synonym: "苞基部 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025140 ! phyllome base
+relationship: part_of PO:0009055 ! bract
+
+[Term]
+id: PO:0025157
+name: phyllome epidermis
+namespace: plant_anatomy
+def: "A portion of shoot system epidermis (PO:0006035) that is part of a phyllome (PO:0006001)." []
+synonym: "epidermis del filoma (Spanish, exact)" EXACT Spanish []
+synonym: "フィロム表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0006035 ! shoot system epidermis
+relationship: part_of PO:0006001 ! phyllome
+
+[Term]
+id: PO:0025158
+name: bract epidermis
+namespace: plant_anatomy
+def: "A portion of phyllome epidermis (PO:0025157) that is part of a bract (PO:0009055)." []
+synonym: "epidermis de la br&#225ctea (Spanish, exact)" EXACT Spanish []
+synonym: "苞表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025157 ! phyllome epidermis
+relationship: part_of PO:0009055 ! bract
+
+[Term]
+id: PO:0025159
+name: bract abaxial epidermis
+namespace: plant_anatomy
+def: "A portion of bract epidermis (PO:0025158) that covers the abaxial/lower surface of a bract (PO:0009055)." []
+subset: Musa
+synonym: "bract external face (exact)" EXACT []
+synonym: "epidermis abaxial de la br&#225ctea (Spanish, exact)" EXACT Spanish []
+synonym: "苞背軸側 表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025158 ! bract epidermis
+
+[Term]
+id: PO:0025160
+name: bract adaxial epidermis
+namespace: plant_anatomy
+def: "A portion of bract epidermis (PO:0025158) that covers the adaxial/upper surface of a bract (PO:0009055)." []
+subset: Musa
+synonym: "bract internal face (exact)" EXACT []
+synonym: "epidermis adaxail de la br&#225ctea (Spanish, exact)" EXACT Spanish []
+synonym: "苞向軸側 表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025158 ! bract epidermis
+
+[Term]
+id: PO:0025184
+name: tepal epidermis
+namespace: plant_anatomy
+def: "A portion of phyllome epidermis (PO:0025157) that is part of a tepal (PO:0009033)." []
+synonym: "epidermis del t&#233palo (Spanish, exact)" EXACT Spanish []
+synonym: "花被片表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025157 ! phyllome epidermis
+relationship: part_of PO:0009033 ! tepal
+
+[Term]
+id: PO:0025192
+name: tepal abaxial epidermis
+namespace: plant_anatomy
+def: "A portion of tepal epidermis (PO:0025184) that covers the abaxial/lower surface of a tepal (PO:0009033)." []
+synonym: "epidermis abaxial del t&#233palo (Spanish, exact)" EXACT Spanish []
+synonym: "花被片背軸側 表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025184 ! tepal epidermis
+
+[Term]
+id: PO:0025193
+name: tepal adaxial epidermis
+namespace: plant_anatomy
+def: "A portion of tepal epidermis (PO:0025184) that covers the adaxial/upper surface of a tepal (PO:0009033)." []
+synonym: "epidermis adaxail del t&#233palo (Spanish, exact)" EXACT Spanish []
+synonym: "花被片向軸側 表皮 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025184 ! tepal epidermis
+
+[Term]
+id: PO:0025205
+name: shoot system vascular system
+namespace: plant_anatomy
+def: "A vascular system (PO:0000034) that is part of a shoot system (PO:0009006)." []
+synonym: "sistema vascular del sistema del epiblasto (epiblastema) (Spanish, exact)" EXACT Spanish []
+synonym: "シュート系維管系 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0000034 ! vascular system
+relationship: part_of PO:0009006 ! shoot system
+
+[Term]
+id: PO:0025206
+name: phyllome vascular system
+namespace: plant_anatomy
+def: "A vascular system (PO:0000034) that includes the totality of the portions of vascular tissue in their specific arrangement in a phyllome (PO:0006001)." []
+synonym: "sistema vascular del filoma (Spanish, exact)" EXACT Spanish []
+synonym: "フィロム維管系 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0000034 ! vascular system
+relationship: part_of PO:0006001 ! phyllome
+relationship: part_of PO:0025205 ! shoot system vascular system
+
+[Term]
+id: PO:0025327
+name: keel
+namespace: plant_anatomy
+def: "A boat-shaped collective phyllome structure (PO:0025023) that consists of the two lowest petals (PO:0009032) of a papilionaceous corolla (PO:0009059)." []
+synonym: "quilla (Spanish, exact)" EXACT Spanish []
+synonym: "竜骨（イネ科）、舟弁（マメ科） (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025023 ! collective phyllome structure
+relationship: part_of PO:0009059 ! corolla
+
+[Term]
+id: PO:0025337
+name: life of whole plant stage
+namespace: plant_structure_development_stage
+def: "A maximal whole plant development stage." []
+synonym: "vida de la planta entera (Spanish, exact)" EXACT Spanish []
+synonym: "植物体の一生 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0007033 ! whole plant development stage
+
+[Term]
+id: PO:0025338
+name: collective plant organ structure development stage
+namespace: plant_structure_development_stage
+def: "A plant structure development stage (PO:0009012) that has as primary participant a collective plant structure (PO:0025497)." []
+synonym: "etapa de desarrollo de una estructura colectiva de la planta (Spanish, exact)" EXACT Spanish []
+synonym: "集合的植物構造の発生過程 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009012 ! plant structure development stage
+
+[Term]
+id: PO:0025348
+name: phyllome lamina vein
+namespace: plant_anatomy
+def: "A vascular bundle (PO:0005020) that is part of a phyllome lamina (PO:0025396)." []
+synonym: "vena del filoma laminar (Spanish, exact)" EXACT Spanish []
+synonym: "フィロム葉身脈 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0005020 ! vascular bundle
+relationship: part_of PO:0025396 ! phyllome lamina
+
+[Term]
+id: PO:0025396
+name: phyllome lamina
+namespace: plant_anatomy
+def: "A plant organ lamina (PO:0025513) that is part of a phyllome (PO:0006001)." []
+synonym: "filoma laminar (Spanish, exact)" EXACT Spanish []
+synonym: "フィロム葉身 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025513 ! plant organ lamina
+
+[Term]
+id: PO:0025413
+name: primary leaf vein
+namespace: plant_anatomy
+def: "A leaf lamina vein (PO:0020138) that connects directly to a petiole vascular system (PO:0000052) or a shoot axis vascular system (PO:0000039)." []
+synonym: "vena primaria de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "一次葉脈 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0020138 ! leaf lamina vein
+
+[Term]
+id: PO:0025496
+name: multi-tissue plant structure
+namespace: plant_anatomy
+def: "A plant structure (PO:0009011) that has as parts two or more portions of plant tissue (PO:0009007) of at least two different types and which through specific morphogenetic processes forms a single structural unit demarcated by primarily bona-fide boundaries from other structural units of different types." []
+synonym: "estructura vegetal con m&#250ltiples tejidos (Spanish, exact)" EXACT Spanish []
+synonym: "複数の組織からなる植物構造 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009011 ! plant structure
+
+[Term]
+id: PO:0025497
+name: collective plant structure
+namespace: plant_anatomy
+def: "A plant structure (PO:0009011) that is a proper part of a whole plant (PO:0000003) and includes two or more adjacent plant organs (PO:0009008) or adjacent cardinal organ parts (PO:0025001), along with any associated portions of plant tissue (PO:0009007)." []
+synonym: "estructura vegetal colectiva (Spanish, exact)" EXACT Spanish []
+synonym: "集合的植物構造 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009011 ! plant structure
+
+[Term]
+id: PO:0025498
+name: cardinal part of multi-tissue plant structure
+namespace: plant_anatomy
+def: "A plant structure (PO:0009011) that is a proper part of a multi-tissue plant structure (PO:0025496) and includes portions of plant tissues (PO:0009007) of at least two different types." []
+synonym: "parte cardinal de estructura vegetal con m&#250ltiples tejidos (Spanish, exact)" EXACT Spanish []
+synonym: "複数の組織からなる植物構造の基本（主要）部分 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0009011 ! plant structure
+relationship: part_of PO:0025496 ! multi-tissue plant structure
+
+[Term]
+id: PO:0025513
+name: plant organ lamina
+namespace: plant_anatomy
+def: "A lamina (PO:0025060) that is part of a plant organ (PO:0009008)." []
+synonym: "lámina órgano (Spanish, exact)" EXACT Spanish []
+synonym: "器官 葉身 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025060 ! lamina
+
+[Term]
+id: PO:0025514
+name: phyllome lamina lobe
+namespace: plant_anatomy
+def: "A cardinal organ part (PO:0025001) that is a projection on a phyllome margin (PO:0025018) for which the corresponding phyllome sinus (PO:0025383) extends one quarter or more of the distance to the center of the long axis of the phyllome lamina (PO:0025396)." []
+synonym: "フィロム葉身裂片 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025001 ! cardinal organ part
+relationship: part_of PO:0025396 ! phyllome lamina
+
+[Term]
+id: PO:0025517
+name: leaf lamina lobe
+namespace: plant_anatomy
+def: "A phyllome lobe (PO:0025514) that is a projection on a leaf lamina margin (PO:0025009) for which the corresponding leaf sinus (PO:0025384) extends one quarter or more of the distance to the center of the long axis of the leaf lamina (PO:0020039)." []
+synonym: "lóbulo de la lámina de la hoja (Spanish, exact)" EXACT Spanish []
+synonym: "葉身裂片(Japanese, exact)" EXACT Japanese []
+is_a: PO:0025514 ! phyllome lamina lobe
+
+[Term]
+id: PO:0025522
+name: tuber
+namespace: plant_anatomy
+def: "A plant axis (PO:0025004) that is radially enlarged." []
+subset: Potato
+synonym: "塊茎 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025004 ! plant axis
+
+[Term]
+id: PO:0025527
+name: shoot system development stage
+namespace: plant_structure_development_stage
+def: "A collective plant organ structure development stage (PO:0025338) that begins with the onset of the plant organ development stage (PO:0025339) and ends with either gametophyte senescent stage (PO:0025343) or sporophyte senescent stage (PO:0007017) or death." []
+is_a: PO:0025338 ! collective plant organ structure development stage
+
+[Term]
+id: PO:0025530
+name: reproductive shoot system development stage
+namespace: plant_structure_development_stage
+def: "A shoot system development stage (PO:0025527) that has as primary participant a reproductive shoot system (PO:0025082)." []
+is_a: PO:0025527 ! shoot system development stage
+
+[Term]
+id: PO:0025589
+name: leaf lamina tip
+namespace: plant_anatomy
+def: "A leaf tip (PO:0025142) that is the distal portion of the leaf lamina (PO:0020039)." []
+is_a: PO:0025142 ! leaf tip
+
+[Term]
+id: PO:0028002
+name: sporophyte development stage
+namespace: plant_structure_development_stage
+def: "A whole plant development stage (PO:0007033) that has as primary participant a whole plant (PO:0000003) during the interval between fertilization (or apogamy) and death." []
+subset: TraitNet
+synonym: "fase esporof&#237tica (Spanish, exact)" EXACT Spanish []
+synonym: "sporophytic development stage (exact)" EXACT []
+synonym: "sporophytic phase (exact)" EXACT []
+synonym: "sporphyte phase (exact)" EXACT []
+synonym: "胞子体発生過程 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0007033 ! whole plant development stage
+relationship: part_of PO:0025337 ! life of whole plant stage
+
+[Term]
+id: PO:0030032
+name: seta
+namespace: plant_anatomy
+def: "A stalk (PO:0025066) that supports a spore capsule, the sporangium (PO:0025094)." []
+subset: Bryophytes
+synonym: "seta (Spanish, exact)" EXACT Spanish []
+synonym: "setae (related, plural)" RELATED OMO:0003004 []
+synonym: "とげ、剛毛、コケの柄 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025066 ! stalk
+
+[Term]
+id: PO:0030037
+name: spore capsule calyptra
+namespace: plant_anatomy
+def: "A cardinal organ part (PO:0025001) that develops from an archegonium (PO:0025126) and is a cap or hood enclosing the sporangium (syn: spore capsule; PO:0025094)." []
+subset: Bryophytes
+synonym: "caliptra de la c&#225psula productora de esporas (Spanish, exact)" EXACT Spanish []
+synonym: "spore capsule calyptrae (exact, plural)" EXACT OMO:0003004 []
+synonym: "コケ類　蘚帽 (Japanese, exact)" EXACT Japanese []
+is_a: PO:0025001 ! cardinal organ part
+
+[Term]
+id: PO:0030098
+name: schizocarp fruit
+namespace: plant_anatomy
+def: "A fruit (PO:0009001) which develops from a gynoecium (PO:0009062) and at maturity comprises a dry exocarp (PO:0009085), dry mesocarp (PO:0009087), and dry endocarp (PO:0009086) that separate into mericarps (PO:0020075)." []
+synonym: "doppelnuß (exact, German)" EXACT German []
+synonym: "esquizocarpio (exact, Spanish)" EXACT Spanish []
+synonym: "esquizocarpo (exact, Spanish)" EXACT Spanish []
+synonym: "indehiscent fruit  (broad)" BROAD []
+synonym: "pyrine (narrow)" NARROW []
+synonym: "schizocarp (exact)" EXACT []
+synonym: "spalt-nußfrucht (exact, German)" EXACT German []
+is_a: PO:0009001 ! fruit
+
+[Term]
+id: PO:0030100
+name: legume fruit
+namespace: plant_anatomy
+def: "A fruit (PO:0009001) which develops from a carpel (PO:0009030) and at maturity comprises a dry exocarp (PO:0009085), dry mesocarp (PO:0009087), and dry endocarp (PO:0009086) that dehisce along two fruit valves (PO:0000033)." []
+synonym: "dehiscent fruit  (broad)" BROAD []
+synonym: "hülse (exact, German)" EXACT German []
+synonym: "legumbre (exact, Spanish)" EXACT Spanish []
+synonym: "legume (exact)" EXACT []
+synonym: "pod  (broad)" BROAD []
+is_a: PO:0009001 ! fruit
+
+[Term]
+id: PO:0030103
+name: drupe fruit
+namespace: plant_anatomy
+def: "A fruit (PO:0009001) which develops from a carpel (PO:0009030) and at maturity comprises a fleshy exocarp (PO:0009085), fleshy mesocarp (PO:0009087), and a stony endocarp (PO:0009086)." []
+synonym: "drupa (exact, Spanish)" EXACT Spanish []
+synonym: "drupe (exact)" EXACT []
+synonym: "indehiscent fruit  (broad)" BROAD []
+synonym: "steinfrucht (exact, German)" EXACT German []
+synonym: "stone fruit (exact)" EXACT []
+is_a: PO:0009001 ! fruit
+
+[Term]
+id: PO:0030105
+name: follicle fruit
+namespace: plant_anatomy
+def: "A fruit (PO:0009001) which develops from a carpel (PO:0009030) and at maturity comprises a dry exocarp (PO:0009085), dry mesocarp (PO:0009087), and dry endocarp (PO:0009086) that dehisce along a single fruit valve (PO:0000033)." []
+synonym: "balgfrucht (exact, German)" EXACT German []
+synonym: "dehiscent fruit  (broad)" BROAD []
+synonym: "folliceta (exact)" EXACT []
+synonym: "follicle (exact)" EXACT []
+synonym: "folículo (exact, Spanish)" EXACT Spanish []
+synonym: "pod  (broad)" BROAD []
+is_a: PO:0009001 ! fruit
+
+[Term]
+id: PO:0030108
+name: berry fruit
+namespace: plant_anatomy
+def: "A fruit (PO:0009001) which at maturity comprises a fleshy endocarp (PO:0009086), fleshy mesocarp (PO:0009087), and fleshy exocarp (PO:0009085)." []
+synonym: "bacca (exact)" EXACT []
+synonym: "baya (exact, Spanish)" EXACT []
+synonym: "beere (exact, German)" EXACT German []
+synonym: "berry (exact)" EXACT []
+synonym: "indehiscent fruit  (broad)" BROAD []
+synonym: "pyrine (narrow)" NARROW []
+is_a: PO:0009001 ! fruit
+
+[Term]
+id: PO:0030112
+name: pedicel
+namespace: plant_anatomy
+def: "A shoot axis (PO:0025029) that bears only a flower (PO:0009046) or a fruit (PO:0009001)." []
+synonym: "pedicelo (Spanish, broad)" BROAD []
+is_a: PO:0025029 ! shoot axis
+
+[Term]
+id: PO:0030113
+name: flower pedicel
+namespace: plant_anatomy
+def: "A pedicel (PO:0030112) that bears a flower (PO:0009046)." []
+synonym: "pedicelo (Spanish, broad)" BROAD []
+is_a: PO:0030112 ! pedicel
+
+[Term]
+id: PO:0030115
+name: raceme inflorescence
+namespace: plant_anatomy
+def: "An inflorescence (PO:0009049) with a monopodial growth habit, which at flowering stage (PO:0007616), is composed of pedicellate flowers (PO:0009046) on an indeterminate, first order inflorescence axis (PO:0025104)." []
+synonym: "raceme (exact)" EXACT []
+is_a: PO:0009049 ! inflorescence
+
+[Term]
+id: PO:0030123
+name: panicle inflorescence
+namespace: plant_anatomy
+def: "An inflorescence (PO:0009049) with a monopodial growth habit, which at flowering stage (PO:0007616) is composed of pedicellate flowers (PO:0009046) or spikelets (PO:0009051) on determinate inflorescence axes (PO:0020122).," []
+synonym: "panicle (exact)" EXACT []
+is_a: PO:0009049 ! inflorescence
+
+[Term]
+id: PO:0030136
+name: compound drepanium inflorescence
+namespace: plant_anatomy
+def: "An inflorescence (PO:0009049) with both sympodial and monopodial growth habits, which at flowering stage (PO:0007616) is composed of pedicellate flowers (PO:0009046) on determinate inflorescence axes (PO:0020122), each of which develops at progressively more acute angles from each higher inflorescence axis (PO:0009081)." []
+synonym: "dichasium (broad)" BROAD []
+synonym: "drepanium (broad)" BROAD []
+synonym: "helicoid (broad)" BROAD []
+synonym: "scorpioid (broad)" BROAD []
+is_a: PO:0009049 ! inflorescence
+

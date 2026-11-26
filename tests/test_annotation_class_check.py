@@ -1,0 +1,322 @@
+"""The ELK check of annotation classes (flopo_model.verify.annotation_class_check).
+
+The tests that need a reasoner run twice. ``recorded`` replays the answers ELK (through ROBOT) and
+HermiT gave for the same input, kept in ``tests/data/reasoner-answers.json``; it runs everywhere.
+``live`` asks the reasoners and runs only when ROBOT, Java and the full ontologies (FLOPO, PO, PATO;
+set ``FLOPO_TEST_DATA_DIR``) are there. ``FLOPO_RECORD_REASONER=1`` writes the live answers back
+to the file.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import shutil
+import subprocess
+from pathlib import Path
+
+import pytest
+
+from flopo_model.verify import annotation_class_check as acc
+
+ANSWERS = Path(__file__).parent / "data" / "reasoner-answers.json"
+
+
+def _reasoner_available() -> bool:
+    from flopo_model.owl.io import _robot_command
+
+    try:
+        _robot_command()
+    except RuntimeError:
+        return False
+    return shutil.which("java") is not None and all(path.exists() for path in acc.INPUTS.values())
+
+
+@pytest.fixture(autouse=True)
+def _cache(tmp_path_factory, monkeypatch):
+    """One work directory for the session, so that the live closure is built once."""
+
+    monkeypatch.setattr(acc, "CACHE", tmp_path_factory.getbasetemp() / "class-check-cache")
+
+
+@pytest.fixture(params=["recorded", "live"])
+def reasoner(request, monkeypatch, tmp_path):
+    """ELK and HermiT, live or replayed from their recorded answers."""
+
+    name = request.node.originalname
+    answers = json.loads(ANSWERS.read_text(encoding="utf-8")) if ANSWERS.exists() else {}
+    real_run = subprocess.run
+
+    def is_hermit(command) -> bool:
+        return any(str(part).endswith("PheneTaxonConsistency.java") for part in command)
+
+    if request.param == "live":
+        if not _reasoner_available():
+            pytest.skip("needs ROBOT, Java and the full ontologies (FLOPO_TEST_DATA_DIR)")
+        calls = {"elk": [], "hermit": []}
+        real = acc.unsatisfiable_classes
+
+        def recording(*args, **kwargs):
+            found, note = real(*args, **kwargs)
+            calls["elk"].append(None if found is None else sorted(found))
+            return found, note
+
+        def run(command, *args, **kwargs):
+            done = real_run(command, *args, **kwargs)
+            if is_hermit(command):
+                out = Path(command[-3])
+                calls["hermit"].append(out.read_text(encoding="utf-8") if out.exists() else None)
+            return done
+
+        monkeypatch.setattr(acc, "unsatisfiable_classes", recording)
+        monkeypatch.setattr(subprocess, "run", run)
+        yield "live"
+        if os.environ.get("FLOPO_RECORD_REASONER") == "1":
+            answers[name] = calls
+            ANSWERS.write_text(json.dumps(answers, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+        return
+
+    if name not in answers:
+        pytest.skip("no recorded reasoner answers for this test")
+    elk = list(answers[name]["elk"])
+    hermit = list(answers[name]["hermit"])
+
+    def replay(*args, **kwargs):
+        found = elk.pop(0)
+        return (None, "skipped: recorded") if found is None else (set(found), "")
+
+    def run(command, *args, **kwargs):
+        if is_hermit(command):
+            Path(command[-3]).write_text(hermit.pop(0), encoding="utf-8")
+            return subprocess.CompletedProcess(command, 0, "", "")
+        return real_run(command, *args, **kwargs)
+
+    jar = tmp_path / "robot.jar"
+    jar.write_bytes(b"")
+    monkeypatch.setenv("ROBOT_JAR", str(jar))
+    monkeypatch.setattr(shutil, "which", lambda program: "/usr/bin/" + program)
+    monkeypatch.setattr(acc, "unsatisfiable_classes", replay)
+    monkeypatch.setattr(acc, "classification_closure", lambda cache=None: tmp_path / "closure.owl")
+    monkeypatch.setattr(subprocess, "run", run)
+    yield "recorded"
+
+
+def _assertion(pato: str, text: str) -> dict:
+    from flopo_model.owl.annotation_class import ensure_annotation_class_iri
+
+    assertion = {"po_id": "PO_0025034", "pato_id": pato, "value_terms": [], "value_operator": "atomic",
+                 "negated": False, "source_text": text, "gate": {"status": "accepted", "reasons": []},
+                 "composition": {"entity_label": "leaf", "quality_label": text}}
+    ensure_annotation_class_iri(assertion)
+    return assertion
+
+
+def test_demote_marks_accepted_assertions_once(tmp_path):
+    good, bad = _assertion("PATO_0000453", "glabrous"), _assertion("PATO_0000389", "acute")
+    path = tmp_path / "x-annotated.jsonl"
+    path.write_text(json.dumps({"source_id": "x:1", "assertions": [good, bad]}) + "\n", encoding="utf-8")
+    assert acc.demote(path, {bad["phenotype_class_iri"]}) == 1
+    record = json.loads(path.read_text(encoding="utf-8"))
+    assert record["assertions"][0]["gate"] == {"status": "accepted", "reasons": []}
+    assert record["assertions"][1]["gate"] == {"status": "review", "reasons": [acc.REASON]}
+    assert acc.demote(path, {bad["phenotype_class_iri"]}) == 0  # nothing left to mark
+
+
+def test_definitions_are_written_once_per_class(tmp_path):
+    good = _assertion("PATO_0000453", "glabrous")
+    path = tmp_path / "x-annotated.jsonl"
+    path.write_text(json.dumps({"source_id": "x:1", "assertions": [good, dict(good)]}) + "\n", encoding="utf-8")
+    classes = acc.write_class_definitions(path, tmp_path / "definitions.ttl")
+    assert classes[good["phenotype_class_iri"]]["statements"] == 2
+    assert (tmp_path / "definitions.ttl").read_text(encoding="utf-8").count("owl#equivalentClass") == 1
+
+
+def test_a_process_quality_on_a_plant_part_is_unsatisfiable(tmp_path, reasoner):
+    good, bad = _assertion("PATO_0000453", "glabrous"), _assertion("PATO_0000389", "acute")
+    path = tmp_path / "x-annotated.jsonl"
+    path.write_text(json.dumps({"source_id": "x:1", "assertions": [good, bad]}) + "\n", encoding="utf-8")
+    result = acc.check("x", path, tmp_path)
+    assert (result["classes"], result["unsatisfiable"], result["marked"]) == (2, 1, 1)
+    report = (tmp_path / "x-unsatisfiable.tsv").read_text(encoding="utf-8")
+    assert bad["phenotype_class_iri"] in report and good["phenotype_class_iri"] not in report
+
+
+def _absent(text: str) -> dict:
+    from flopo_model.owl.annotation_class import ensure_annotation_class_iri
+
+    assertion = {"po_id": "PO_0025034", "pato_id": "PATO_0000467", "value_terms": [], "value_operator": "atomic",
+                 "negated": True, "negation_scope": "absence", "source_text": text,
+                 "gate": {"status": "accepted", "reasons": []},
+                 "composition": {"entity_label": "leaf", "quality_label": "present"}}
+    ensure_annotation_class_iri(assertion)
+    return assertion
+
+
+def test_taxon_statements_leave_out_frequencies_and_unaccepted(tmp_path):
+    glabrous, absent = _assertion("PATO_0000453", "glabrous"), _absent("leaves absent")
+    rarely = {**_absent("rarely leafless"), "frequency_qualifier": "rarely"}
+    review = {**_assertion("PATO_0000453", "glabrous?"), "gate": {"status": "review", "reasons": []}}
+    path = tmp_path / "x-annotated.jsonl"
+    path.write_text(json.dumps({"taxon": "A b", "assertions": [glabrous, absent]}) + "\n"
+                    + json.dumps({"taxon": "C d", "assertions": [rarely, review]}) + "\n", encoding="utf-8")
+    taxa, absences = {}, {}
+    acc.write_class_definitions(path, tmp_path / "definitions.ttl", taxa=taxa, absences=absences)
+    assert taxa == {"A b": {"present": {glabrous["phenotype_class_iri"]: "glabrous"},
+                            "absent": {absent["phenotype_class_iri"]: "leaves absent"}}}
+    assert list(absences) == [absent["phenotype_class_iri"]]
+    taxon_classes = acc.write_taxon_classes(taxa, absences, tmp_path / "taxa.ttl")
+    assert list(taxon_classes.values()) == ["A b"]
+    assert "owl#disjointWith" in (tmp_path / "taxa.ttl").read_text(encoding="utf-8")
+
+
+def test_demote_in_one_taxon_only(tmp_path):
+    glabrous = _assertion("PATO_0000453", "glabrous")
+    path = tmp_path / "x-annotated.jsonl"
+    path.write_text(json.dumps({"taxon": "A b", "assertions": [glabrous]}) + "\n"
+                    + json.dumps({"taxon": "C d", "assertions": [dict(glabrous)]}) + "\n", encoding="utf-8")
+    iri = glabrous["phenotype_class_iri"]
+    assert acc.demote(path, {iri}, acc.TAXON_REASON, {"A b": {iri}}) == 1
+    first, second = (json.loads(line) for line in path.read_text(encoding="utf-8").splitlines())
+    assert first["assertions"][0]["gate"] == {"status": "review", "reasons": [acc.TAXON_REASON]}
+    assert second["assertions"][0]["gate"] == {"status": "accepted", "reasons": []}
+
+
+def test_absent_and_described_in_one_taxon_is_a_contradiction(tmp_path, reasoner):
+    glabrous, absent = _assertion("PATO_0000453", "leaves glabrous"), _absent("leaves absent")
+    path = tmp_path / "x-annotated.jsonl"
+    path.write_text(json.dumps({"taxon": "A b", "assertions": [glabrous, absent]}) + "\n"
+                    + json.dumps({"taxon": "C d", "assertions": [dict(glabrous)]}) + "\n"
+                    + json.dumps({"taxon": "E f", "assertions": [dict(absent)]}) + "\n", encoding="utf-8")
+    result = acc.check("x", path, tmp_path)
+    assert (result["unsatisfiable"], result["taxa_checked"], result["taxon_contradictions"],
+            result["taxon_statements_marked"]) == (0, 1, 1, 2)
+    report = (tmp_path / "x-taxon-contradictions.tsv").read_text(encoding="utf-8").splitlines()
+    assert len(report) == 2 and report[1].startswith("A b\t")
+    records = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
+    assert [a["gate"]["status"] for r in records for a in r["assertions"]] == ["review", "review", "accepted", "accepted"]
+
+
+def _part(po: str, label: str, pato: str, text: str) -> dict:
+    from flopo_model.owl.annotation_class import ensure_annotation_class_iri
+
+    assertion = {"po_id": po, "pato_id": pato, "value_terms": [], "value_operator": "atomic",
+                 "negated": False, "source_text": text, "gate": {"status": "accepted", "reasons": []},
+                 "composition": {"entity_label": label, "quality_label": text}}
+    ensure_annotation_class_iri(assertion)
+    return assertion
+
+
+def test_absence_of_a_part_is_written_with_part_of():
+    """not (has part some (part of some leaf)): Gkoutos, Schofield and Hoehndorf 2018."""
+    from rdflib import OWL, Graph, URIRef
+
+    from flopo_model.owl import assertions
+
+    graph = Graph()
+    assertions._phenotype_expression(graph, assertions._Nodes(), _absent("leaves absent"), set())
+    (negated,) = graph.objects(None, OWL.complementOf)
+    assert graph.value(negated, OWL.onProperty) == assertions.HAS_PART
+    inner = graph.value(negated, OWL.someValuesFrom)
+    assert graph.value(inner, OWL.onProperty) == assertions.PART_OF
+    assert graph.value(inner, OWL.someValuesFrom) == URIRef(acc.OBO + "PO_0025034")
+    assert URIRef(acc.OBO + "PATO_0000467") not in set(graph.all_nodes())
+    # a part that lacks a quality keeps the form "no part with that quality"
+    lacking = {**_assertion("PATO_0000453", "not glabrous"), "negated": True, "negation_scope": "absence"}
+    assert not assertions.is_absence_of_part(lacking)
+
+
+def test_absent_whole_contradicts_a_described_part(tmp_path, reasoner):
+    """Leaves absent, leaf lamina ovate: the lamina (PO:0020039) is part of a leaf."""
+    lamina = _part("PO_0020039", "leaf lamina", "PATO_0001891", "leaf blades ovoid")
+    stem = _part("PO_0009047", "stem", "PATO_0000453", "stems glabrous")
+    absent = _absent("leaves absent")
+    path = tmp_path / "x-annotated.jsonl"
+    path.write_text(json.dumps({"taxon": "A b", "assertions": [lamina, absent]}) + "\n"
+                    + json.dumps({"taxon": "C d", "assertions": [stem, dict(absent)]}) + "\n", encoding="utf-8")
+    result = acc.check("x", path, tmp_path)
+    assert (result["unsatisfiable"], result["taxa_checked"], result["taxon_contradictions"],
+            result["taxon_statements_marked"]) == (0, 2, 1, 2)
+    records = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
+    assert [a["gate"]["status"] for r in records for a in r["assertions"]] == ["review", "review", "accepted", "accepted"]
+
+
+def test_classes_are_phenes_and_the_bearer_axiom_is_only_in_the_check(tmp_path):
+    """C = 'flora phenotype' and 'phenotype of' some Y; for ELK, 'has phenotype' some C SubClassOf Y."""
+    from rdflib import OWL, RDFS, Graph, URIRef
+
+    from flopo_model.owl import phene
+
+    glabrous, absent = _assertion("PATO_0000453", "leaves glabrous"), _absent("leaves absent")
+    path = tmp_path / "x-annotated.jsonl"
+    path.write_text(json.dumps({"taxon": "A b", "assertions": [glabrous, absent]}) + "\n", encoding="utf-8")
+    acc.write_class_definitions(path, tmp_path / "published.ttl", bearers=False)
+    published = Graph().parse(tmp_path / "published.ttl", format="nt")
+    for assertion in (glabrous, absent):
+        (expression,) = published.objects(URIRef(assertion["phenotype_class_iri"]), OWL.equivalentClass)
+        assert phene.phene_body(published, expression) is not None
+    assert (None, OWL.onProperty, phene.HAS_PHENOTYPE) not in published
+    acc.write_class_definitions(path, tmp_path / "check.ttl")
+    checked = Graph().parse(tmp_path / "check.ttl", format="nt")
+    bearers = [(s, o) for s, o in checked.subject_objects(RDFS.subClassOf)
+               if (s, OWL.onProperty, phene.HAS_PHENOTYPE) in checked]
+    assert len(bearers) == 1  # the positive class; an absence gets its marker in the taxon check
+    bearer, body = bearers[0]
+    assert checked.value(bearer, OWL.someValuesFrom) == URIRef(glabrous["phenotype_class_iri"])
+    (expression,) = checked.objects(URIRef(glabrous["phenotype_class_iri"]), OWL.equivalentClass)
+    assert body == phene.phene_body(checked, expression)
+
+
+def test_hermit_on_the_published_axioms_agrees_with_the_elk_check(tmp_path, reasoner):
+    """The same taxa asked twice: of HermiT with the functional 'phenotype of' and the definitions
+    as published, and of ELK with the bearer axioms and markers. Both find the taxon with leaves
+    absent and a leaf blade described, and the one with leaves absent and glabrous; neither the
+    taxon whose stems are glabrous nor the one that only lacks leaves."""
+
+    lamina = _part("PO_0020039", "leaf lamina", "PATO_0001891", "leaf blades ovoid")
+    stem = _part("PO_0009047", "stem", "PATO_0000453", "stems glabrous")
+    glabrous, absent = _assertion("PATO_0000453", "leaves glabrous"), _absent("leaves absent")
+    path = tmp_path / "x-annotated.jsonl"
+    taxa = {"A b": [lamina, absent], "C d": [stem, dict(absent)], "E f": [glabrous, dict(absent)],
+            "G h": [dict(absent)], "I j": [dict(glabrous), dict(stem), dict(lamina)]}
+    path.write_text("".join(json.dumps({"taxon": name, "assertions": items}) + "\n" for name, items in taxa.items()),
+                    encoding="utf-8")
+    work = tmp_path / "hermit"
+    work.mkdir()
+    found, note = acc.complete_taxon_check(path, work)
+    assert found is not None, note
+    assert {name: row["status"] for name, row in found.items()} == {
+        "A b": "inconsistent", "C d": "consistent", "E f": "inconsistent", "G h": "consistent", "I j": "consistent"}
+    assert set(found["A b"]["conflict"]) == {lamina["phenotype_class_iri"], absent["phenotype_class_iri"]}
+    assert set(found["E f"]["conflict"]) == {glabrous["phenotype_class_iri"], absent["phenotype_class_iri"]}
+
+    result = acc.check("x", path, tmp_path)
+    assert (result["unsatisfiable"], result["taxon_contradictions"]) == (0, 2)
+    rows = (tmp_path / "x-taxon-contradictions.tsv").read_text(encoding="utf-8").splitlines()[1:]
+    assert {row.split("\t")[0] for row in rows} == {name for name, row in found.items() if row["status"] == "inconsistent"}
+
+
+def test_absent_contradicts_a_measured_part(tmp_path, reasoner):
+    """ELK passes over the whole definition of a class with a number range, so "leaves 6 mm long"
+    said nothing about leaves; the bearer axiom without the number makes it contradict "leaves
+    absent". A measured stem beside absent leaves is no contradiction."""
+
+    from flopo_model.owl.annotation_class import ensure_annotation_class_iri
+
+    def measured(po: str, label: str) -> dict:
+        assertion = {"po_id": po, "pato_id": "PATO_0000122", "value_terms": [], "value_operator": "atomic",
+                     "negated": False, "value_low": 6.0, "value_high": 6.0, "value_low_inclusive": True,
+                     "value_high_inclusive": True, "unit": "mm", "source_text": f"{label} 6 mm long",
+                     "gate": {"status": "accepted", "reasons": []},
+                     "composition": {"entity_label": label, "quality_label": "length"}}
+        ensure_annotation_class_iri(assertion)
+        return assertion
+
+    leaf, stem = measured("PO_0025034", "leaf"), measured("PO_0009047", "stem")
+    path = tmp_path / "x-annotated.jsonl"
+    taxa = {"A b": [leaf, _absent("leaves absent")], "C d": [stem, _absent("leaves absent")]}
+    path.write_text("".join(json.dumps({"taxon": name, "assertions": items}) + "\n" for name, items in taxa.items()),
+                    encoding="utf-8")
+    result = acc.check("x", path, tmp_path)
+    assert (result["unsatisfiable"], result["taxon_contradictions"]) == (0, 1)
+    rows = (tmp_path / "x-taxon-contradictions.tsv").read_text(encoding="utf-8").splitlines()[1:]
+    assert [row.split("\t")[0] for row in rows] == ["A b"]

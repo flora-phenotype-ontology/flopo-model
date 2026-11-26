@@ -1,0 +1,15 @@
+po_id	pato_id	status	source	example_label
+PO_0000003	PATO_0000119	allowed	curator_review_2026-07-17	whole plant height
+PO_0000003	PATO_0002352	allowed	2016_seed	whole plant herbaceous
+PO_0009031	PATO_0000122	allowed	2016_seed	sepal length
+PO_0009032	PATO_0000014	allowed	2016_seed	petal color
+PO_0009032	PATO_0000070	allowed	2016_seed	petal amount
+PO_0009046	PATO_0000014	allowed	2016_seed	flower color
+PO_0020041	PATO_0000467	allowed	2016_seed	stipule present
+PO_0025034	PATO_0000122	allowed	2016_seed	leaf length
+PO_0025034	PATO_0000453	allowed	2016_seed	leaf glabrous
+PO_0025034	PATO_0000947	allowed	2016_seed	leaf elliptic
+PO_0025034	PATO_0001932	allowed	2016_seed	leaf alternate placement
+PO_0025034	PATO_0002006	allowed	2016_seed	leaf 2-D shape
+PO_0009032	FLOPO_0988009	allowed	colour_backbone_2026-10-05	petal white (backbone reading of white, PATO_0000323)
+PO_0009046	FLOPO_0988004	allowed	colour_backbone_2026-10-05	flower yellow (backbone reading of yellow, PATO_0000324)

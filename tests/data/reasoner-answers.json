@@ -1,0 +1,63 @@
+{
+ "test_a_process_quality_on_a_plant_part_is_unsatisfiable": {
+  "elk": [
+   [
+    "http://phenomebrowser.net/flopo/annotation-class/FAC_0bfcf68f237ab05e79870339c5631a37"
+   ]
+  ],
+  "hermit": []
+ },
+ "test_absent_and_described_in_one_taxon_is_a_contradiction": {
+  "elk": [
+   [
+    "http://phenomebrowser.net/flopo/annotation-class-check/taxon/0"
+   ],
+   [
+    "http://phenomebrowser.net/flopo/annotation-class-check/pair/2f24bf65a4f4cb1559a570f3",
+    "http://phenomebrowser.net/flopo/annotation-class-check/taxon/0"
+   ]
+  ],
+  "hermit": []
+ },
+ "test_absent_contradicts_a_measured_part": {
+  "elk": [
+   [
+    "http://phenomebrowser.net/flopo/annotation-class-check/taxon/0"
+   ],
+   [
+    "http://phenomebrowser.net/flopo/annotation-class-check/pair/4e6422572cd8ff04170a7206",
+    "http://phenomebrowser.net/flopo/annotation-class-check/taxon/0"
+   ]
+  ],
+  "hermit": []
+ },
+ "test_absent_whole_contradicts_a_described_part": {
+  "elk": [
+   [
+    "http://phenomebrowser.net/flopo/annotation-class-check/taxon/0"
+   ],
+   [
+    "http://phenomebrowser.net/flopo/annotation-class-check/pair/ad33bdea46a2bb82454c4bab",
+    "http://phenomebrowser.net/flopo/annotation-class-check/taxon/0"
+   ]
+  ],
+  "hermit": []
+ },
+ "test_hermit_on_the_published_axioms_agrees_with_the_elk_check": {
+  "elk": [
+   [
+    "http://phenomebrowser.net/flopo/annotation-class-check/taxon/0",
+    "http://phenomebrowser.net/flopo/annotation-class-check/taxon/2"
+   ],
+   [
+    "http://phenomebrowser.net/flopo/annotation-class-check/pair/2f24bf65a4f4cb1559a570f3",
+    "http://phenomebrowser.net/flopo/annotation-class-check/pair/ad33bdea46a2bb82454c4bab",
+    "http://phenomebrowser.net/flopo/annotation-class-check/taxon/0",
+    "http://phenomebrowser.net/flopo/annotation-class-check/taxon/2"
+   ]
+  ],
+  "hermit": [
+   "3\tconsistent\t\t87\t110\n1\tconsistent\t\t103\t114\n2\tinconsistent\thttp://phenomebrowser.net/flopo/annotation-class/FAC_42704aa0160744de02df8677be03439d http://phenomebrowser.net/flopo/annotation-class/FAC_c55feb589c7e3789148c7caa124eab7e\t101\t123\n0\tinconsistent\thttp://phenomebrowser.net/flopo/annotation-class/FAC_b47ecf48faf24dbbafb87d16d95925a5 http://phenomebrowser.net/flopo/annotation-class/FAC_c55feb589c7e3789148c7caa124eab7e\t132\t127\n4\tconsistent\t\t141\t39\n"
+  ]
+ }
+}
