@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+# Local data directories (source ontologies, generated tables, outputs)
+/data/
+/out/
+*.sqlite
+.env
+*~
+.pytest-tmp/
+.flopo-cache/
+.pytest-run.log
