@@ -110,13 +110,13 @@ statements contradictions.
 |---|---|
 | `tools/build_flopo_value_space_extension.py` (flopoontology repository) | the one specification: relations, attribute classes, cores, sources; derives the neighbours |
 | `ontology/flopo-value-space-extension.ttl` (flopoontology repository) | OWL 2 EL: the temporary classes and relations with definitions, and the neighbours; embedded in `flopo.owl` by `tools/update_flopo_value_space_release.py` (flopoontology repository) |
-| `ontology/flopo-value-ranges.ofn` | OWL 2 DL bridge with the numeric axioms; not imported by `flopo.owl`, because ELK passes over data ranges |
+| `ontology/flopo-value-ranges.ofn` (flopoontology repository) | OWL 2 DL bridge with the numeric axioms; not imported by `flopo.owl`, because ELK passes over data ranges |
 
 ## Rules
 
 | Rule | Layer | Statement |
 |---|---|---|
-| generated files equal the specification | test | `tests/test_flopo_value_ranges.py` |
+| generated files equal the specification | test | `tests/test_flopo_value_ranges.py` (flopoontology repository) |
 | every temporary class and relation has a definition, a source and a parent or domain | test | the same |
 | neighbours are those the ranges give, in both directions | test | the same |
 | a measurement or count classifies under the value word; two counts exclude each other | HermiT through ROBOT (`ROBOT_JAR`) | probe classes in `tests/data/flopo-value-ranges-probe.ofn` (flopoontology repository) |

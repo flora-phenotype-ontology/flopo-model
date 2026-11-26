@@ -106,6 +106,8 @@ class Combination:
 
     @property
     def curator_reviewed(self) -> bool:
+        """Whether a curator reviewed the pair (source ``curator_review_*``)."""
+
         return self.source.startswith("curator_review_")
 
     @property
@@ -120,6 +122,8 @@ class Combination:
 
     @property
     def review_satisfied(self) -> bool:
+        """Whether the pair was reviewed by a curator or by machine consensus."""
+
         return self.curator_reviewed or self.machine_consensus_reviewed
 
 
@@ -142,6 +146,8 @@ class GateDecision:
 
     @property
     def accepted(self) -> bool:
+        """Whether the status is ``accepted``."""
+
         return self.status == "accepted"
 
 

@@ -116,6 +116,8 @@ class AttributeResolution:
 
     @property
     def maximum_distance(self) -> int:
+        """The largest number of ``is_a`` steps from a value to the attribute."""
+
         return max(self.distances, default=0)
 
 
@@ -140,6 +142,8 @@ class PatoAttributeGraph:
 
     @classmethod
     def load(cls, pato_obo: Path) -> "PatoAttributeGraph":
+        """Build the graph from a PATO OBO file, with its attribute and value slims."""
+
         loaded = load_pato_terms(Path(pato_obo))
         terms = {term.pato_id: term for term in loaded.values()}
         return cls(
@@ -149,6 +153,8 @@ class PatoAttributeGraph:
         )
 
     def ancestors(self, pato_id: str) -> frozenset[str]:
+        """The term and all its ``is_a`` ancestors."""
+
         cached = self._ancestor_cache.get(pato_id)
         if cached is not None:
             return cached
@@ -167,6 +173,8 @@ class PatoAttributeGraph:
         return result
 
     def distance(self, pato_id: str, ancestor_id: str) -> int | None:
+        """The fewest ``is_a`` steps from ``pato_id`` up to ``ancestor_id``, or ``None`` if it is not an ancestor."""
+
         key = pato_id, ancestor_id
         if key in self._distance_cache:
             return self._distance_cache[key]
@@ -188,6 +196,8 @@ class PatoAttributeGraph:
     def unique_common_attribute(
         self, pato_ids: Iterable[str]
     ) -> AttributeResolution | None:
+        """The single most specific attribute shared by two or more values, or ``None``."""
+
         ids = tuple(dict.fromkeys(pato_ids))
         if len(ids) < 2:
             return None
@@ -217,6 +227,8 @@ class PatoAttributeGraph:
         )
 
     def shares_reviewed_attribute(self, pato_ids: Iterable[str]) -> bool:
+        """Whether all the values lie under one of the reviewed attributes."""
+
         ids = tuple(pato_ids)
         return any(
             all(attribute in self.ancestors(pato_id) for pato_id in ids)

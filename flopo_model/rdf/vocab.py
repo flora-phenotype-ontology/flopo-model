@@ -150,6 +150,8 @@ class Vocabulary:
         self._flopo_names: dict[str, list[str]] | None = None
 
     def label(self, identifier: str) -> str:
+        """The label of a PO, PATO, BSPO or FLOPO term; the CURIE itself when the term is unknown."""
+
         c = curie(identifier)
         for table in (self.po, self.pato):
             if c in table:
@@ -200,6 +202,8 @@ class Vocabulary:
         return ""
 
     def organ_group(self, bearer: str) -> str:
+        """The browse group of a part (leaf, flower, ...), from its PO ancestors; ``other`` when none fits."""
+
         c = curie(bearer)
         if c in self._organ:
             return self._organ[c]
@@ -214,6 +218,8 @@ class Vocabulary:
         return group
 
     def trait_group(self, quality: str, attribute: str = "") -> str:
+        """The browse group of a quality (colour, size, ...); FLOPO values use ``attribute``. ``other`` if none fits."""
+
         c = curie(quality)
         key = (c, curie(attribute) if attribute else "")
         cache_key = "|".join(key)

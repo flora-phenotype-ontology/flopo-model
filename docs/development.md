@@ -19,7 +19,8 @@ Python stand in for it:
 | the Global Names Verifier | a fake opener in `tests/test_taxon_identity.py` |
 | WCVP | a few rows written in `tests/test_wcvp_names.py` |
 
-Tests marked `live` and those that need `ROBOT_JAR` are skipped unless the tools are there. To run
+The `live` variants of the reasoner tests (the fixture `reasoner` runs each test as `recorded`
+and as `live`) and the tests that need `ROBOT_JAR` are skipped unless the tools are there. To run
 them, and to record the reasoner answers again:
 
 ```bash

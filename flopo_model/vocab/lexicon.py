@@ -120,6 +120,8 @@ class Lexicon:
 
     @classmethod
     def load(cls, path: Path, label_overrides: dict[str, str] | None = None) -> "Lexicon":
+        """Read a lexicon TSV (``id``, ``label``, ``synonyms``); ``label_overrides`` maps a label to another id."""
+
         label_to_id: dict[str, str] = {}
         id_to_label: dict[str, str] = {}
         primary_labels: set[str] = set()

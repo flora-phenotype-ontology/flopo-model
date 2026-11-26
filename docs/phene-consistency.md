@@ -46,7 +46,7 @@ Two things follow.
 Subsumption between phenes is subsumption between defining properties (`'phenotype of' some X` is
 under `'phenotype of' some Y` when X is under Y). That is in OWL 2 EL, and the ELK classification
 of FLOPO is the same as before the change: 35,462 subclass links between named classes on
-2026-11-21 and on 2026-11-22, none added or lost (`tests/test_flopo_phene_form.py` guards the
+2026-11-21 and on 2026-11-22, none added or lost (`tests/test_flopo_phene_form.py` in the flopoontology repository guards the
 form; the comparison was made when the release was built).
 
 ## Two reasoners
@@ -119,7 +119,8 @@ Without `flopo-bearer-axioms.ofn` the same command does not give that line. The 
 `docs/examples/flopo-bearer-axioms-contradiction.ttl`, is a taxon said to have linear petals and
 to be a plant without petals; ELK reports it unsatisfiable only with the file.
 (`flopo.owl` imports PO and PATO; with ROBOT offline use the catalog in `ontology/`.) Both
-examples are tests (`tests/test_flopo_phene_form.py`).
+examples are tests (`tests/test_flopo_phene_form.py`). The example files, this test and the
+bearer-axiom file are in the flopoontology repository.
 
 **What it does not do.** OWL 2 EL has no negation, so "petals absent" has to be given to ELK as a
 class declared disjoint with "has part some petal", as in the second example and in the flora

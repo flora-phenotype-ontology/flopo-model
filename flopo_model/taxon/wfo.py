@@ -45,6 +45,8 @@ class ResolvedName:
 
     @property
     def taxon_iri(self) -> str:
+        """The taxon IRI: the accepted WFO id, or the printed name when WFO has none."""
+
         if self.accepted_wfo_id:
             return TAXON_NS + self.accepted_wfo_id
         slug = re.sub(r"[^A-Za-z0-9]+", "_", self.name).strip("_")
@@ -52,6 +54,8 @@ class ResolvedName:
 
     @property
     def label(self) -> str:
+        """The accepted name, or the printed name when there is none."""
+
         return self.accepted_name or self.name
 
 

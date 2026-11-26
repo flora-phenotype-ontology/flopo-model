@@ -188,6 +188,8 @@ class Wcvp:
         return out
 
     def match(self, printed: str, verified: str = "", family: str = "", wfo_accepted: str = "") -> IpniMatch:
+        """Match a printed name to WCVP, trying the printed, verified and WFO accepted keys in turn."""
+
         key, authors = split_name(printed)
         result = IpniMatch(name=printed, key=key)
         for k, kind, ids in self.lookups(key, verified):
